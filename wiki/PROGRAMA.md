@@ -16,7 +16,7 @@ Os tempos internos, os exemplos e as entregas são propostas. Os links indicam t
 
 ### 1. Manhã · Recapitulação e instalação do ambiente · 4h
 
-- **2h** — Apresentação do curso e organização dos trabalhos (15 min), incluindo a escolha do tema da oficina por cada participante. Nos 105 minutos seguintes, retomar fundamentos, Priest e Klein, estruturação dos dados, estatística, análise descritiva e tempo do processo. Encerrar com os próximos passos.
+- **2h** — [Apresentação e organização do curso](recapitulacao/bloco-01.qmd) (15 min), incluindo a escolha do tema da oficina por cada participante. Nos 105 minutos seguintes, retomar fundamentos, Priest e Klein, estruturação dos dados, estatística, análise descritiva e tempo do processo. Encerrar com os próximos passos.
 - **2h** — Instalar e verificar as ferramentas do ecossistema. Conferir R, Python, Positron e Quarto, configurar Git e acesso ao GitHub e discutir os limites de acesso dos agentes de IA. Testar a geração de um HTML.
 
 **Resultado esperado** — Cada participante consegue abrir o projeto e identificar eventuais pendências de instalação.
