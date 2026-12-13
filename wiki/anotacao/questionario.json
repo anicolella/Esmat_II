@@ -1,0 +1,256 @@
+{
+  "sections": [
+    {
+      "order_index": 0,
+      "is_repeatable": false,
+      "title": "Desfecho e pedido",
+      "description": "Dispositivo e relatório da sentença."
+    },
+    {
+      "order_index": 1,
+      "is_repeatable": false,
+      "title": "Apreensão e prova",
+      "description": "Drogas, quantidades, indícios de comércio e prova da autoria."
+    },
+    {
+      "order_index": 2,
+      "is_repeatable": false,
+      "title": "Réu e fundamentos",
+      "description": "Antecedentes, Tema 506 e situação prisional."
+    },
+    {
+      "order_index": 3,
+      "is_repeatable": false,
+      "title": "Pena",
+      "description": "Só para condenação por tráfico.",
+      "condition": {
+        "logic": "AND",
+        "items": [
+          {
+            "question_order_index": 0,
+            "value": "Condenação por tráfico"
+          }
+        ]
+      }
+    },
+    {
+      "order_index": 4,
+      "is_repeatable": false,
+      "title": "Registro",
+      "description": "Data, trecho e dúvidas."
+    }
+  ],
+  "questions": [
+    {
+      "order_index": 0,
+      "section_order_index": 0,
+      "label": "1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?",
+      "description": "Veja o dispositivo. Condenação pelo art. 33, isolado ou com outros crimes: condenação. Outro: extinção da punibilidade, condenação só por outro crime, declínio de competência ou nulidade. Mais de um réu: anote o primeiro nomeado no dispositivo.",
+      "question_type": "categorical",
+      "required": true,
+      "options": {
+        "values": [
+          "Condenação por tráfico",
+          "Desclassificação para o art. 28",
+          "Absolvição",
+          "Outro"
+        ]
+      }
+    },
+    {
+      "order_index": 1,
+      "section_order_index": 0,
+      "label": "2. A sentença registra pedido da defesa de desclassificação para o art. 28?",
+      "description": "Sim se o relatório ou a fundamentação menciona o pedido, inclusive subsidiário. Não se a sentença não o menciona.",
+      "question_type": "boolean",
+      "required": true
+    },
+    {
+      "order_index": 2,
+      "section_order_index": 1,
+      "label": "3. Quais drogas foram apreendidas?",
+      "description": "Marque todas as apreendidas com o réu (laudo ou relatório). Crack: crack ou pedras de cocaína; cocaína: em pó. Não informado só sozinho.",
+      "question_type": "multichoice",
+      "required": true,
+      "options": {
+        "values": [
+          "Maconha",
+          "Cocaína",
+          "Crack",
+          "Outra",
+          "Não informado"
+        ]
+      }
+    },
+    {
+      "order_index": 3,
+      "section_order_index": 1,
+      "label": "4. Quantos gramas de maconha?",
+      "description": "Massa líquida do laudo definitivo (se só houver bruta, use a bruta). Some as porções e converta quilos em gramas. Em branco se a sentença não informa o peso.",
+      "question_type": "numeric",
+      "required": false,
+      "condition": {
+        "logic": "AND",
+        "items": [
+          {
+            "question_order_index": 2,
+            "value": "Maconha"
+          }
+        ]
+      }
+    },
+    {
+      "order_index": 4,
+      "section_order_index": 1,
+      "label": "5. Quantos gramas de cocaína e crack, somados?",
+      "description": "Mesmas regras da pergunta 4. Some cocaína e crack. Em branco se a sentença não informa o peso.",
+      "question_type": "numeric",
+      "required": false,
+      "condition": {
+        "logic": "OR",
+        "items": [
+          {
+            "question_order_index": 2,
+            "value": "Cocaína"
+          },
+          {
+            "question_order_index": 2,
+            "value": "Crack"
+          }
+        ]
+      }
+    },
+    {
+      "order_index": 5,
+      "section_order_index": 1,
+      "label": "6. Que indícios de comércio a sentença menciona?",
+      "description": "Marque os indícios que a sentença menciona ao discutir se houve tráfico, mesmo para afastá-los. Nenhum mencionado só sozinho.",
+      "question_type": "multichoice",
+      "required": true,
+      "options": {
+        "values": [
+          "Droga fracionada ou embalada",
+          "Dinheiro em notas trocadas",
+          "Balança ou outros petrechos",
+          "Local conhecido de venda",
+          "Denúncia anônima ou investigação prévia",
+          "Nenhum mencionado"
+        ]
+      }
+    },
+    {
+      "order_index": 6,
+      "section_order_index": 1,
+      "label": "7. A autoria se apoia principalmente no depoimento de policiais?",
+      "description": "Sim se os depoimentos dos policiais são o fundamento central da autoria e os demais elementos apenas os acompanham. Não se a sentença se apoia principalmente em confissão, outras testemunhas, interceptação, imagens ou outros elementos.",
+      "question_type": "boolean",
+      "required": true,
+      "condition": {
+        "logic": "OR",
+        "items": [
+          {
+            "question_order_index": 0,
+            "value": "Condenação por tráfico"
+          },
+          {
+            "question_order_index": 0,
+            "value": "Desclassificação para o art. 28"
+          }
+        ]
+      }
+    },
+    {
+      "order_index": 7,
+      "section_order_index": 1,
+      "label": "8. Houve prisão em flagrante?",
+      "description": "Veja o relatório (preso em flagrante delito). Não informado se a sentença nada diz.",
+      "question_type": "categorical",
+      "required": true,
+      "options": {
+        "values": [
+          "Sim",
+          "Não",
+          "Não informado"
+        ]
+      }
+    },
+    {
+      "order_index": 8,
+      "section_order_index": 2,
+      "label": "9. A sentença reconhece reincidência ou maus antecedentes?",
+      "description": "Sim se reconhece qualquer dos dois (dosimetria ou discussão do § 4º). Não se afirma que o réu é primário e de bons antecedentes. Não informado se é omissa.",
+      "question_type": "categorical",
+      "required": true,
+      "options": {
+        "values": [
+          "Sim",
+          "Não",
+          "Não informado"
+        ]
+      }
+    },
+    {
+      "order_index": 9,
+      "section_order_index": 2,
+      "label": "10. A sentença menciona o Tema 506 do STF ou o RE 635.659?",
+      "description": "Qualquer menção ao Tema 506, ao RE 635.659 ou ao critério dos 40 gramas de maconha, para aplicar ou afastar.",
+      "question_type": "boolean",
+      "required": true
+    },
+    {
+      "order_index": 10,
+      "section_order_index": 2,
+      "label": "11. O réu estava preso na data da sentença?",
+      "description": "Sim se a sentença mantém a preventiva, nega recorrer em liberdade a quem estava preso ou manda expedir alvará de soltura. Não se o réu respondeu em liberdade.",
+      "question_type": "categorical",
+      "required": true,
+      "options": {
+        "values": [
+          "Sim",
+          "Não",
+          "Não informado"
+        ]
+      }
+    },
+    {
+      "order_index": 11,
+      "section_order_index": 3,
+      "label": "12. Tráfico privilegiado (art. 33, § 4º)?",
+      "description": "Veja a terceira fase da dosimetria. Afastado: a sentença examina a causa de diminuição e a nega. Não discutido: não trata dela.",
+      "question_type": "categorical",
+      "required": true,
+      "options": {
+        "values": [
+          "Reconhecido",
+          "Afastado",
+          "Não discutido"
+        ]
+      }
+    },
+    {
+      "order_index": 12,
+      "section_order_index": 3,
+      "label": "13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?",
+      "description": "Anos × 12 + meses; ignore dias e multa. Use a pena do art. 33 antes da soma com outros crimes.",
+      "question_type": "numeric",
+      "required": true
+    },
+    {
+      "order_index": 13,
+      "section_order_index": 4,
+      "label": "14. Data da sentença",
+      "description": "Data da assinatura, no fim do documento ou na certificação eletrônica.",
+      "question_type": "date",
+      "required": true
+    },
+    {
+      "order_index": 14,
+      "section_order_index": 4,
+      "label": "15. Trecho e dúvidas",
+      "description": "Opcional. Copie o trecho que sustenta a resposta mais difícil, com o número da pergunta, e registre dúvidas de classificação. Fora da concordância e da avaliação da LLM.",
+      "question_type": "freetext",
+      "required": false,
+      "exclude_from_eval": true
+    }
+  ]
+}

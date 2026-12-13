@@ -1,0 +1,170 @@
+---
+title: "Jurimetria II"
+subtitle: "Esmat · Oficina de anotação · Tráfico ou porte?"
+date: 2026-12-14
+date-format: "[Versão de] DD/MM/YYYY"
+lang: pt-BR
+---
+
+## De onde vêm os dados de uma árvore? {#arvore}
+
+:::: {.columns}
+::: {.column width="52%"}
+```{mermaid}
+%%| fig-width: 6.5
+flowchart TD
+  A["Câmara"] -->|16ª| B["Antecedentes"]
+  A -->|11ª| C["…"]
+  B -->|sim| D["Provido<br/>ou improvido"]
+  B -->|não| E["Provido<br/>ou improvido"]
+```
+:::
+::: {.column width="48%"}
+- **Árvore de decisão** com 279 acórdãos do TJSP
+  - pedido de desclassificação de tráfico para porte
+  - quantidade, droga, antecedentes e câmara
+  - melhor corte da quantidade: 35,7 g
+- **Antes do modelo, alguém leu cada acórdão**
+  - com que regras?
+  - outra pessoa chegaria às mesmas respostas?
+:::
+::::
+
+::: {.foco}
+Hoje construímos a base. O modelo vem depois.
+:::
+
+::: {.notes}
+3 min · Exemplo de José de Jesus Filho, apresentação "Árvore de decisão aplicada ao direito". O esquema reproduz só a primeira divisão (câmara, a de menor impureza de Gini) e o ramo da 16ª Câmara; o corte de 35,7 g foi calculado sobre a base inteira. Usar só como motivação: perguntar à turma quem decidiu que um acórdão tinha "antecedentes" e como saberíamos se a leitura se repete.
+:::
+
+## Nossa pergunta {#pergunta}
+
+**Que elementos da sentença acompanham a condenação por tráfico ou a desclassificação para porte?**
+
+- **Lei nº 11.343/2006, art. 28, § 2º:** o juiz considera
+  - natureza e quantidade da droga
+  - local e condições da ação
+  - circunstâncias sociais e pessoais, conduta e antecedentes
+- **Tema 506 do STF (RE 635.659, 2024)**
+  - presunção de uso até 40 g de maconha, salvo prova de comércio
+- **Nossa base:** sentenças de primeira instância, uma linha por sentença e réu
+
+::: {.notes}
+3 min · Mostrar que cada critério legal vira uma ou mais perguntas do livro de códigos. Diferença em relação ao exemplo: partimos da sentença, não do acórdão, e de casos posteriores ao Tema 506.
+:::
+
+## Do texto ao dado {#percurso}
+
+```{=html}
+<div class="percurso">
+<div><b>Hoje</b><strong>Instrumento</strong>Livro de códigos, pré-teste em grupo e versão congelada.</div>
+<div><b>Hoje</b><strong>Leitura</strong>Duas pessoas leem cada sentença, sem conversar.</div>
+<div><b>Amanhã</b><strong>Validação</strong>Concordância, adjudicação e o modelo de linguagem como codificador.</div>
+</div>
+```
+
+::: {.foco}
+Conceitos: [slides do capítulo Análise de conteúdo (P3C02)](https://jurimetria-usp.github.io/livro/slides/construcao-dados/analise-conteudo/index.html).
+:::
+
+::: {.notes}
+2 min · Unidade de análise, variável, livro de códigos e confiabilidade vêm dos slides do P3C02. Lembrar a exigência de Krippendorff: discutir um caso durante a anotação contamina a medida. A conversa fica para o pré-teste e para a adjudicação.
+:::
+
+## O livro de códigos {#livro-codigos}
+
+| Seção | Perguntas | Tipos |
+| --- | --- | --- |
+| Desfecho e pedido | 1 e 2 | escolha única, sim ou não |
+| Apreensão e prova | 3 a 8 | múltipla escolha, número, sim ou não |
+| Réu e fundamentos | 9 a 11 | escolha única, sim ou não |
+| Pena (só se condenado por tráfico) | 12 e 13 | escolha única, número |
+| Registro | 14 e 15 | data, texto livre |
+
+::: {.foco}
+O tipo da pergunta define a medida de concordância: alfa nominal, alfa com distância MASI ou ICC.
+:::
+
+::: {.notes}
+3 min · Percorrer o livro de códigos na projeção. As perguntas 4, 5, 7, 12 e 13 são condicionais: aparecem conforme respostas anteriores e têm menos casos para medir a concordância.
+:::
+
+## Três regras para responder {#regras}
+
+- **"Não" é diferente de "não informado"**
+  - réu declarado primário: "Não" para reincidência
+  - sentença omissa: "Não informado"
+- **Relatar não é reconhecer**
+  - a defesa pede, a acusação alega, o juiz decide
+- **Mais de um réu**
+  - anote o primeiro réu nomeado no dispositivo
+
+::: {.foco}
+Responda pelo que a sentença diz, não pelo que costuma acontecer.
+:::
+
+::: {.notes}
+2 min · Essas regras previnem a maior parte das divergências evitáveis (P3C02, "O livro de códigos"). A pergunta 7, sobre o depoimento policial, é interpretativa de propósito: esperamos divergência.
+:::
+
+## Pré-teste {#preteste}
+
+1. Cada pessoa lê sozinha a sentença projetada e responde ao questionário (10 min)
+2. A turma compara as respostas, pergunta por pergunta
+3. Anotamos o que falta ou confunde
+   - opção ausente
+   - orientação ambígua
+   - pergunta que ninguém consegue responder pelo texto
+4. Ajustamos e congelamos a versão 1.0
+
+::: {.foco}
+As sentenças do pré-teste não entram na medida de concordância.
+:::
+
+::: {.notes}
+25 min para as duas sentenças. Registrar as mudanças na tabela "Registro de alterações" do livro de códigos. Depois do ajuste, atualizar e travar o questionário no validador antes de liberar a anotação.
+:::
+
+## Anotação independente {#anotacao}
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Acesse** <https://labped.direitorp.usp.br>
+- **Minhas Anotações Pendentes** → **Anotar**
+- PDF à esquerda, questionário à direita
+- Respostas salvas automaticamente; **Submeter** ao final
+:::
+::: {.column width="45%"}
+- **4 a 5 sentenças** por pessoa
+- **Duas leituras** por sentença, sorteadas
+- **Sem conversa** sobre os casos
+- **Dúvidas** na pergunta 15
+:::
+::::
+
+::: {.foco}
+**60 minutos** · Amanhã compararemos as leituras.
+:::
+
+::: {.notes}
+60 min de anotação. Circular pela sala para resolver problemas de acesso, não de classificação. Dúvidas de classificação vão para a pergunta 15. Guia de uma página: wiki/anotacao/guia-plataforma.md.
+:::
+
+## Amanhã {#amanha}
+
+- **Onde vamos discordar?**
+  - quantidade e drogas: concordância alta esperada
+  - depoimento policial e indícios de comércio: concordância menor
+- **Adjudicação**
+  - uma terceira pessoa decide, com a sentença inteira à vista
+- **O modelo de linguagem anota como nós?**
+  - ajustar o prompt em um conjunto, testar em outro
+
+::: {.foco}
+Faça sua aposta: qual pergunta terá o menor alfa?
+:::
+
+::: {.notes}
+5 min de fechamento. Registrar as apostas para retomar no item 4.
+:::
