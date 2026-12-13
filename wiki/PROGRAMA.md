@@ -2,7 +2,7 @@
 
 **Ementa para revisão dos autores · 24 horas · 3 dias de 8 horas**
 
-O curso acompanha uma pesquisa desde a leitura de decisões até a interpretação dos resultados. Os participantes organizam um projeto, transformam textos em dados, definem quais processos entram na análise e escolhem um modelo de acordo com a pergunta jurídica. Na oficina final, justificam essas escolhas e apresentam as limitações da conclusão.
+O curso acompanha uma pesquisa desde a leitura de decisões até a interpretação dos resultados. Os participantes organizam um projeto, transformam textos em dados, definem quais processos entram na análise e escolhem um modelo de acordo com a pergunta jurídica. Na oficina final, cada participante trabalhará com um tema de sua escolha.
 
 | Dia | Manhã · 4h | Tarde · 4h |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Os tempos internos, os exemplos e as entregas são propostas. Os links indicam t
 
 ### 1. Manhã · Recapitulação e instalação do ambiente · 4h
 
-- **2h** — [Abertura e organização dos trabalhos](recapitulacao/bloco-01.qmd) (15 min). Nos 105 minutos seguintes, retomar fundamentos, Priest e Klein, estruturação dos dados, estatística, análise descritiva e tempo do processo. Encerrar com os próximos passos.
+- **2h** — Apresentação do curso e organização dos trabalhos (15 min), incluindo a escolha do tema da oficina por cada participante. Nos 105 minutos seguintes, retomar fundamentos, Priest e Klein, estruturação dos dados, estatística, análise descritiva e tempo do processo. Encerrar com os próximos passos.
 - **2h** — Instalar e verificar as ferramentas do ecossistema. Conferir R, Python, Positron e Quarto, configurar Git e acesso ao GitHub e discutir os limites de acesso dos agentes de IA. Testar a geração de um HTML.
 
 **Resultado esperado** — Cada participante consegue abrir o projeto e identificar eventuais pendências de instalação.
@@ -129,21 +129,11 @@ Concluir as leituras independentes. Comparar respostas por pergunta, calcular a 
 | --- | --- | --- |
 | P5C03 | [Modelos para o tempo do processo](https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html) | [Slides](https://jurimetria-usp.github.io/livro/slides/explicacao-fenomeno/modelos-duracao/index.html) |
 
-### 11. Tarde · Oficina prática em grupos · 4h
+### 11. Tarde · Oficina prática · 4h
 
-Cada grupo escolhe uma pergunta dos itens 6 a 10 e trabalha com uma base didática adequada. A pequena amostra de anotações serve para discutir a qualidade da mensuração. Para estimar os modelos, usar bases previamente preparadas.
+Cada participante escolherá um tema de seu interesse para aplicar os conhecimentos do curso. O coautor detalhará a dinâmica da oficina, a organização dos trabalhos e os produtos esperados. Atualizaremos o roteiro após essa definição.
 
-| Tempo | Trabalho do grupo |
-| --- | --- |
-| 30 min | Formular a pergunta e definir população, unidade de análise e desfecho. |
-| 45 min | Conferir o dicionário, as exclusões, os valores ausentes e o número de processos. |
-| 1h15 | Descrever os dados, justificar o método e gerar uma tabela ou figura. |
-| 45 min | Produzir uma nota técnica em Quarto. Pedir a outro grupo que confira a interpretação. |
-| 45 min | Apresentar os resultados e discutir o que os dados permitem concluir. |
-
-**Entrega proposta** — Arquivo Quarto e relatório HTML com pergunta, fonte, critérios de seleção, código, resultado e limitações. Na revisão, conferir se o método responde à pergunta e se a conclusão pode ser reproduzida.
-
-**Referências** — Usar o capítulo do método escolhido nos itens 6 a 10 e os dois apoios abaixo.
+**Referências de apoio**
 
 | Código | Capítulo do Livro | Apresentação |
 | --- | --- | --- |
@@ -155,4 +145,4 @@ Cada grupo escolhe uma pergunta dos itens 6 a 10 e trabalha com uma base didáti
 - Recapitulação de Jurimetria I e lista de verificação do ambiente.
 - Decisões autorizadas para uso didático, formulário de anotação e livro de códigos.
 - Bases, dicionários e scripts para os exemplos jurídicos de logit e Poisson. O capítulo de modelos avançados fornece o método. Os exemplos propostos para a Esmat precisam ser preparados.
-- Roteiro da oficina final e modelo de nota técnica.
+- Roteiro da oficina final após o detalhamento pelo coautor.
