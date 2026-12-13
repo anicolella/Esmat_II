@@ -8,15 +8,12 @@ Antes de criar ou revisar uma apresentação, releia o [protocolo de slides do L
 
 - Consulte primeiro o catálogo abaixo. Use os slides existentes para o conteúdo geral e prepare em Quarto apenas o complemento necessário à aula, ao exemplo ou à oficina.
 - Confira a autoria e a data da apresentação da Esmat. Os dados de capa, os caminhos e o script de verificação citados no protocolo pertencem ao projeto do Livro.
-- Vincule o complemento e as referências na linha da atividade. Mantenha os capítulos e os botões do Livro intactos.
+- Vincule o complemento e as referências no item da atividade. Mantenha os capítulos e os botões do Livro intactos.
 - Execute análises e renderize somente com autorização. Depois, confira a capa, os links e a legibilidade do HTML em tela cheia.
 
 ## Atividades do curso
 
-A programação ainda será definida. Inclua uma linha por atividade e vincule os arquivos correspondentes.
-
-| Aula ou oficina | Capítulos e slides do Livro | Slides e exemplos da Esmat | Base de dados | Trabalho e entrega |
-| --- | --- | --- | --- | --- |
+[Programa de 24 horas para revisão](PROGRAMA.md) · O programa organiza os três dias e vincula cada atividade aos capítulos e slides do Livro. Acrescente os materiais da Esmat ao item correspondente quando estiverem prontos.
 
 ## Aprendizados
 
@@ -24,7 +21,7 @@ Registre aqui o que surgiu na prática e o que vale rever. Se houver uma sugest�
 
 ## Capítulos e slides disponíveis
 
-Este catálogo reúne as apresentações encontradas nos capítulos do Livro. A seleção para cada oficina será feita durante o planejamento.
+Este catálogo reúne as apresentações encontradas nos capítulos do Livro. A seleção para o curso consta no programa.
 
 | Código | Capítulo | Apresentação |
 | --- | --- | --- |
