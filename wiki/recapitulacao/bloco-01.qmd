@@ -1,0 +1,95 @@
+﻿---
+title: "Jurimetria II"
+subtitle: "Esmat · Da Jurimetria I à Jurimetria II"
+date: 2026-12-13
+date-format: "[Versão de] DD/MM/YYYY"
+lang: pt-BR
+
+---
+
+## Quanto tempo leva um processo? {#pergunta}
+
+:::: {.columns}
+::: {.column width="46%"}
+**Três processos distribuídos no mesmo dia.**
+
+- Dois já terminaram.
+- Um continua em andamento.
+- Se calcularmos a média apenas dos encerrados, quem fica de fora?
+:::
+::: {.column width="54%"}
+![Exemplo didático com três processos fictícios.](tempos.svg){width=100%}
+:::
+::::
+
+::: {.foco}
+Vamos transformar uma pergunta jurídica em dados, escolher um método e explicar o que o resultado permite concluir.
+:::
+
+::: {.notes}
+3 min · Peça à turma uma resposta antes de revelar a dificuldade. A média de 6 meses descreve A e B. C já acumula 12 meses e ainda não conhecemos sua duração final. Pergunte qual informação seria perdida se o excluíssemos. Retome o exemplo no bloco sobre tempo do processo. Apoio conceitual no P4C03.
+:::
+
+## Três dias de trabalho {#programa}
+
+```{=html}
+<div class="agenda">
+<div></div><strong>Dia 1 · Construir</strong><strong>Dia 2 · Modelar</strong><strong>Dia 3 · Interpretar</strong>
+<b>Manhã<br>4h</b><div>Recapitulação (2h)<br>Instalação e testes (2h)</div><div>Concordância entre leitores e número de processos</div><div>Curvas de sobrevivência e modelo de Cox</div>
+<b>Tarde<br>4h</b><div>Uso do ambiente (2h)<br>Anotação de decisões (2h)</div><div>Modelos lineares, logísticos e de contagem</div><div>Oficina em grupos e apresentação dos resultados</div>
+</div>
+```
+
+::: {.foco}
+**24 horas** · A anotação começa no primeiro dia. No segundo, vamos comparar as leituras e conferir os dados.
+:::
+
+::: {.notes}
+2 min · Mostrar como ler o quadro por dia. Na manhã de hoje, reservar duas horas para a aula de recapitulação e duas para verificar o ambiente. O exemplo integrado da tarde segue o P2C06.
+:::
+
+## Como vamos trabalhar? {#anotacao}
+
+**Na oficina de anotação, duas pessoas leem a mesma decisão.**
+
+![Duas leituras independentes convergem na comparação das fichas.](leituras.svg){width=96%}
+
+::: {.foco}
+Se as respostas divergirem, voltamos ao trecho da decisão. A dúvida está no texto, na categoria ou na regra de classificação?
+:::
+
+::: {.notes}
+3 min · Proposta de dinâmica do P3C02. Antes da leitura individual, testar o livro de códigos com a turma. Preservar as duas respostas originais. Se necessário, pedir uma terceira leitura e registrar a justificativa da decisão final. Explicar que a pequena amostra serve para aprender a medir.
+:::
+
+## Uma pergunta para cada grupo {#oficina}
+
+Na oficina final, cada grupo escolhe uma pergunta e trabalha com uma base didática preparada para a análise.
+
+```{=html}
+<div class="metodos">
+<div>Como varia o valor médio da indenização?</div><b>Regressão linear</b>
+<div>Qual é a probabilidade de procedência?</div><b>Regressão logística</b>
+<div>Quantos processos entram por mês?</div><b>Regressão de Poisson</b>
+<div>Quanto tempo os processos ficam pendentes?</div><b>Kaplan–Meier e Cox</b>
+</div>
+```
+
+::: {.notes}
+3 min · Convidar os participantes a escolher uma pergunta. Para cada uma, identificar a unidade de análise e o tipo de resposta. Na última, Kaplan–Meier estima a curva de pendência e Cox compara taxas de encerramento. As bases para os modelos serão distintas do pequeno exercício de anotação.
+:::
+
+## O que vamos apresentar? {#entrega}
+
+```{=html}
+<div class="produto"><div class="folha"><small>OFICINA  /  NOTA TÉCNICA</small><h3>Tempo do processo</h3><p>Quais processos continuam pendentes?</p><div class="linha">A <i style="width:25%"></i> 4 meses</div><div class="linha">B <i style="width:50%"></i> 8 meses</div><div class="linha">C <i style="width:75%"></i> ≥ 12</div><small>Exemplo fictício · C ainda em curso</small></div>
+<div><strong>Proposta de entrega em grupo</strong><ol><li>Formular a pergunta e justificar a seleção dos processos.</li><li>Apresentar uma tabela ou figura e explicar o resultado.</li><li>Indicar uma limitação e pedir a outro grupo que confira a análise.</li></ol><p><b>Arquivos</b> · Fonte Quarto e relatório HTML.</p></div></div>
+```
+
+::: {.foco}
+Voltando ao exemplo, o que precisamos recordar de Jurimetria I para incluir o processo C na análise?
+:::
+
+::: {.notes}
+3 min · Usar a miniatura como exemplo de comunicação, sem estimar um modelo com três casos. Pedir que outro grupo confira se o texto corresponde à figura e se o código reproduz a análise. Retomar a escolha da população e a passagem da pergunta aos dados no bloco seguinte.
+:::

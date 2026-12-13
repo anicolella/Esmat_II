@@ -16,10 +16,8 @@ Os tempos internos, os exemplos e as entregas são propostas. Os links indicam t
 
 ### 1. Manhã · Recapitulação e instalação do ambiente · 4h
 
-- **30 min** — Retomar Jurimetria I com uma pergunta sobre processos judiciais. Identificar a população, a unidade de análise e a evidência necessária. Preparar os slides específicos em etapa posterior.
-- **1h30** — Apresentar as funções de R, Python, Positron e Quarto. Instalar ou verificar as ferramentas e selecionar os interpretadores.
-- **1h** — Configurar Git e acesso ao GitHub. Distinguir arquivos compartilháveis, dados restritos e credenciais. Apresentar os agentes de IA e os limites de acesso ao projeto.
-- **1h** — Verificar o ambiente em cada computador. Abrir uma pasta, executar um comando em cada linguagem, gerar um HTML de teste e conferir o estado do repositório local.
+- **2h** — [Abertura e organização dos trabalhos](recapitulacao/bloco-01.qmd) (15 min). Nos 105 minutos seguintes, retomar fundamentos, Priest e Klein, estruturação dos dados, estatística, análise descritiva e tempo do processo. Encerrar com os próximos passos.
+- **2h** — Instalar e verificar as ferramentas do ecossistema. Conferir R, Python, Positron e Quarto, configurar Git e acesso ao GitHub e discutir os limites de acesso dos agentes de IA. Testar a geração de um HTML.
 
 **Resultado esperado** — Cada participante consegue abrir o projeto e identificar eventuais pendências de instalação.
 

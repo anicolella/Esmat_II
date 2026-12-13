@@ -1,0 +1,221 @@
+﻿/*-- scss:defaults --*/
+
+$azul-profundo: #071739;
+$azul-ardosia: #4b6382;
+$azul-nevoa: #a4b5c4;
+$cinza-perola: #cdd5db;
+$bronze: #a68868;
+$areia: #e3c39d;
+$papel: #f8f5ef;
+$branco: #ffffff;
+$texto: #172033;
+$verde-exemplo: #a1c2bb;
+
+$body-bg: $papel;
+$body-color: $texto;
+$link-color: #345b7e;
+$selection-bg: $areia;
+$presentation-heading-font: Georgia, "Times New Roman", serif;
+$presentation-heading-color: $azul-profundo;
+$presentation-heading-font-weight: 700;
+$presentation-font-size-root: 34px;
+$font-family-sans-serif: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+$font-family-monospace: "Cascadia Code", Consolas, monospace;
+$code-color: $azul-profundo;
+
+/*-- scss:rules --*/
+
+.reveal {
+  letter-spacing: 0.002em;
+  line-height: 1.45;
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal .slides section {
+  padding: 0.25rem 0.5rem;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  letter-spacing: -0.018em;
+  text-transform: none;
+}
+
+.reveal .slides section:not(.title-slide) > h2 {
+  color: $azul-profundo;
+  border-bottom: 0.14rem solid $bronze;
+  padding-bottom: 0.38rem;
+  margin-bottom: 0.8rem;
+  width: 100%;
+}
+
+.reveal h3 {
+  color: $azul-ardosia;
+}
+
+.reveal .title-slide {
+  color: $branco;
+}
+
+.reveal .title-slide h1,
+.reveal .title-slide .author,
+.reveal .title-slide .date {
+  color: $branco;
+}
+
+.reveal .title-slide .subtitle {
+  color: $cinza-perola;
+}
+
+.reveal .slides section.capitulo {
+  color: $azul-profundo;
+}
+
+.reveal .slides section.secao {
+  color: $branco;
+}
+
+.reveal .slides section.exemplo {
+  color: $azul-profundo;
+}
+
+.reveal .slides section.secao h1,
+.reveal .slides section.secao h2 {
+  color: $branco;
+}
+
+.reveal .slides section.capitulo h1,
+.reveal .slides section.capitulo h2,
+.reveal .slides section.exemplo h1,
+.reveal .slides section.exemplo h2 {
+  color: $azul-profundo;
+}
+
+.reveal blockquote {
+  color: $azul-ardosia;
+  border-left: 0.22rem solid $bronze;
+  border-radius: 0 0.5rem 0.5rem 0;
+  background: rgba($areia, 0.2);
+  padding: 0.7rem 0.95rem;
+}
+
+.reveal ul li::marker,
+.reveal ol li::marker {
+  color: $bronze;
+}
+
+.reveal table {
+  border: 1px solid rgba($azul-ardosia, 0.16);
+  background: rgba($branco, 0.78);
+  box-shadow: 0 0.22rem 0.65rem rgba($azul-profundo, 0.06);
+}
+
+.reveal table thead {
+  color: $branco;
+  background: $azul-profundo;
+}
+
+.reveal table th,
+.reveal table td {
+  padding: 0.42rem 0.55rem;
+}
+
+.reveal .quarto-figure,
+.reveal p:has(> img) {
+  text-align: center;
+}
+
+.reveal img {
+  border-radius: 0.45rem;
+}
+
+.reveal code {
+  border-radius: 0.2rem;
+}
+
+.reveal .slides .codigo-projecao {
+  box-sizing: border-box;
+  padding: .35em .55em;
+  border: 1px solid #cdd5db;
+  border-left: 4px solid #4b6382;
+  border-radius: 12px;
+  background: #eef3f7;
+  text-align: left;
+}
+
+.reveal .slides .codigo-projecao > p:first-child {
+  margin: .1em 0;
+  font-size: calc(1em - .5pt);
+}
+
+.reveal .slides .codigo-projecao pre {
+  width: 100%;
+  max-height: 470px;
+  overflow: auto;
+  background: #fff;
+  font-size: calc(.49em - .5pt);
+}
+
+.reveal .slides .codigo-projecao pre code {
+  max-height: none;
+  background: transparent;
+}
+
+.reveal .slides .resultado-projecao {
+  max-height: 510px;
+  overflow: auto;
+  font-size: .76em;
+}
+
+.reveal .slides .resultado-projecao img {
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.reveal .slides .resultado-projecao table {
+  font-size: .68em;
+}
+
+.reveal .slides .resultado-projecao .cell-output-stdout pre,
+.reveal .slides .resultado-projecao .cell-output-stdout code {
+  background: #fff;
+}
+
+.reveal .slide-logo {
+  max-height: 2.2rem !important;
+  right: 1rem !important;
+  bottom: 0.7rem !important;
+}
+
+.reveal .slide-number {
+  color: $azul-ardosia;
+  background: transparent;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+}
+
+
+/* Esmat II */
+.reveal .foco{background:#e2edf5;border-left:7px solid #345b7e;padding:16px 26px;margin-top:24px;font-size:30px}
+.reveal .foco p,.reveal figure,.reveal .column p{margin:0}
+.reveal figure img{margin:0}
+.reveal figcaption{font-size:22px;color:#4b6382}
+.agenda,.metodos,.produto{display:grid;gap:10px;font-size:30px;line-height:1.32;margin:32px 0}
+.agenda{grid-template-columns:130px repeat(3,1fr)}
+.agenda>*{padding:24px 18px}
+.agenda strong,.metodos b{background:#071739;color:white}
+.agenda div:not(:first-child),.metodos div{background:#e1eaf2}
+.agenda>b{color:#345b7e}
+.metodos{grid-template-columns: 1.9fr 1fr}
+.metodos>*{padding:19px 30px}
+.produto{grid-template-columns:42% 53%;gap:5%;align-items:center}
+.folha{background:white;padding:32px 40px;border-top:8px solid #a68868;box-shadow:0 8px 24px #0717391a}
+.reveal .folha small{font-size:21px;color:#345b7e}
+.reveal .folha h3{font-size:38px;margin:12px 0}
+.linha{display:flex;align-items:center;gap:12px;font-size:23px;margin-bottom:12px}
+.linha i{background:#345b7e;height:14px}
+.linha:last-of-type i{background:#39786e}
+.reveal .produto li{margin:12px 0}
