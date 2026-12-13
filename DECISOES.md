@@ -1,0 +1,9 @@
+﻿# Decisões do curso
+
+## 13 de dezembro de 2026
+
+- O Esmat II tem repositório independente. O Livro fica em `../../Livro` e é a referência principal.
+- Os slides do Livro são a base das aulas. O curso terá também slides específicos em Quarto, oficinas e exemplos próprios da Esmat, reunidos em `wiki/`.
+- Concentramos em `wiki/` a organização das aulas práticas, oficinas, bases de dados, orientações para os trabalhos e aprendizados. A programação e a forma de registrar os aprendizados continuam em aberto.
+- Sugestões para o Livro ficam no curso até avaliação dos autores. Mantemos a revisão por etapas, a atribuição das fontes e a redação direta e precisa.
+- O assistente pode fazer commits e sincronizar o curso com o GitHub. A consulta ao remoto antes de cada sessão protege as contribuições dos coautores. O procedimento consta em [AGENTS.md](AGENTS.md).
