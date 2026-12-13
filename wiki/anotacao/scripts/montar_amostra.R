@@ -76,8 +76,11 @@ amostra <- amostra |>
     .default = "anotação"
   ))
 
-# Cópias para o pré-teste e para o envio ao validador
-walk(c("preteste", "upload"), \(p) dir.create(file.path(pasta, p), showWarnings = FALSE))
+# Cópias para o pré-teste e para o envio ao validador (as pastas são refeitas)
+walk(c("preteste", "upload"), \(p) {
+  dir.create(file.path(pasta, p), showWarnings = FALSE)
+  unlink(list.files(file.path(pasta, p), pattern = "\\.pdf$", full.names = TRUE))
+})
 amostra |>
   filter(uso != "excluída (duplicada)") |>
   mutate(

@@ -29,20 +29,27 @@ A pergunta se inspira na apresentação "Árvore de decisão aplicada ao direito
 - [questionario.json](questionario.json): o mesmo questionário, para importar no validador.
 - [Guia da plataforma](guia-plataforma.md): uma página para os participantes.
 - [anotacao.qmd](anotacao.qmd): slides complementares (o caso, o livro de códigos e as regras da anotação).
+- [scripts/coletar_cjpg_tjsp.R](scripts/coletar_cjpg_tjsp.R): coleta as sentenças e sorteia a amostra.
 - [scripts/montar_amostra.R](scripts/montar_amostra.R): organiza os PDFs e separa o pré-teste.
 
-**Dados.** O plano A usa sentenças de tráfico do TJTO de 2025–2026, baixadas pelo navegador no [portal de jurisprudência](https://jurisprudencia.tjto.jus.br/consulta) (aba sentenças, assunto "Tráfico de Drogas e Condutas Afins"). O portal bloqueia a coleta automática, e não tentamos contorná-lo. O plano B usa o banco de sentenças do TJSP, com o pacote `tjsp`. Os PDFs ficam em `dados/`, fora do git, porque trazem nomes de réus. As decisões judiciais são atos oficiais (Lei nº 9.610/1998, art. 8º, IV), mas não exibimos nomes nos slides.
+**Dados.** Sentenças de tráfico do Banco de Sentenças (CJPG) do TJSP, com assunto "Tráfico de Drogas e Condutas Afins" (código 3608). São ações por tráfico (procedimento da Lei Antitóxicos ou ordinário) disponibilizadas entre 1º e 7/11/2026. A amostra tem 59 sentenças de mérito, uma por processo, com 8 a 35 mil caracteres, o que permite lê-las em 12 a 15 minutos. O sorteio é estratificado pelo desfecho apontado numa triagem automática do dispositivo: 36 condenações, 12 absolvições e todas as 11 desclassificações elegíveis (a cota era 14). Duas sentenças vão para o pré-teste e 57 para a anotação. O script [coletar_cjpg_tjsp.R](scripts/coletar_cjpg_tjsp.R) refaz a coleta e registra os critérios.
+
+- **Por que não o TJTO.** O [portal de jurisprudência do TJTO](https://jurisprudencia.tjto.jus.br/consulta) bloqueia o acesso automatizado e passou a exigir CAPTCHA durante os testes de 13/12/2026, por isso não houve coleta. Para uma base do TJTO, o caminho é o pedido institucional por meio da Esmat.
+- **Recortes da amostra.** O recorte por tamanho e a exclusão do juizado servem à oficina e devem ser declarados em qualquer análise.
+- **Estratificação e pesos.** A desclassificação é rara (cerca de 2,5% das sentenças com texto na busca) e quase não apareceria num sorteio simples. A amostra a sobrerrepresenta. Proporções e modelos (itens 5 e 7) devem usar o peso gravado em `dados/tjsp/coleta.csv`.
+- **Texto ausente na busca.** Quase metade dos documentos aparece na busca sem texto. Para não restringir a amostra às que têm texto (P3C02), baixamos o PDF desses documentos antes do sorteio. Eram certidões de trânsito em julgado, de uma página, e não sentenças.
+- **Guarda dos arquivos.** Os PDFs e as bases ficam em `dados/`, fora do git, porque trazem nomes de réus. As decisões judiciais são atos oficiais (Lei nº 9.610/1998, art. 8º, IV), mas não exibimos nomes nos slides.
 
 **Plataforma.** Validador (LegalAnno), em <https://labped.direitorp.usp.br>, com contas criadas pelos professores. O validador lê o PDF ao lado do questionário, calcula o alfa de Krippendorff por pergunta, monta a fila de adjudicação e avalia prompts com separação entre desenvolvimento e teste.
 
 ### Lista de preparação dos professores
 
-1. Baixar cerca de 60 sentenças em `dados/sentencas/` e rodar `Rscript wiki/anotacao/scripts/montar_amostra.R` a partir da raiz do projeto.
+1. A partir da raiz do projeto, rodar `Rscript wiki/anotacao/scripts/coletar_cjpg_tjsp.R 01/11/2026 07/11/2026` e depois `Rscript wiki/anotacao/scripts/montar_amostra.R`.
 2. Criar o projeto no validador: estilo IAA, atribuição aleatória.
 3. Importar `questionario.json` na aba Questionário. Depois:
    - marcar a pergunta 15 como fora da avaliação, porque o importador não lê esse campo;
    - conferir as condições das perguntas 4, 5 e 7 e da seção Pena.
-4. Enviar os PDFs de `dados/upload/`. Os 2 do pré-teste ficam de fora e vão para a projeção.
+4. Enviar os PDFs de `dados/upload/`. Os 2 do pré-teste ficam de fora e vão para a projeção. Envie só o número de sentenças que a turma consegue ler, cerca de 1,5 por participante (cada uma com 2 leitores, ou seja, 3 por pessoa). A atribuição aleatória distribui todos os documentos do projeto e sorteia os leitores de cada um de forma independente, então confira a carga por pessoa e equilibre à mão, se preciso. As demais sentenças ficam para uma segunda rodada. A LLM só pode ser avaliada nas sentenças com padrão-ouro.
 5. Separar 70% para desenvolvimento e 30% para teste (aba Documentos).
 6. Criar as contas e incluir todos como anotadores e adjudicadores.
 7. Fazer uma anotação de prática completa e conferir a exportação CSV.
@@ -57,7 +64,7 @@ A pergunta se inspira na apresentação "Árvore de decisão aplicada ao direito
 | 15 min | A pergunta do projeto: "de onde vêm os dados de uma árvore de decisão?" Unidade de análise, livro de códigos e confiabilidade, com os slides do P3C02 e o complemento da Esmat |
 | 25 min | Pré-teste em grupo com as 2 sentenças projetadas: cada pessoa responde sozinha, depois a turma compara e propõe ajustes. As sentenças do pré-teste não entram na concordância |
 | 10 min | Ajustar o livro de códigos (versão 1.0), atualizar e travar o questionário, distribuir os acessos |
-| 60 min | Anotação independente: 2 leitores por sentença, 4 a 5 sentenças por pessoa, sem conversa sobre os casos |
+| 60 min | Anotação independente: 2 leitores por sentença, 3 a 4 sentenças por pessoa (5 a 15 páginas cada), sem conversa sobre os casos |
 | 10 min | Registrar dúvidas na pergunta 15; guardar as respostas para o dia seguinte |
 
 **O que conferir antes de avançar:** todas as pessoas abriram uma sentença, viram as seções condicionais aparecerem e salvaram uma resposta.
@@ -96,6 +103,5 @@ A pergunta se inspira na apresentação "Árvore de decisão aplicada ao direito
 ## Pendências
 
 - Aval dos responsáveis para substituir o exemplo de pronúncias.
-- Escolha entre o plano A e o plano B e download das sentenças.
 - Lista de participantes para a criação das contas.
 - Renderização dos slides complementares, só com autorização.
