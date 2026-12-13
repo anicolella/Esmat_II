@@ -16,7 +16,7 @@ Os tempos internos, os exemplos e as entregas são propostas. Os links indicam t
 
 ### 1. Manhã · Recapitulação e instalação do ambiente · 4h
 
-- **2h** — [Apresentação e organização do curso](recapitulacao/bloco-01.qmd) (15 min), incluindo a escolha do tema da oficina por cada participante. Nos 105 minutos seguintes, retomar fundamentos, Priest e Klein, estruturação dos dados, estatística, análise descritiva e tempo do processo. Encerrar com os próximos passos.
+- **2h** — [Aula 1 · Apresentação e recapitulação de Jurimetria I](recapitulacao/aula-01.qmd). Uma única apresentação reúne a abertura (15 min), os fundamentos (15 min), Priest e Klein (15 min), limpeza e estruturação (15 min), estatística (15 min), análise descritiva (15 min), Kaplan–Meier (20 min) e a transição para os modelos explicativos (10 min).
 - **2h** — Instalar e verificar as ferramentas do ecossistema. Conferir R, Python, Positron e Quarto, configurar Git e acesso ao GitHub e discutir os limites de acesso dos agentes de IA. Testar a geração de um HTML.
 
 **Resultado esperado** — Cada participante consegue abrir o projeto e identificar eventuais pendências de instalação.
@@ -142,7 +142,7 @@ Cada participante escolherá um tema de seu interesse para aplicar os conhecimen
 
 ## Materiais específicos a preparar após a revisão
 
-- Recapitulação de Jurimetria I e lista de verificação do ambiente.
+- Lista de verificação do ambiente.
 - Decisões autorizadas para uso didático, formulário de anotação e livro de códigos.
 - Bases, dicionários e scripts para os exemplos jurídicos de logit e Poisson. O capítulo de modelos avançados fornece o método. Os exemplos propostos para a Esmat precisam ser preparados.
 - Roteiro da oficina final após o detalhamento pelo coautor.
