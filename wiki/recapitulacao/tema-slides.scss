@@ -203,16 +203,20 @@ $code-color: $azul-profundo;
 .reveal .foco p,.reveal figure,.reveal .column p{margin:0}
 .reveal figure img{margin:0}
 .reveal figcaption{font-size:22px;color:#4b6382}
-.agenda,.percurso,.roteiro{display:grid;gap:10px;font-size:30px;line-height:1.32;margin:32px 0}
+.agenda,.percurso{display:grid;gap:10px;font-size:30px;line-height:1.32;margin:32px 0}
 .agenda{grid-template-columns:130px repeat(3,1fr)}
 .agenda>*{padding:24px 18px}
 .agenda strong{background:#071739;color:white}
 .agenda div:not(:first-child){background:#e1eaf2}
 .agenda>b{color:#345b7e}
-.percurso,.roteiro{grid-template-columns:repeat(3,1fr);gap:48px}
-.percurso>div,.roteiro>div{position:relative;padding:26px;background:white;border-top:5px solid #a68868}
+.percurso{grid-template-columns:repeat(3,1fr);gap:48px}
+.percurso>div{position:relative;padding:26px;background:white;border-top:5px solid #a68868}
 .percurso>div:not(:last-child)::after{content:"→";position:absolute;right:-43px;top:40%;color:#345b7e;font-size:42px}
-.percurso b,.roteiro b{display:block;color:#345b7e;margin-bottom:14px}
-.percurso strong,.roteiro b{display:block;font:700 36px Georgia;color:#071739;margin-bottom:14px}
-.roteiro>div{background:#e2edf5;border-color:#345b7e}
-.reveal #metodologia li{margin:0 0 26px}
+.percurso b{display:block;color:#345b7e;margin-bottom:14px}
+.percurso strong{display:block;font:700 36px Georgia;color:#071739;margin-bottom:14px}
+.ponte{display:grid;grid-template-columns:39fr 61fr;gap:7px;font-size:30px;line-height:1.2}
+.ponte>*{padding:13px 22px;background:white}
+.ponte>div:nth-child(odd){background:#e2edf5}
+.ponte strong{background:#071739;color:white}
+.reveal #oficina p,.reveal #produtos p,.reveal #produtos li{font-size:31px;line-height:1.32;margin:14px 0}
+.reveal #oficina img{max-height:248px}

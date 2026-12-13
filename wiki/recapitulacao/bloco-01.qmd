@@ -1,103 +1,95 @@
 ﻿---
 title: "Jurimetria II"
-subtitle: "Esmat · Apresentação e organização do curso"
+subtitle: "Esmat · Aula 1 · O que vamos retomar de Jurimetria I?"
 date: 2026-12-13
 date-format: "[Versão de] DD/MM/YYYY"
 lang: pt-BR
 ---
 
+## Da Jurimetria I à Jurimetria II {#objetivos}
 
-
-## Objetivos da Jurimetria II {#objetivos}
-
-Como investigar uma questão da prática jurídica com dados de processos?
+**Por que começar o curso com uma recapitulação?**
 
 ```{=html}
-<div class="percurso">
-<div><b>01</b><strong>Construir dados</strong>Identificar nos textos as informações que respondem à pergunta.</div>
-<div><b>02</b><strong>Escolher o método</strong>Relacionar a pergunta ao tipo de dado e ao resultado que queremos estudar.</div>
-<div><b>03</b><strong>Interpretar</strong>Explicar o que os resultados mostram e quais dúvidas permanecem.</div>
+<div class="ponte">
+<strong>O que já estudamos</strong><strong>O que vamos fazer nesta edição</strong>
+<div>Organizar uma base de dados</div><div>Ler decisões e transformar trechos em variáveis.</div>
+<div>Comparar médias e proporções</div><div>Estimar valores de indenização e probabilidades de procedência.</div>
+<div>Contar processos</div><div>Modelar o número de casos novos por unidade e mês.</div>
+<div>Interpretar curvas de sobrevivência</div><div>Investigar se o ritmo de encerramento varia com o valor da causa.</div>
 </div>
 ```
 
-::: {.foco}
-Ao longo do curso, vamos registrar as escolhas da pesquisa para que outra pessoa possa refazer a análise.
-:::
-
 ::: {.notes}
-Após 2 min de apresentação dos professores, reservar 2 min para os objetivos. Retomar a passagem da pergunta aos dados, discutida em Jurimetria I. Apresentar a construção da base e a escolha do método como objetivos desta edição.
+Reservar 2 min na capa para apresentar os professores e 2 min aqui. Perguntar à turma o que uma linha da base representava no curso anterior. A pergunta volta na atividade de anotação. Apoio nos capítulos P3C03, P4C02 e P4C03.
 :::
 
-## Estrutura dos três dias {#programa}
+## O que faremos nos três dias? {#programa}
 
 ```{=html}
 <div class="agenda">
-<div></div><strong>Dia 1 · Construir</strong><strong>Dia 2 · Modelar</strong><strong>Dia 3 · Interpretar</strong>
-<b>Manhã<br>4h</b><div>Recapitulação (2h)<br>Instalação e testes (2h)</div><div>Concordância entre leitores e número de processos</div><div>Curvas de sobrevivência e modelo de Cox</div>
-<b>Tarde<br>4h</b><div>Uso do ambiente (2h)<br>Anotação de decisões (2h)</div><div>Modelos lineares, logísticos e de contagem</div><div>Oficina prática com tema escolhido por cada participante</div>
+<div></div><strong>Dia 1 · Dados</strong><strong>Dia 2 · Modelos</strong><strong>Dia 3 · Duração</strong>
+<b>Manhã<br>4h</b><div><b>Recapitulação (2h)</b><br>Instalação e testes do ambiente (2h)</div><div>Concordância entre leitores (2h)<br>Número de processos (2h)</div><div>Kaplan–Meier (2h)<br>Modelo de Cox (2h)</div>
+<b>Tarde<br>4h</b><div>Projeto integrado (2h)<br>Anotação de decisões de pronúncia (2h)</div><div>Regressão linear (1h30), logística (1h15) e de Poisson (1h15)</div><div>Oficina prática com tema escolhido por cada participante (4h)</div>
 </div>
 ```
 
 ::: {.foco}
-**24 horas** · A anotação começa no primeiro dia. No segundo, vamos comparar as leituras e conferir os dados.
+**Nas próximas duas horas** · Fundamentos e seleção dos litígios em Priest e Klein, limpeza dos dados, estatística, análise descritiva e tempo do processo.
 :::
 
 ::: {.notes}
-2 min · Mostrar como ler o quadro por dia. Na manhã de hoje, reservar duas horas para a aula de recapitulação e duas para verificar o ambiente. O exemplo integrado da tarde segue o P2C06.
+2 min · Percorrer as seis sessões. Explicar que as duas primeiras horas incluem a abertura. Em seguida, testar as ferramentas e o acesso ao GitHub antes do projeto da tarde.
 :::
 
-## Metodologia de ensino {#metodologia}
+## Como vamos aprender na prática? {#metodologia}
 
-:::: {.columns}
-::: {.column width="55%"}
-- **Aulas expositivas**\
-  Retomamos os conceitos de Jurimetria I.
-- **Exemplos do [Livro de Jurimetria](https://jurimetria-usp.github.io/livro/)**\
-  Acompanhamos as escolhas de uma análise.
-- **Atividades práticas**\
-  Aplicamos o método e discutimos os resultados.
-:::
-::: {.column width="45%"}
-![Uma dúvida na prática pode nos levar de volta ao conceito.](metodologia.svg){width=100%}
-:::
-::::
-
-::: {.notes}
-3 min · Mostrar como os exemplos do Livro se articulam às atividades da Esmat. Ao comparar duas leituras de uma decisão, por exemplo, podemos precisar rever a definição de uma categoria. Referências de apoio no P2C06 e no P3C02.
-:::
-
-## Organização dos trabalhos {#oficina}
-
-**Na oficina do terceiro dia, cada participante trabalhará com um tema de sua escolha.**
+Hoje à tarde, vamos reproduzir em duplas o [exemplo integrado do Livro](https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html).
 
 ```{=html}
-<div class="roteiro">
-<div><b>Tema</b>Que situação do seu trabalho desperta sua curiosidade?</div>
-<div><b>Pergunta</b>O que você gostaria de descobrir sobre essa situação?</div>
-<div><b>Dados</b>Que informação dos processos ajudaria a responder?</div>
+<div class="percurso">
+<div><b>01 · R</b><strong>Criar a base</strong>Organizar os arquivos do projeto e gerar uma pequena base de exemplo.</div>
+<div><b>02 · Python</b><strong>Conferir os dados</strong>Abrir a base e verificar se os registros correspondem ao que a dupla criou.</div>
+<div><b>03 · Quarto</b><strong>Gerar o relatório</strong>Produzir uma tabela e conferir como ela aparece no documento HTML.</div>
 </div>
 ```
 
 ::: {.foco}
-Durante as aulas, pense em como os métodos apresentados poderiam ajudar a investigar seu tema.
+Ao registrar a versão no Git, vamos conferir se o colega consegue reproduzir a tabela com os arquivos do projeto.
 :::
 
 ::: {.notes}
-4 min · Dar um minuto para reflexão e convidar a turma a compartilhar ideias, se desejar. As perguntas orientam a escolha do tema. Deixar composição dos grupos e formato da oficina para o detalhamento posterior.
+3 min · Começar com a demonstração no Positron. Relacionar as ferramentas testadas pela manhã com o trabalho da tarde. Mostrar por que é importante conferir os registros antes de interpretar uma tabela. Referência P2C06.
 :::
 
-## Produtos esperados {#produtos}
+## Duas leituras, quantos processos? {#oficina}
 
-**O que queremos conseguir explicar ao final da oficina?**
+**Hoje** · Depois do pré-teste, duas pessoas anotam a mesma decisão de pronúncia de forma independente.
 
-- Qual pergunta jurídica queremos investigar?
-- Que dados seriam necessários para respondê-la?
-- Qual método seria adequado e quais seriam seus limites?
+![Uma decisão pode gerar duas fichas de anotação.](leituras.svg){width=91%}
+
+**Amanhã** · Vamos comparar as categorias, voltar aos trechos que geraram dúvidas e justificar a classificação final.
 
 ::: {.foco}
-O formato dos trabalhos e os produtos a entregar ainda estão em definição.
+Se juntarmos as duas fichas em uma planilha, teremos duas linhas. Podemos contar dois processos?
 :::
 
 ::: {.notes}
-2 min · Distinguir os objetivos de aprendizagem dos produtos formais, ainda em definição. Para abrir a recapitulação, perguntar como a turma transformou uma questão jurídica em uma pergunta de pesquisa na primeira edição.
+3 min · Pedir uma resposta à turma. Há duas anotações de uma decisão do mesmo processo. Perguntar como identificar esse caso quando existem várias decisões por processo. Preservar as fichas individuais para medir a concordância. Apoio no exemplo de pronúncia do P3C02 e na unidade de observação do P3C03.
+:::
+
+## O que vamos produzir até a oficina? {#produtos}
+
+- **Dia 1** · Um projeto que gera uma tabela e fichas de leitura das decisões.
+- **Dia 2** · Um registro das divergências e interpretações dos modelos de valor, probabilidade e contagem.
+- **Dia 3** · Curvas de pendência e uma comparação das taxas de encerramento dos processos.
+
+**Na oficina**, cada participante escolhe o tema que deseja investigar. Os professores detalharão as entregas da oficina posteriormente.
+
+::: {.foco}
+**Para começar a recapitulação** · Que pergunta jurídica motivou a coleta de dados no primeiro curso? Quais conflitos ficaram fora da base?
+:::
+
+::: {.notes}
+3 min · Os resultados listados são produtos das atividades em aula. Deixar em aberto o formato da entrega final. Ouvir uma pergunta de pesquisa da turma. A partir dela, retomar observação e método científico, depois a seleção dos litígios em Priest e Klein. Seguir para limpeza, estatística, descrição, duração e próximos passos.
 :::
