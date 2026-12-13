@@ -199,24 +199,21 @@ $code-color: $azul-profundo;
 
 
 /* Esmat II */
-.reveal .foco{background:#e2edf5;border-left:7px solid #345b7e;padding:16px 26px;margin-top:24px;font-size:30px}
-.reveal .foco p,.reveal figure,.reveal .column p{margin:0}
-.reveal figure img{margin:0}
-.reveal figcaption{font-size:22px;color:#4b6382}
-.agenda,.percurso{display:grid;gap:10px;font-size:30px;line-height:1.32;margin:32px 0}
-.agenda{grid-template-columns:130px repeat(3,1fr)}
-.agenda>*{padding:24px 18px}
-.agenda strong{background:#071739;color:white}
-.agenda div:not(:first-child){background:#e1eaf2}
-.agenda>b{color:#345b7e}
-.percurso{grid-template-columns:repeat(3,1fr);gap:48px}
-.percurso>div{position:relative;padding:26px;background:white;border-top:5px solid #a68868}
-.percurso>div:not(:last-child)::after{content:"→";position:absolute;right:-43px;top:40%;color:#345b7e;font-size:42px}
-.percurso b{display:block;color:#345b7e;margin-bottom:14px}
-.percurso strong{display:block;font:700 36px Georgia;color:#071739;margin-bottom:14px}
 .ponte{display:grid;grid-template-columns:39fr 61fr;gap:7px;font-size:30px;line-height:1.2}
 .ponte>*{padding:13px 22px;background:white}
 .ponte>div:nth-child(odd){background:#e2edf5}
 .ponte strong{background:#071739;color:white}
-.reveal #oficina p,.reveal #produtos p,.reveal #produtos li{font-size:31px;line-height:1.32;margin:14px 0}
-.reveal #oficina img{max-height:248px}
+.reveal .slides .dia h2{font-size:50px}
+.reveal .slides .dia p,.reveal #ambiente p,.reveal #livro p{font-size:29px}
+.reveal .slides table.horario{width:100%;font-size:28px;line-height:1.22;border-collapse:collapse}
+.reveal .slides .horario th,.reveal .slides .horario td{padding:12px 14px;text-align:left;vertical-align:middle;border-bottom:2px solid #cdd5db}
+.reveal .slides .horario th{background:#071739;color:white}
+.reveal .slides .horario td:last-child{width:26%}
+.reveal .slides .horario td:first-child{font-weight:600}
+.reveal .slides .horario tr:nth-child(even){background:#e8eef5}
+.reveal .slides .horario a{display:inline-block;text-decoration:underline;margin-right:6px;font-size:25px}
+.reveal #ambiente svg.mermaid-js{width:100%!important;max-width:100%!important;height:185px!important}
+.reveal #ambiente li,.reveal #livro li{font-size:31px}
+.reveal table.horario col:nth-child(1),.reveal table.horario col:nth-child(2){width:10%!important}
+.reveal table.horario col:nth-child(3){width:54%!important}
+.reveal table.horario col:nth-child(4){width:26%!important}

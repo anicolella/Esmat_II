@@ -24,72 +24,91 @@ lang: pt-BR
 Reservar 2 min na capa e 2 min aqui. Perguntar quais decisões de pesquisa a turma precisou tomar antes de calcular uma média ou construir uma curva de sobrevivência. Referências do Livro na ordem dos temas — P1C01 a P1C03, P1C04, P3C03, P4C01, P4C02 e P4C03.
 :::
 
-## O que faremos nos três dias? {#programa}
+## O livro que vamos seguir {#livro}
+
+**[Jurimetria — Dados, Métodos e Evidência para o Direito](https://jurimetria-usp.github.io/livro/)**\
+Alexandre Nicolella e José de Jesus Filho
+
+- **Parte I** — Fundamentos
+- **Parte II** — Ambiente de trabalho e ferramentas
+- **Parte III** — Construção do banco de dados
+- **Parte IV** — Descrição do fenômeno
+- **Parte V** — Explicação do fenômeno
+
+Na Jurimetria II, começaremos a estudar os **modelos explicativos** da Parte V.
+
+::: {.notes}
+2 min · Abrir o sumário pelo título. Mostrar onde encontrar os capítulos e as apresentações. Nos próximos slides, P indica a parte e C indica o capítulo.
+:::
+
+## Um ambiente para aprender na prática {#ambiente}
+
+No [exemplo integrado do Livro](https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html), vamos acompanhar um projeto desde a criação da pasta no Positron até o relatório em Quarto.
+
+![](fluxo-p2c06.svg){width=100% fig-alt="Percurso do projeto no Positron, Git, GitHub, agente, R, Python e Quarto."}
+
+Fonte — Nicolella e Jesus Filho, P2C06, “O percurso do exemplo”.
+
+- **P2C01 a P2C05** — Preparar o ambiente e verificar as ferramentas.
+- **P2C06** — Criar dados em R, conferir os registros em Python e gerar o relatório.
+
+::: {.notes}
+2 min · Acompanhar a sequência do fluxograma do Livro. Mostrar onde entram o controle de versões e a colaboração. A prática será feita à tarde.
+:::
+
+## Dia 1 · Ambiente e anotação {#dia1 .dia}
 
 ```{=html}
-<div class="agenda">
-<div></div><strong>Dia 1 · Dados</strong><strong>Dia 2 · Modelos</strong><strong>Dia 3 · Duração</strong>
-<b>Manhã<br>4h</b><div><b>Recapitulação (2h)</b><br>Instalação e testes do ambiente (2h)</div><div>Concordância entre leitores (2h)<br>Número de processos (2h)</div><div>Kaplan–Meier (2h)<br>Modelo de Cox (2h)</div>
-<b>Tarde<br>4h</b><div>Projeto integrado (2h)<br>Anotação de decisões de pronúncia (2h)</div><div>Regressão linear (1h30), logística (1h15) e de Poisson (1h15)</div><div>Oficina prática com tema escolhido por cada participante (4h)</div>
-</div>
+<table class="horario">
+<thead><tr><th>Turno</th><th>Tempo</th><th>Atividade</th><th>Capítulos do Livro</th></tr></thead>
+<tbody>
+<tr><td>Manhã</td><td>2h</td><td>Retomar fundamentos, seleção dos litígios, limpeza, estatística, descrição e duração dos processos.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html">P1C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html">P1C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C03-jurimetria-instrumento-pesquisa.html">P1C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html">P1C04</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html">P3C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html">P4C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html">P4C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html">P4C03</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Instalar e testar R, Python, Positron e Quarto. Configurar Git e GitHub e conhecer os agentes de IA.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P2C01-ambiente-computacional.html">P2C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C02-r-python-linguagens.html">P2C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C03-positron-quarto.html">P2C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C04-git-github.html">P2C04</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C05-agentes-projeto.html">P2C05</a></td></tr>
+<tr><td>Tarde</td><td>2h</td><td>Reproduzir o projeto integrado do Livro, da criação da base à geração do relatório.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html">P2C06</a></td></tr>
+<tr><td>Tarde</td><td>2h</td><td>Ler o livro de códigos, testar o questionário e iniciar a anotação de decisões de pronúncia.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html">P3C02</a></td></tr>
+</tbody></table>
 ```
 
-::: {.foco}
-**Nas próximas duas horas** · Fundamentos e seleção dos litígios em Priest e Klein, limpeza dos dados, estatística, análise descritiva e tempo do processo.
-:::
+Os códigos abrem os capítulos. Em P2C06, por exemplo, P2 indica a Parte II e C06 indica o capítulo 6.
 
 ::: {.notes}
-2 min · Percorrer as seis sessões. Explicar que as duas primeiras horas incluem a abertura. Em seguida, testar as ferramentas e o acesso ao GitHub antes do projeto da tarde.
+3 min · Apresentar os dois períodos de quatro horas. As duas primeiras horas incluem esta abertura.
 :::
 
-## Como vamos aprender na prática? {#metodologia}
-
-Hoje à tarde, vamos reproduzir em duplas o [exemplo integrado do Livro](https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html).
+## Dia 2 · Da anotação aos modelos explicativos {#dia2 .dia}
 
 ```{=html}
-<div class="percurso">
-<div><b>01 · R</b><strong>Criar a base</strong>Organizar os arquivos do projeto e gerar uma pequena base de exemplo.</div>
-<div><b>02 · Python</b><strong>Conferir os dados</strong>Abrir a base e verificar se os registros correspondem ao que a dupla criou.</div>
-<div><b>03 · Quarto</b><strong>Gerar o relatório</strong>Produzir uma tabela e conferir como ela aparece no documento HTML.</div>
-</div>
+<table class="horario">
+<thead><tr><th>Turno</th><th>Tempo</th><th>Atividade</th><th>Capítulos do Livro</th></tr></thead>
+<tbody>
+<tr><td>Manhã</td><td>2h</td><td>Comparar as anotações, medir a concordância e justificar a solução das divergências.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html">P3C02</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Discutir o número de processos, a unidade de observação e a seleção da amostra.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html">P3C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html">P4C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html">P4C02</a></td></tr>
+<tr><td>Tarde</td><td>1h30</td><td>Regressão linear — comparar valores médios de indenização entre grupos.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C01-modelos-lineares.html">P5C01</a></td></tr>
+<tr><td>Tarde</td><td>1h15</td><td>Regressão logística — interpretar probabilidades de procedência.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html">P5C02</a></td></tr>
+<tr><td>Tarde</td><td>1h15</td><td>Regressão de Poisson — modelar a contagem de processos por unidade e mês.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html">P5C02</a></td></tr>
+</tbody></table>
 ```
 
-::: {.foco}
-Ao registrar a versão no Git, vamos conferir se o colega consegue reproduzir a tabela com os arquivos do projeto.
-:::
+Os exemplos de procedência e volume processual são aplicações propostas para a Esmat. O P5C02 apresenta os métodos.
 
 ::: {.notes}
-3 min · Começar com a demonstração no Positron. Relacionar as ferramentas testadas pela manhã com o trabalho da tarde. Mostrar por que é importante conferir os registros antes de interpretar uma tabela. Referência P2C06.
+2 min · Explicar a continuidade da anotação e situar os três modelos da tarde, sem antecipar a análise.
 :::
 
-## Duas leituras, quantos processos? {#oficina}
+## Dia 3 · Tempo do processo e oficina {#dia3 .dia}
 
-**Hoje** · Depois do pré-teste, duas pessoas anotam a mesma decisão de pronúncia de forma independente.
+```{=html}
+<table class="horario">
+<thead><tr><th>Turno</th><th>Tempo</th><th>Atividade</th><th>Capítulos do Livro</th></tr></thead>
+<tbody>
+<tr><td>Manhã</td><td>2h</td><td>Análise de sobrevivência — definir o evento e a censura. Comparar curvas de Kaplan–Meier por faixa de valor da causa.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html">P4C03</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Modelo de Cox — investigar se a taxa de encerramento varia com o valor da causa e verificar a hipótese de proporcionalidade.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html">P5C03</a></td></tr>
+<tr><td>Tarde</td><td>4h</td><td>Oficina prática — cada participante escolhe um tema de seu interesse para aplicar os métodos do curso.</td><td>Apoio<br><a href="https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html">P1C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html">P2C06</a></td></tr>
+</tbody></table>
+```
 
-![Uma decisão pode gerar duas fichas de anotação.](leituras.svg){width=91%}
-
-**Amanhã** · Vamos comparar as categorias, voltar aos trechos que geraram dúvidas e justificar a classificação final.
-
-::: {.foco}
-Se juntarmos as duas fichas em uma planilha, teremos duas linhas. Podemos contar dois processos?
-:::
+Os professores detalharão a dinâmica e as entregas da oficina posteriormente.
 
 ::: {.notes}
-3 min · Pedir uma resposta à turma. Há duas anotações de uma decisão do mesmo processo. Perguntar como identificar esse caso quando existem várias decisões por processo. Preservar as fichas individuais para medir a concordância. Apoio no exemplo de pronúncia do P3C02 e na unidade de observação do P3C03.
-:::
-
-## O que vamos produzir até a oficina? {#produtos}
-
-- **Dia 1** · Um projeto que gera uma tabela e fichas de leitura das decisões.
-- **Dia 2** · Um registro das divergências e interpretações dos modelos de valor, probabilidade e contagem.
-- **Dia 3** · Curvas de pendência e uma comparação das taxas de encerramento dos processos.
-
-**Na oficina**, cada participante escolhe o tema que deseja investigar. Os professores detalharão as entregas da oficina posteriormente.
-
-::: {.foco}
-**Para começar a recapitulação** · Que pergunta jurídica motivou a coleta de dados no primeiro curso? Quais conflitos ficaram fora da base?
-:::
-
-::: {.notes}
-3 min · Os resultados listados são produtos das atividades em aula. Deixar em aberto o formato da entrega final. Ouvir uma pergunta de pesquisa da turma. A partir dela, retomar observação e método científico, depois a seleção dos litígios em Priest e Klein. Seguir para limpeza, estatística, descrição, duração e próximos passos.
+2 min · Os capítulos da oficina são referências de apoio. Voltar à primeira parte do Livro para iniciar a recapitulação.
 :::
