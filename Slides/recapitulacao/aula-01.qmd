@@ -146,6 +146,27 @@ A investigação científica parte da observação, propõe explicações e conf
 3 min · Distinguir o fato observado da explicação proposta. Destacar que resultados compatíveis com uma hipótese também podem admitir outras explicações.
 :::
 
+## Fundamentos da Jurimetria {#fundamentos-5 .revisao data-menu-title="Associação e causalidade"}
+
+::: {.origem}
+Parte I · Cap. 1 · [1.4](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html#a-causalidade) · [1.5](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html#tipos-de-estudos-e-relações-causais-randomização-estudos-prospectivos-e-retrospectivos)
+:::
+
+### Associação e causalidade
+
+- Uma associação descreve como duas características variam em conjunto.
+- Uma pergunta causal compara o que ocorreria com e sem uma intervenção, em condições comparáveis.
+- A seleção das unidades e outros fatores podem produzir diferenças entre os grupos.
+
+::: {.ideia}
+**O que aprendemos**\
+Uma associação sugere explicações possíveis. Para identificar um efeito causal, o desenho da pesquisa precisa permitir uma comparação válida.
+:::
+
+::: {.notes}
+3 min · Retomar a diferença entre associação e causalidade antes de discutir a formulação da pergunta de pesquisa.
+:::
+
 ## Fundamentos da Jurimetria {#fundamentos-2 .revisao data-menu-title="O que torna uma pergunta investigável?"}
 
 ::: {.origem}
@@ -207,27 +228,6 @@ A Jurimetria aplica o método científico ao Direito. Observamos fenômenos jur�
 
 ::: {.notes}
 3 min · Retomar a sequência do capítulo 3 da Parte I e o papel conjunto da teoria jurídica, da observação e do método.
-:::
-
-## Fundamentos da Jurimetria {#fundamentos-5 .revisao data-menu-title="Associação e causalidade"}
-
-::: {.origem}
-Parte I · Cap. 1 · [1.4](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html#a-causalidade) · [1.5](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html#tipos-de-estudos-e-relações-causais-randomização-estudos-prospectivos-e-retrospectivos)
-:::
-
-### Associação e causalidade
-
-- Uma associação descreve como duas características variam em conjunto.
-- Uma pergunta causal compara o que ocorreria com e sem uma intervenção, em condições comparáveis.
-- A seleção das unidades e outros fatores podem produzir diferenças entre os grupos.
-
-::: {.ideia}
-**O que aprendemos**\
-Uma associação sugere explicações possíveis. Para identificar um efeito causal, o desenho da pesquisa precisa permitir uma comparação válida.
-:::
-
-::: {.notes}
-3 min · Fazer a transição para a seleção dos conflitos. A forma como as observações chegam à base afeta a interpretação.
 :::
 
 ## O modelo de Priest e Klein {#selecao .revisao data-menu-title="Quais conflitos chegam a julgamento?"}
@@ -560,7 +560,7 @@ Para avaliar o que a amostra revela sobre a população, precisamos conhecer o p
 ## Fundamentos de estatística {#estatistica-3 .revisao data-menu-title="Parâmetro, estimador e estimativa"}
 
 ::: {.origem}
-Parte IV · Cap. 14 · [14.4.2](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html#população-amostra-parâmetros-e-estimadores) · [14.5](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html#estatística-e-parâmetro)
+Parte IV · Cap. 14 · [14.5](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html#estatística-e-parâmetro)
 :::
 
 ### Parâmetro, estimador e estimativa
@@ -575,28 +575,7 @@ Estimamos uma característica da população a partir de uma amostra. Como a est
 :::
 
 ::: {.notes}
-3 min · Perguntar o que permanece fixo quando repetimos a amostragem da mesma população.
-:::
-
-## Fundamentos de estatística {#estatistica-4 .revisao data-menu-title="Comparação de médias entre dois grupos"}
-
-::: {.origem}
-Parte IV · Cap. 15 · [15.11.1](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#teste-t-para-o-valor-da-indenização-segundo-o-perfil-do-agressor)
-:::
-
-### Comparação de médias entre dois grupos
-
-- O teste de Student da seção 15.11.1.1 pressupõe variâncias iguais nos dois grupos.
-- O teste de Welch permite que as variâncias sejam diferentes.
-- Na comparação das indenizações no Livro, os dois intervalos de confiança para a diferença de médias excluem zero.
-
-::: {.ideia}
-**O que aprendemos**\
-No recorte analisado, os dois testes levam à rejeição da hipótese de igualdade das médias. A interpretação depende das hipóteses de cada teste.
-:::
-
-::: {.notes}
-3 min · A comparação de médias começa no capítulo 14. Os resultados e intervalos apresentados aqui estão na seção 15.11.1.
+3 min · Perguntar o que permanece fixo quando repetimos a amostragem da mesma população. Referência complementar — [14.4.2](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html#população-amostra-parâmetros-e-estimadores).
 :::
 
 ## Fundamentos de estatística {#estatistica-5 .revisao data-menu-title="Testes de hipóteses"}
@@ -620,31 +599,10 @@ O teste avalia a compatibilidade dos dados com uma hipótese. Para interpretar o
 3 min · Relembrar que deixar de rejeitar a hipótese nula não demonstra que ela seja verdadeira. Retomar os erros dos tipos I e II.
 :::
 
-## Análise descritiva {#descricao .revisao data-menu-title="Como se distribuem as observações?"}
-
-::: {.origem}
-Parte IV · Cap. 15 · [15.8](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#descrição-de-variáveis-categóricas)
-:::
-
-### Como se distribuem as observações?
-
-- A frequência absoluta conta as unidades em cada categoria ou intervalo.
-- A frequência relativa expressa a participação de cada grupo no total considerado.
-- A escolha do denominador determina o significado da proporção.
-
-::: {.ideia}
-**O que aprendemos**\
-Uma proporção só ganha sentido quando identificamos a unidade contada e o conjunto de referência. Com respostas múltiplas, os percentuais podem somar mais de 100%.
-:::
-
-::: {.notes}
-3 min · Voltar à unidade de observação. Discutir como ausências e respostas múltiplas alteram a leitura das proporções.
-:::
-
 ## Análise descritiva {#descricao-2 .revisao data-menu-title="O centro da distribuição"}
 
 ::: {.origem}
-Parte IV · Cap. 15 · [15.4](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#medidas-de-posição) · [15.6](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#decisões-sobre-zeros-e-valores-extremos)
+Parte IV · Cap. 15 · [15.4](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#medidas-de-posição)
 :::
 
 ### O centro da distribuição
@@ -661,7 +619,7 @@ A média e a mediana revelam aspectos diferentes do centro da distribuição. A 
 :::
 
 ::: {.notes}
-3 min · Relembrar que a posição da média em relação à mediana pode sugerir assimetria. O gráfico ajuda a verificar a forma.
+3 min · Relembrar que a posição da média em relação à mediana pode sugerir assimetria. O gráfico ajuda a verificar a forma. Referência complementar — [15.6](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#decisões-sobre-zeros-e-valores-extremos).
 :::
 
 ## Análise descritiva {#descricao-3 .revisao data-menu-title="A dispersão dos valores"}
@@ -706,6 +664,27 @@ Os gráficos revelam a forma da distribuição e ajudam a investigar valores ext
 3 min · Recuperar a diferença entre um valor atípico e um erro de registro. A decisão de excluir uma observação depende da pergunta.
 :::
 
+## Análise descritiva {#descricao .revisao data-menu-title="Como se distribuem as observações?"}
+
+::: {.origem}
+Parte IV · Cap. 15 · [15.8](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#descrição-de-variáveis-categóricas)
+:::
+
+### Como se distribuem as observações?
+
+- A frequência absoluta conta as unidades em cada categoria ou intervalo.
+- A frequência relativa expressa a participação de cada grupo no total considerado.
+- A escolha do denominador determina o significado da proporção.
+
+::: {.ideia}
+**O que aprendemos**\
+Uma proporção só ganha sentido quando identificamos a unidade contada e o conjunto de referência. Com respostas múltiplas, os percentuais podem somar mais de 100%.
+:::
+
+::: {.notes}
+3 min · Voltar à unidade de observação. Discutir como ausências e respostas múltiplas alteram a leitura das proporções.
+:::
+
 ## Análise descritiva {#descricao-5 .revisao data-menu-title="Associação e comparação entre grupos"}
 
 ::: {.origem}
@@ -727,10 +706,31 @@ A análise descritiva revela padrões e orienta novas perguntas. Explicar por qu
 3 min · Recuperar os limites da análise de associações indicados na seção 15.12.
 :::
 
+## Análise descritiva {#estatistica-4 .revisao data-menu-title="Comparação de médias entre dois grupos"}
+
+::: {.origem}
+Parte IV · Cap. 15 · [15.11.1](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html#teste-t-para-o-valor-da-indenização-segundo-o-perfil-do-agressor)
+:::
+
+### Comparação de médias entre dois grupos
+
+- O teste de Student da seção 15.11.1.1 pressupõe variâncias iguais nos dois grupos.
+- O teste de Welch permite que as variâncias sejam diferentes.
+- Na comparação das indenizações no Livro, os dois intervalos de confiança para a diferença de médias excluem zero.
+
+::: {.ideia}
+**O que aprendemos**\
+No recorte analisado, os dois testes levam à rejeição da hipótese de igualdade das médias. A interpretação depende das hipóteses de cada teste.
+:::
+
+::: {.notes}
+3 min · A comparação de médias começa no capítulo 14. Os resultados e intervalos apresentados aqui estão na seção 15.11.1.
+:::
+
 ## Tempo do processo {#kaplan-meier .revisao data-menu-title="O que mede a curva de Kaplan–Meier?"}
 
 ::: {.origem}
-Parte IV · Cap. 16 · [16.2](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#os-elementos-de-uma-análise-de-duração) · [16.5](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#o-estimador-de-kaplan-meier)
+Parte IV · Cap. 16 · [16.2](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#os-elementos-de-uma-análise-de-duração)
 :::
 
 ### O que mede a curva de Kaplan–Meier?
@@ -745,7 +745,7 @@ A curva de Kaplan–Meier estima a probabilidade de permanecer sem o evento ao l
 :::
 
 ::: {.notes}
-3 min · Manter o foco no estimador de Kaplan–Meier. Distinguir tempo de calendário e duração desde o início de cada acompanhamento.
+3 min · Manter o foco no estimador de Kaplan–Meier. Distinguir tempo de calendário e duração desde o início de cada acompanhamento. Referência complementar — [16.5](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#o-estimador-de-kaplan-meier).
 :::
 
 ## Tempo do processo {#kaplan-meier-2 .revisao data-menu-title="Como entram os processos pendentes?"}
@@ -772,7 +772,7 @@ Kaplan–Meier aproveita o tempo observado dos processos ainda pendentes. Consid
 ## Tempo do processo {#kaplan-meier-3 .revisao data-menu-title="Quem permanece sob observação?"}
 
 ::: {.origem}
-Parte IV · Cap. 16 · [16.2](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#os-elementos-de-uma-análise-de-duração) · [16.5](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#o-estimador-de-kaplan-meier)
+Parte IV · Cap. 16 · [16.5](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#o-estimador-de-kaplan-meier)
 :::
 
 ### Quem permanece sob observação?
@@ -787,7 +787,7 @@ O conjunto em risco liga o acompanhamento de cada processo à curva de pendênci
 :::
 
 ::: {.notes}
-3 min · Relembrar a diferença entre a quantidade de unidades observadas em um instante e a probabilidade estimada de sobrevivência.
+3 min · Relembrar a diferença entre a quantidade de unidades observadas em um instante e a probabilidade estimada de sobrevivência. Referência complementar — [16.2](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#os-elementos-de-uma-análise-de-duração).
 :::
 
 ## Tempo do processo {#kaplan-meier-4 .revisao data-menu-title="Por que a curva desce em degraus?"}
