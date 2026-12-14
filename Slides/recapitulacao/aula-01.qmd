@@ -790,27 +790,6 @@ O conjunto em risco liga o acompanhamento de cada processo à curva de pendênci
 3 min · Relembrar a diferença entre a quantidade de unidades observadas em um instante e a probabilidade estimada de sobrevivência. Referência complementar — [16.2](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#os-elementos-de-uma-análise-de-duração).
 :::
 
-## Tempo do processo {#kaplan-meier-4 .revisao data-menu-title="Por que a curva desce em degraus?"}
-
-::: {.origem}
-Parte IV · Cap. 16 · [16.5.1](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html#um-exemplo-à-mão)
-:::
-
-### Por que a curva desce em degraus?
-
-1. A cada tempo de evento, o estimador considera a fração que permaneceu sem o evento entre as unidades em risco.
-2. Kaplan–Meier combina essas frações sucessivas para estimar a probabilidade de continuar pendente.
-3. A curva cai nos tempos de evento. Uma censura isolada mantém o nível da curva.
-
-::: {.ideia}
-**O que aprendemos**\
-A curva combina as probabilidades de permanecer sem o evento a cada etapa. A censura altera o conjunto em risco para as etapas seguintes.
-:::
-
-::: {.notes}
-4 min · Explicar em palavras a ideia de produto de probabilidades condicionais, sem desenvolver cálculos.
-:::
-
 ## Tempo do processo {#kaplan-meier-5 .revisao .curva data-menu-title="Como ler a curva de Kaplan–Meier?"}
 
 ::: {.origem}
@@ -845,7 +824,7 @@ A mesma curva permite estimar a proporção de processos ainda pendentes em um p
 :::
 
 ::: {.notes}
-4 min · Destacar que mediana e média são medidas diferentes. Evitar extrapolar a curva além do acompanhamento disponível.
+6 min · Destacar que mediana e média são medidas diferentes. Evitar extrapolar a curva além do acompanhamento disponível.
 :::
 
 ## Tempo do processo {#kaplan-meier-6 .revisao .curva data-menu-title="Comparar curvas de Kaplan–Meier"}
@@ -879,7 +858,7 @@ Uma curva mais alta indica maior probabilidade de pendência naquele prazo. A co
 :::
 
 ::: {.notes}
-3 min · O estimador pressupõe censura independente do tempo até o evento dentro dos grupos analisados. Reforçar a cautela ao interpretar o fim das curvas.
+5 min · O estimador pressupõe censura independente do tempo até o evento dentro dos grupos analisados. Reforçar a cautela ao interpretar o fim das curvas.
 :::
 
 ## Próximos passos {#abertura-proximos-passos .secao background-color="#4B6382"}
