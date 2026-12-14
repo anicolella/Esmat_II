@@ -14,7 +14,7 @@ lang: pt-BR
 <div class="ponte">
 <strong>Tema</strong><strong>Conceitos que estudamos</strong>
 <div>Fundamentos da Jurimetria</div><div>Método científico, pergunta de pesquisa, dados e evidências. Associação e causalidade.</div>
-<div>Modelo de Priest e Klein</div><div>Acordos, seleção dos casos que chegam a julgamento e hipóteses da regra dos 50%.</div>
+<div>Seleção e desigualdade</div><div>Priest e Klein — seleção dos litígios e regra dos 50%. Galanter — desigualdade entre os litigantes.</div>
 <div>Limpeza e estruturação dos dados</div><div>Unidade de observação, categorias, valores ausentes e validação da base.</div>
 <div>Fundamentos de estatística</div><div>População e amostra, estimação, intervalos de confiança e testes de hipóteses.</div>
 <div>Análise descritiva</div><div>Frequências, medidas de posição e dispersão, gráficos e comparação entre grupos.</div>
@@ -246,7 +246,7 @@ Os julgamentos revelam o resultado de um processo de seleção. Acordos e desist
 :::
 
 ::: {.notes}
-3 min · Distinguir seleção até o ajuizamento e seleção entre acordo e julgamento. O modelo focaliza a segunda decisão.
+2 min · Distinguir seleção até o ajuizamento e seleção entre acordo e julgamento. O modelo focaliza a segunda decisão.
 :::
 
 ## O modelo de Priest e Klein {#selecao-2 .revisao data-menu-title="As expectativas das partes"}
@@ -267,7 +267,7 @@ No modelo de Priest e Klein, a divergência entre as expectativas das partes aju
 :::
 
 ::: {.notes}
-3 min · As duas probabilidades dizem respeito à vitória do autor. Explicar por que podem diferir mesmo sob a mesma regra jurídica.
+1 min · As duas probabilidades dizem respeito à vitória do autor. Explicar por que podem diferir mesmo sob a mesma regra jurídica.
 :::
 
 ## O modelo de Priest e Klein {#selecao-3 .revisao data-menu-title="Quando há espaço para acordo?"}
@@ -288,7 +288,7 @@ A decisão de litigar depende de quanto as partes divergem sobre o resultado e d
 :::
 
 ::: {.notes}
-3 min · Relacionar o custo diferencial entre litigar e negociar às expectativas de ganho. A existência de uma faixa de negociação torna o acordo possível.
+2 min · Relacionar o custo diferencial entre litigar e negociar às expectativas de ganho. A existência de uma faixa de negociação torna o acordo possível.
 :::
 
 ## O modelo de Priest e Klein {#selecao-4 .revisao data-menu-title="O limiar da decisão"}
@@ -309,7 +309,7 @@ Quando as partes conseguem prever o resultado com precisão, os julgamentos tend
 :::
 
 ::: {.notes}
-3 min · Conectar incerteza, divergência e seleção. Evitar tratar toda disputa incerta como julgamento inevitável.
+2 min · Conectar incerteza, divergência e seleção. Evitar tratar toda disputa incerta como julgamento inevitável.
 :::
 
 ## O modelo de Priest e Klein {#selecao-5 .revisao data-menu-title="O que significa a regra dos 50%?"}
@@ -330,7 +330,74 @@ Sob as hipóteses do modelo, a seleção dos casos pode levar a taxa de vitória
 :::
 
 ::: {.notes}
-3 min · Discutir como diferenças de recursos, custos e riscos limitam a interpretação da regra e por que o denominador importa.
+2 min · Discutir como diferenças de recursos, custos e riscos limitam a interpretação da regra e por que o denominador importa.
+:::
+
+## Desigualdade entre os litigantes {#galanter .revisao data-menu-title="Quem litiga uma vez e quem volta a litigar?"}
+
+::: {.origem}
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+:::
+
+### Quem litiga uma vez e quem volta a litigar?
+
+Marc Galanter distingue as partes pela frequência com que recorrem ao sistema de justiça e pelo peso de cada disputa em seus interesses.
+
+- **Litigantes ocasionais** (*one-shotters*) — participam de poucos processos. Um único resultado pode ter grande impacto em sua vida.
+- **Litigantes habituais** (*repeat players*) — participam de uma série de disputas semelhantes e podem distribuir os riscos entre elas.
+
+::: {.ideia}
+**O que aprendemos**\
+Mesmo sob as mesmas regras, as partes podem ter capacidades diferentes de negociar, suportar uma derrota e planejar suas estratégias.
+:::
+
+::: {.notes}
+2 min · Retomar a pergunta de Priest e Klein sobre a decisão de aceitar um acordo. Galanter acrescenta outra dimensão, o que cada parte tem em jogo para além daquele processo. Referência — Marc Galanter (1974), Why the “Haves” Come Out Ahead.
+:::
+
+## Desigualdade entre os litigantes {#galanter-2 .revisao data-menu-title="Por que a repetição pode trazer vantagens?"}
+
+::: {.origem}
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+:::
+
+### Por que a repetição pode trazer vantagens?
+
+- **Experiência** — a cada processo, o litigante habitual acumula informações sobre procedimentos, custos e resultados.
+- **Escala** — o investimento em conhecimento especializado pode servir a várias disputas.
+- **Estratégia** — ao decidir entre acordo e julgamento, o litigante habitual pode considerar como um precedente afetará seus próximos casos.
+
+::: {.ideia}
+**O que aprendemos**\
+Quem litiga repetidamente pode usar o que aprendeu em disputas anteriores e orientar as decisões de hoje pelos efeitos que terão em casos futuros.
+:::
+
+::: {.notes}
+2 min · Distinguir a vantagem estratégica de uma garantia de vitória. Retomar o papel da representação especializada e da capacidade de transformar decisões favoráveis em práticas efetivas.
+:::
+
+## Desigualdade entre os litigantes {#galanter-3 .revisao data-menu-title="Como interpretar as taxas de vitória?"}
+
+::: {.origem}
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+:::
+
+### Como interpretar as taxas de vitória?
+
+| Quem demanda? | Réu ocasional | Réu habitual |
+|:---|:---|:---|
+| **Autor ocasional** | Ambos concentram o risco no caso atual. | O réu acumula experiência. |
+| **Autor habitual** | O autor acumula experiência. | Ambos podem planejar para além do caso atual. |
+
+**Priest e Klein** explicam como os acordos selecionam as disputas julgadas. **Galanter** mostra por que as partes podem ter condições desiguais de influenciar essa seleção.
+
+::: {.ideia}
+**O que aprendemos**\
+Para interpretar uma taxa de vitória, precisamos saber quais disputas chegaram a julgamento e quem litigou contra quem.
+:::
+
+::: {.notes}
+2 min · Comparar as duas posições possíveis do litigante habitual. A taxa agregada pode reunir configurações muito diferentes. Fazer a transição para a estruturação dos dados perguntando como registrar a posição e o histórico de cada parte.
 :::
 
 ## Limpeza e estruturação dos dados {#limpeza .revisao data-menu-title="O que representa uma linha?"}
