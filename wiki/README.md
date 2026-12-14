@@ -1,6 +1,6 @@
 ﻿# Esmat II • Oficinas e trabalhos práticos
 
-Use o [roteiro de oficina](modelo.md) para orientar uma atividade do início à entrega. Use os slides do Livro para o conteúdo geral. Guarde nesta mesma pasta os slides complementares em Quarto, os exemplos da Esmat, os roteiros, as bases autorizadas para distribuição, os scripts e os enunciados. Para bases externas ou restritas, indique no roteiro como obter acesso.
+Use o [roteiro de oficina](modelo.md) para orientar uma atividade do início à entrega. Use os slides do Livro para o conteúdo geral. Guarde as apresentações em [Slides](../Slides/) e os materiais das novas atividades em [oficinas](../oficinas/). A [oficina de anotação](anotacao/README.md) permanece na wiki. Para bases externas ou restritas, indique no roteiro como obter acesso.
 
 ## Slides específicos da Esmat
 

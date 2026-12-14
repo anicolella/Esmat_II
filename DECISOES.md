@@ -11,3 +11,7 @@
 ## 14 de dezembro de 2026
 
 Alexandre Nicolella e José de Jesus Filho reservam a si as decisões de autoria. As revisões dos capítulos devem ser rastreáveis até as seções do Livro. A IA deve sinalizar oportunidades de melhoria e apresentar propostas separadamente, sem incorporá-las antes de aprovação. Ver [orientações](AGENTS.md) e [sugestões em avaliação](wiki/SUGESTOES.md).
+
+### Organização das pastas do curso
+
+A partir desta data, as apresentações ficam em [Slides](Slides/) e as novas oficinas em [oficinas](oficinas/). A wiki mantém o programa, as referências e os aprendizados. Nesta etapa, apenas a [recapitulação](Slides/recapitulacao/) mudou de pasta. A [oficina de anotação](wiki/anotacao/) continua no local original.
