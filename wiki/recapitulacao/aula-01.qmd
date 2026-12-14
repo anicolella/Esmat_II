@@ -95,14 +95,14 @@ Os exemplos de procedência e volume processual são aplicações propostas para
 2 min · Explicar a continuidade da anotação e situar os três modelos da tarde, sem antecipar a análise.
 :::
 
-## Dia 3 · Tempo do processo e oficina {#dia3 .dia}
+## Dia 3 · Duração, previsão e oficina {#dia3 .dia}
 
 ```{=html}
 <table class="horario">
 <thead><tr><th>Turno</th><th>Tempo</th><th>Atividade</th><th>Capítulos do Livro</th></tr></thead>
 <tbody>
-<tr><td>Manhã</td><td>2h</td><td>Análise de sobrevivência — definir o evento e a censura. Comparar curvas de Kaplan–Meier por faixa de valor da causa.</td><td>Parte IV · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html">16</a></td></tr>
-<tr><td>Manhã</td><td>2h</td><td>Modelo de Cox — investigar se a taxa de encerramento varia com o valor da causa e verificar a hipótese de proporcionalidade.</td><td>Parte V · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html">19</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Modelos para o tempo do processo — usar o modelo de Cox para investigar como as características dos processos se relacionam à taxa de encerramento.</td><td>Parte V · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html">19</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Previsão do desfecho do processo — estimar a probabilidade de um desfecho até determinado prazo e avaliar o desempenho das previsões.</td><td>Parte V · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P5C04-previsao-desfecho.html">20</a></td></tr>
 <tr><td>Tarde</td><td>4h</td><td>Oficina prática — cada participante escolhe um tema de seu interesse para aplicar os métodos do curso.</td><td>Apoio<br>Parte I · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html">2</a><br>Parte II · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html">10</a></td></tr>
 </tbody></table>
 ```
@@ -852,7 +852,7 @@ A pergunta jurídica define o que queremos estimar. Médias, probabilidades, con
 
 1. **Hoje** — preparar o ambiente, reproduzir o projeto integrado e iniciar a anotação de decisões.
 2. **Segundo dia** — validar as anotações, discutir o número de processos e estudar os modelos explicativos.
-3. **Terceiro dia** — aprofundar a análise de duração e aplicar os conhecimentos na oficina com tema de livre escolha.
+3. **Terceiro dia** — estudar modelos para o tempo do processo e a previsão do desfecho. À tarde, participar da oficina com tema de livre escolha.
 
 ::: {.ideia}
 **O que aprendemos**\
