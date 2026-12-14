@@ -240,3 +240,19 @@ $code-color: $azul-profundo;
 .reveal .revisao[id^='proximos-passos'] .origem {position:static;margin:-8px 0 16px}
 
 .reveal .slides section.secao > h2 {border:0; padding:0; margin:0; text-align:center; font-size:76px; color:white}
+.reveal .slides section.parte > h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: center;
+  font-size: 66px;
+  color: $azul-profundo;
+}
+.reveal .parte .numero {
+  display: block;
+  margin-bottom: 20px;
+  font: 600 32px $font-family-sans-serif;
+  color: #345b7e;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
