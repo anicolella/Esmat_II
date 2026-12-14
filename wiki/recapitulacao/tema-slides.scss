@@ -211,7 +211,7 @@ $code-color: $azul-profundo;
 .reveal .slides .horario td:last-child{width:26%}
 .reveal .slides .horario td:first-child{font-weight:600}
 .reveal .slides .horario tr:nth-child(even){background:#e8eef5}
-.reveal .slides .horario a{display:inline-block;text-decoration:underline;margin-right:6px;font-size:25px}
+.reveal .slides .horario a{display:inline-block;text-decoration:underline;margin-right:0;font-size:25px}
 .reveal #ambiente svg.mermaid-js{width:100%!important;max-width:100%!important;height:185px!important}
 .reveal #ambiente li,.reveal #livro li{font-size:31px}
 .reveal table.horario col:nth-child(1),.reveal table.horario col:nth-child(2){width:10%!important}
@@ -219,7 +219,7 @@ $code-color: $azul-profundo;
 .reveal table.horario col:nth-child(4){width:26%!important}
 
 /* Aula 1 — revisão conceitual */
-.reveal .slides section.revisao > h2 {font-size:54px;margin:0 0 20px;padding-right:265px;box-sizing:border-box}
+.reveal .slides section.revisao > h2 {font-size:54px;margin:0 0 20px;padding-right:280px;box-sizing:border-box}
 .reveal .revisao .origem {position:absolute;right:18px;top:22px}
 .reveal .revisao .origem p {font-size:24px;margin:0}
 .reveal .revisao .origem a {text-decoration:underline}
@@ -235,3 +235,6 @@ $code-color: $azul-profundo;
 .reveal .curva .column p,.reveal .curva .column li {font-size:29px;line-height:1.28;margin:12px 0}
 .reveal .curva .credito p {font-size:21px;color:#4b6382;margin:6px 0}
 .reveal .curva h3 {margin-bottom:12px}
+
+.reveal .slides .horario td:last-child {font-size:24px}
+.reveal .revisao[id^='proximos-passos'] .origem {position:static;margin:-8px 0 16px}

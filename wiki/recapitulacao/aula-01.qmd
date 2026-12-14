@@ -21,7 +21,7 @@ lang: pt-BR
 ```
 
 ::: {.notes}
-Reservar 2 min na capa e 2 min aqui. Perguntar quais decisões de pesquisa a turma precisou tomar antes de calcular uma média ou construir uma curva de sobrevivência. Referências do Livro na ordem dos temas — P1C01 a P1C03, P1C04, P3C03, P4C01, P4C02 e P4C03.
+Reservar 2 min na capa e 2 min aqui. Perguntar quais decisões de pesquisa a turma precisou tomar antes de calcular uma média ou construir uma curva de sobrevivência. Referências do Livro na ordem dos temas — Parte I, capítulos 1 a 4, Parte III, capítulo 13, e Parte IV, capítulos 14 a 16.
 :::
 
 ## O livro que vamos seguir {#livro}
@@ -38,7 +38,7 @@ Alexandre Nicolella e José de Jesus Filho
 Na Jurimetria II, começaremos a estudar os **modelos explicativos** da Parte V.
 
 ::: {.notes}
-2 min · Abrir o sumário pelo título. Mostrar onde encontrar os capítulos e as apresentações. Nos próximos slides, P indica a parte e C indica o capítulo.
+2 min · Abrir o sumário pelo título. Mostrar onde encontrar os capítulos e as apresentações. Os números romanos indicam as partes. Os capítulos seguem a numeração do sumário.
 :::
 
 ## Um ambiente para aprender na prática {#ambiente}
@@ -47,10 +47,10 @@ No [exemplo integrado do Livro](https://jurimetria-usp.github.io/livro/capitulos
 
 ![](fluxo-p2c06.svg){width=100% fig-alt="Percurso do projeto no Positron, Git, GitHub, agente, R, Python e Quarto."}
 
-Fonte — Nicolella e Jesus Filho, P2C06, “O percurso do exemplo”.
+Fonte — Nicolella e Jesus Filho, Parte II · Cap. 10, “O percurso do exemplo”.
 
-- **P2C01 a P2C05** — Preparar o ambiente e verificar as ferramentas.
-- **P2C06** — Criar dados em R, conferir os registros em Python e gerar o relatório.
+- **Parte II · Caps. 5 a 9** — Preparar o ambiente e verificar as ferramentas.
+- **Parte II · Cap. 10** — Criar dados em R, conferir os registros em Python e gerar o relatório.
 
 ::: {.notes}
 2 min · Acompanhar a sequência do fluxograma do Livro. Mostrar onde entram o controle de versões e a colaboração. A prática será feita à tarde.
@@ -62,14 +62,14 @@ Fonte — Nicolella e Jesus Filho, P2C06, “O percurso do exemplo”.
 <table class="horario">
 <thead><tr><th>Turno</th><th>Tempo</th><th>Atividade</th><th>Capítulos do Livro</th></tr></thead>
 <tbody>
-<tr><td>Manhã</td><td>2h</td><td>Retomar fundamentos, seleção dos litígios, limpeza, estatística, descrição e duração dos processos.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html">P1C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html">P1C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C03-jurimetria-instrumento-pesquisa.html">P1C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html">P1C04</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html">P3C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html">P4C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html">P4C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html">P4C03</a></td></tr>
-<tr><td>Manhã</td><td>2h</td><td>Instalar e testar R, Python, Positron e Quarto. Configurar Git e GitHub e conhecer os agentes de IA.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P2C01-ambiente-computacional.html">P2C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C02-r-python-linguagens.html">P2C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C03-positron-quarto.html">P2C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C04-git-github.html">P2C04</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C05-agentes-projeto.html">P2C05</a></td></tr>
-<tr><td>Tarde</td><td>2h</td><td>Reproduzir o projeto integrado do Livro, da criação da base à geração do relatório.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html">P2C06</a></td></tr>
-<tr><td>Tarde</td><td>2h</td><td>Ler o livro de códigos, testar o questionário e iniciar a anotação de decisões de pronúncia.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html">P3C02</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Retomar fundamentos, seleção dos litígios, limpeza, estatística, descrição e duração dos processos.</td><td>Parte I · Caps. <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html">1</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html">2</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C03-jurimetria-instrumento-pesquisa.html">3</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html">4</a><br>Parte III · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html">13</a><br>Parte IV · Caps. <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html">14</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html">15</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html">16</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Instalar e testar R, Python, Positron e Quarto. Configurar Git e GitHub e conhecer os agentes de IA.</td><td>Parte II · Caps. <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C01-ambiente-computacional.html">5</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C02-r-python-linguagens.html">6</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C03-positron-quarto.html">7</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C04-git-github.html">8</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C05-agentes-projeto.html">9</a></td></tr>
+<tr><td>Tarde</td><td>2h</td><td>Reproduzir o projeto integrado do Livro, da criação da base à geração do relatório.</td><td>Parte II · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html">10</a></td></tr>
+<tr><td>Tarde</td><td>2h</td><td>Ler o livro de códigos, testar o questionário e iniciar a anotação de decisões de pronúncia.</td><td>Parte III · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html">12</a></td></tr>
 </tbody></table>
 ```
 
-Os códigos abrem os capítulos. Em P2C06, por exemplo, P2 indica a Parte II e C06 indica o capítulo 6.
+Clique no número do capítulo para abrir o texto no Livro.
 
 ::: {.notes}
 3 min · Apresentar os dois períodos de quatro horas. As duas primeiras horas incluem esta abertura.
@@ -81,15 +81,15 @@ Os códigos abrem os capítulos. Em P2C06, por exemplo, P2 indica a Parte II e C
 <table class="horario">
 <thead><tr><th>Turno</th><th>Tempo</th><th>Atividade</th><th>Capítulos do Livro</th></tr></thead>
 <tbody>
-<tr><td>Manhã</td><td>2h</td><td>Comparar as anotações, medir a concordância e justificar a solução das divergências.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html">P3C02</a></td></tr>
-<tr><td>Manhã</td><td>2h</td><td>Discutir o número de processos, a unidade de observação e a seleção da amostra.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html">P3C03</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html">P4C01</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html">P4C02</a></td></tr>
-<tr><td>Tarde</td><td>1h30</td><td>Regressão linear — comparar valores médios de indenização entre grupos.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C01-modelos-lineares.html">P5C01</a></td></tr>
-<tr><td>Tarde</td><td>1h15</td><td>Regressão logística — interpretar probabilidades de procedência.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html">P5C02</a></td></tr>
-<tr><td>Tarde</td><td>1h15</td><td>Regressão de Poisson — modelar a contagem de processos por unidade e mês.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html">P5C02</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Comparar as anotações, medir a concordância e justificar a solução das divergências.</td><td>Parte III · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html">12</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Discutir o número de processos, a unidade de observação e a seleção da amostra.</td><td>Parte III · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html">13</a><br>Parte IV · Caps. <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html">14</a>, <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html">15</a></td></tr>
+<tr><td>Tarde</td><td>1h30</td><td>Regressão linear — comparar valores médios de indenização entre grupos.</td><td>Parte V · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P5C01-modelos-lineares.html">17</a></td></tr>
+<tr><td>Tarde</td><td>1h15</td><td>Regressão logística — interpretar probabilidades de procedência.</td><td>Parte V · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html">18</a></td></tr>
+<tr><td>Tarde</td><td>1h15</td><td>Regressão de Poisson — modelar a contagem de processos por unidade e mês.</td><td>Parte V · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html">18</a></td></tr>
 </tbody></table>
 ```
 
-Os exemplos de procedência e volume processual são aplicações propostas para a Esmat. O P5C02 apresenta os métodos.
+Os exemplos de procedência e volume processual são aplicações propostas para a Esmat. O capítulo 18 da Parte V apresenta os métodos.
 
 ::: {.notes}
 2 min · Explicar a continuidade da anotação e situar os três modelos da tarde, sem antecipar a análise.
@@ -101,9 +101,9 @@ Os exemplos de procedência e volume processual são aplicações propostas para
 <table class="horario">
 <thead><tr><th>Turno</th><th>Tempo</th><th>Atividade</th><th>Capítulos do Livro</th></tr></thead>
 <tbody>
-<tr><td>Manhã</td><td>2h</td><td>Análise de sobrevivência — definir o evento e a censura. Comparar curvas de Kaplan–Meier por faixa de valor da causa.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html">P4C03</a></td></tr>
-<tr><td>Manhã</td><td>2h</td><td>Modelo de Cox — investigar se a taxa de encerramento varia com o valor da causa e verificar a hipótese de proporcionalidade.</td><td><a href="https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html">P5C03</a></td></tr>
-<tr><td>Tarde</td><td>4h</td><td>Oficina prática — cada participante escolhe um tema de seu interesse para aplicar os métodos do curso.</td><td>Apoio<br><a href="https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html">P1C02</a> <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html">P2C06</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Análise de sobrevivência — definir o evento e a censura. Comparar curvas de Kaplan–Meier por faixa de valor da causa.</td><td>Parte IV · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html">16</a></td></tr>
+<tr><td>Manhã</td><td>2h</td><td>Modelo de Cox — investigar se a taxa de encerramento varia com o valor da causa e verificar a hipótese de proporcionalidade.</td><td>Parte V · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html">19</a></td></tr>
+<tr><td>Tarde</td><td>4h</td><td>Oficina prática — cada participante escolhe um tema de seu interesse para aplicar os métodos do curso.</td><td>Apoio<br>Parte I · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html">2</a><br>Parte II · Cap. <a href="https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html">10</a></td></tr>
 </tbody></table>
 ```
 
@@ -116,7 +116,7 @@ Os professores detalharão a dinâmica e as entregas da oficina posteriormente.
 ## Fundamentos da Jurimetria {#fundamentos .revisao data-menu-title="Como se constrói uma explicação científica?"}
 
 ::: {.origem}
-[P1C01](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html)
+[Parte I · Cap. 1](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html)
 :::
 
 ### Como se constrói uma explicação científica?
@@ -137,7 +137,7 @@ A investigação científica parte da observação, propõe explicações e conf
 ## Fundamentos da Jurimetria {#fundamentos-2 .revisao data-menu-title="O que torna uma pergunta investigável?"}
 
 ::: {.origem}
-[P1C02](https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html)
+[Parte I · Cap. 2](https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html)
 :::
 
 ### O que torna uma pergunta investigável?
@@ -158,7 +158,7 @@ Uma pergunta jurídica se torna investigável quando delimitamos o fenômeno, a 
 ## Fundamentos da Jurimetria {#fundamentos-3 .revisao data-menu-title="Da pergunta à conclusão"}
 
 ::: {.origem}
-[P1C02](https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html)
+[Parte I · Cap. 2](https://jurimetria-usp.github.io/livro/capitulos/P1C02-pergunta-dados-evidencia.html)
 :::
 
 ### Da pergunta à conclusão
@@ -179,7 +179,7 @@ Os dados ganham valor como evidência quando ajudam a responder à pergunta de p
 ## Fundamentos da Jurimetria {#fundamentos-4 .revisao data-menu-title="As três fases da pesquisa jurimétrica"}
 
 ::: {.origem}
-[P1C03](https://jurimetria-usp.github.io/livro/capitulos/P1C03-jurimetria-instrumento-pesquisa.html)
+[Parte I · Cap. 3](https://jurimetria-usp.github.io/livro/capitulos/P1C03-jurimetria-instrumento-pesquisa.html)
 :::
 
 ### As três fases da pesquisa jurimétrica
@@ -194,13 +194,13 @@ A Jurimetria aplica o método científico ao Direito. Observamos fenômenos jur�
 :::
 
 ::: {.notes}
-3 min · Retomar a sequência do P1C03 e o papel conjunto da teoria jurídica, da observação e do método.
+3 min · Retomar a sequência do capítulo 3 da Parte I e o papel conjunto da teoria jurídica, da observação e do método.
 :::
 
 ## Fundamentos da Jurimetria {#fundamentos-5 .revisao data-menu-title="Associação e causalidade"}
 
 ::: {.origem}
-[P1C01](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html)
+[Parte I · Cap. 1](https://jurimetria-usp.github.io/livro/capitulos/P1C01-metodo-cientifico.html)
 :::
 
 ### Associação e causalidade
@@ -221,7 +221,7 @@ Uma associação sugere explicações possíveis. Para identificar um efeito cau
 ## O modelo de Priest e Klein {#selecao .revisao data-menu-title="Quais conflitos chegam a julgamento?"}
 
 ::: {.origem}
-[P1C04](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
 :::
 
 ### Quais conflitos chegam a julgamento?
@@ -242,7 +242,7 @@ Os julgamentos revelam o resultado de um processo de seleção. Acordos e desist
 ## O modelo de Priest e Klein {#selecao-2 .revisao data-menu-title="As expectativas das partes"}
 
 ::: {.origem}
-[P1C04](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
 :::
 
 ### As expectativas das partes
@@ -263,7 +263,7 @@ No modelo de Priest e Klein, a divergência entre as expectativas das partes aju
 ## O modelo de Priest e Klein {#selecao-3 .revisao data-menu-title="Quando há espaço para acordo?"}
 
 ::: {.origem}
-[P1C04](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
 :::
 
 ### Quando há espaço para acordo?
@@ -284,7 +284,7 @@ A decisão de litigar depende de quanto as partes divergem sobre o resultado e d
 ## O modelo de Priest e Klein {#selecao-4 .revisao data-menu-title="O limiar da decisão"}
 
 ::: {.origem}
-[P1C04](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
 :::
 
 ### O limiar da decisão
@@ -305,7 +305,7 @@ Quando as partes conseguem prever o resultado com precisão, os julgamentos tend
 ## O modelo de Priest e Klein {#selecao-5 .revisao data-menu-title="O que significa a regra dos 50%?"}
 
 ::: {.origem}
-[P1C04](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
+[Parte I · Cap. 4](https://jurimetria-usp.github.io/livro/capitulos/P1C04-litigios-desigualdades.html)
 :::
 
 ### O que significa a regra dos 50%?
@@ -326,7 +326,7 @@ Sob as hipóteses do modelo, a seleção dos casos pode levar a taxa de vitória
 ## Limpeza e estruturação dos dados {#limpeza .revisao data-menu-title="O que representa uma linha?"}
 
 ::: {.origem}
-[P3C03](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
+[Parte III · Cap. 13](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
 :::
 
 ### O que representa uma linha?
@@ -347,7 +347,7 @@ Definir o que cada linha representa é o primeiro passo para construir uma base 
 ## Limpeza e estruturação dos dados {#limpeza-2 .revisao data-menu-title="Como representar uma variável?"}
 
 ::: {.origem}
-[P3C03](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
+[Parte III · Cap. 13](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
 :::
 
 ### Como representar uma variável?
@@ -368,7 +368,7 @@ Ao transformar uma informação jurídica em variável, escolhemos quais distin�
 ## Limpeza e estruturação dos dados {#limpeza-3 .revisao data-menu-title="Padronização e categorias"}
 
 ::: {.origem}
-[P3C03](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
+[Parte III · Cap. 13](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
 :::
 
 ### Padronização e categorias
@@ -389,7 +389,7 @@ As regras de classificação determinam quais diferenças entre os registros con
 ## Limpeza e estruturação dos dados {#limpeza-4 .revisao data-menu-title="Ausência, zero e inconsistência"}
 
 ::: {.origem}
-[P3C03](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
+[Parte III · Cap. 13](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
 :::
 
 ### Ausência, zero e inconsistência
@@ -412,7 +412,7 @@ Distinguir ausência de informação de um valor igual a zero preserva o sentido
 ## Limpeza e estruturação dos dados {#limpeza-5 .revisao data-menu-title="Da base original à base analítica"}
 
 ::: {.origem}
-[P3C03](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
+[Parte III · Cap. 13](https://jurimetria-usp.github.io/livro/capitulos/P3C03-limpeza-estruturacao.html)
 :::
 
 ### Da base original à base analítica
@@ -433,7 +433,7 @@ Uma base reproduzível conserva os dados originais e documenta as regras que tra
 ## Fundamentos de estatística {#estatistica .revisao data-menu-title="População e amostra"}
 
 ::: {.origem}
-[P4C01](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
+[Parte IV · Cap. 14](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
 :::
 
 ### População e amostra
@@ -454,7 +454,7 @@ A inferência estatística usa uma amostra para aprender sobre uma população. 
 ## Fundamentos de estatística {#estatistica-2 .revisao data-menu-title="Amostragem e representatividade"}
 
 ::: {.origem}
-[P4C01](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
+[Parte IV · Cap. 14](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
 :::
 
 ### Amostragem e representatividade
@@ -475,7 +475,7 @@ A seleção da amostra afeta quem está representado nos resultados. Aumentar o 
 ## Fundamentos de estatística {#estatistica-3 .revisao data-menu-title="Parâmetro, estimador e estimativa"}
 
 ::: {.origem}
-[P4C01](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
+[Parte IV · Cap. 14](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
 :::
 
 ### Parâmetro, estimador e estimativa
@@ -496,7 +496,7 @@ Estimamos uma característica da população a partir de uma amostra. Como a est
 ## Fundamentos de estatística {#estatistica-4 .revisao data-menu-title="Como expressar a incerteza?"}
 
 ::: {.origem}
-[P4C01](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
+[Parte IV · Cap. 14](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
 :::
 
 ### Como expressar a incerteza?
@@ -517,7 +517,7 @@ O intervalo de confiança expressa a precisão da estimativa. Sua interpretaçã
 ## Fundamentos de estatística {#estatistica-5 .revisao data-menu-title="Testes de hipóteses"}
 
 ::: {.origem}
-[P4C01](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
+[Parte IV · Cap. 14](https://jurimetria-usp.github.io/livro/capitulos/P4C01-introducao-estatistica.html)
 :::
 
 ### Testes de hipóteses
@@ -538,7 +538,7 @@ O teste avalia a compatibilidade dos dados com uma hipótese. Para interpretar o
 ## Análise descritiva {#descricao .revisao data-menu-title="Como se distribuem as observações?"}
 
 ::: {.origem}
-[P4C02](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
+[Parte IV · Cap. 15](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
 :::
 
 ### Como se distribuem as observações?
@@ -559,7 +559,7 @@ Uma proporção só ganha sentido quando identificamos a unidade contada e o con
 ## Análise descritiva {#descricao-2 .revisao data-menu-title="O centro da distribuição"}
 
 ::: {.origem}
-[P4C02](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
+[Parte IV · Cap. 15](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
 :::
 
 ### O centro da distribuição
@@ -582,7 +582,7 @@ A média e a mediana revelam aspectos diferentes do centro da distribuição. A 
 ## Análise descritiva {#descricao-3 .revisao data-menu-title="A dispersão dos valores"}
 
 ::: {.origem}
-[P4C02](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
+[Parte IV · Cap. 15](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
 :::
 
 ### A dispersão dos valores
@@ -603,7 +603,7 @@ Para descrever uma distribuição, precisamos mostrar onde os valores se concent
 ## Análise descritiva {#descricao-4 .revisao data-menu-title="Histograma e boxplot"}
 
 ::: {.origem}
-[P4C02](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
+[Parte IV · Cap. 15](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
 :::
 
 ### Histograma e boxplot
@@ -624,7 +624,7 @@ Os gráficos revelam a forma da distribuição e ajudam a investigar valores ext
 ## Análise descritiva {#descricao-5 .revisao data-menu-title="Associação e comparação entre grupos"}
 
 ::: {.origem}
-[P4C02](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
+[Parte IV · Cap. 15](https://jurimetria-usp.github.io/livro/capitulos/P4C02-analise-descritiva.html)
 :::
 
 ### Associação e comparação entre grupos
@@ -645,7 +645,7 @@ A análise descritiva revela padrões e orienta novas perguntas. Explicar por qu
 ## Tempo do processo {#kaplan-meier .revisao data-menu-title="O que mede a curva de Kaplan–Meier?"}
 
 ::: {.origem}
-[P4C03](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
+[Parte IV · Cap. 16](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
 :::
 
 ### O que mede a curva de Kaplan–Meier?
@@ -666,7 +666,7 @@ A curva de Kaplan–Meier estima a probabilidade de permanecer sem o evento ao l
 ## Tempo do processo {#kaplan-meier-2 .revisao data-menu-title="Como entram os processos pendentes?"}
 
 ::: {.origem}
-[P4C03](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
+[Parte IV · Cap. 16](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
 :::
 
 ### Como entram os processos pendentes?
@@ -687,7 +687,7 @@ Kaplan–Meier aproveita o tempo observado dos processos ainda pendentes. Consid
 ## Tempo do processo {#kaplan-meier-3 .revisao data-menu-title="Quem permanece sob observação?"}
 
 ::: {.origem}
-[P4C03](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
+[Parte IV · Cap. 16](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
 :::
 
 ### Quem permanece sob observação?
@@ -708,7 +708,7 @@ O conjunto em risco liga o acompanhamento de cada processo à curva de pendênci
 ## Tempo do processo {#kaplan-meier-4 .revisao data-menu-title="Por que a curva desce em degraus?"}
 
 ::: {.origem}
-[P4C03](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
+[Parte IV · Cap. 16](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
 :::
 
 ### Por que a curva desce em degraus?
@@ -729,7 +729,7 @@ A curva combina as probabilidades de permanecer sem o evento a cada etapa. A cen
 ## Tempo do processo {#kaplan-meier-5 .revisao .curva data-menu-title="Como ler a curva de Kaplan–Meier?"}
 
 ::: {.origem}
-[P4C03](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
+[Parte IV · Cap. 16](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
 :::
 
 ### Como ler a curva de Kaplan–Meier?
@@ -751,7 +751,7 @@ Nesse prazo, a curva alcança 50% de pendência.
 ::::
 
 ::: {.credito}
-Fonte — Nicolella e Jesus Filho, P4C03. Dados simulados do Livro.
+Fonte — Nicolella e Jesus Filho, Parte IV · Cap. 16. Dados simulados do Livro.
 :::
 
 ::: {.ideia}
@@ -766,7 +766,7 @@ A mesma curva permite estimar a proporção de processos ainda pendentes em um p
 ## Tempo do processo {#kaplan-meier-6 .revisao .curva data-menu-title="Comparar curvas de Kaplan–Meier"}
 
 ::: {.origem}
-[P4C03](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
+[Parte IV · Cap. 16](https://jurimetria-usp.github.io/livro/capitulos/P4C03-analise-sobrevivencia.html)
 :::
 
 ### Comparar curvas de Kaplan–Meier
@@ -785,7 +785,7 @@ Os processos dessa vara tendem a permanecer pendentes por mais tempo.
 ::::
 
 ::: {.credito}
-Fonte — Nicolella e Jesus Filho, P4C03. Dados simulados do Livro.
+Fonte — Nicolella e Jesus Filho, Parte IV · Cap. 16. Dados simulados do Livro.
 :::
 
 ::: {.ideia}
@@ -800,7 +800,7 @@ Uma curva mais alta indica maior probabilidade de pendência naquele prazo. A co
 ## Próximos passos {#proximos-passos .revisao data-menu-title="Da descrição aos modelos explicativos"}
 
 ::: {.origem}
-[P1C03](https://jurimetria-usp.github.io/livro/capitulos/P1C03-jurimetria-instrumento-pesquisa.html)  ·  [P3C02](https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html)
+[Parte I · Cap. 3](https://jurimetria-usp.github.io/livro/capitulos/P1C03-jurimetria-instrumento-pesquisa.html)  ·  [Parte III · Cap. 12](https://jurimetria-usp.github.io/livro/capitulos/P3C02-analise-conteudo.html)
 :::
 
 ### Da descrição aos modelos explicativos
@@ -815,13 +815,13 @@ Os modelos explicativos relacionam o desfecho às características observadas. A
 :::
 
 ::: {.notes}
-3 min · Retomar as três fases do P1C03. Distinguir a associação ajustada de uma interpretação causal.
+3 min · Retomar as três fases do capítulo 3 da Parte I. Distinguir a associação ajustada de uma interpretação causal.
 :::
 
 ## Próximos passos {#proximos-passos-2 .revisao data-menu-title="O que muda na Jurimetria II?"}
 
 ::: {.origem}
-[P5C01](https://jurimetria-usp.github.io/livro/capitulos/P5C01-modelos-lineares.html)  ·  [P5C02](https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html)  ·  [P5C03](https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html)
+[Parte V · Cap. 17](https://jurimetria-usp.github.io/livro/capitulos/P5C01-modelos-lineares.html)  ·  [Parte V · Cap. 18](https://jurimetria-usp.github.io/livro/capitulos/P5C02-modelos-avancados.html)  ·  [Parte V · Cap. 19](https://jurimetria-usp.github.io/livro/capitulos/P5C03-modelos-duracao.html)
 :::
 
 ### O que muda na Jurimetria II?
@@ -845,7 +845,7 @@ A pergunta jurídica define o que queremos estimar. Médias, probabilidades, con
 ## Próximos passos {#proximos-passos-3 .revisao data-menu-title="Como vamos seguir?"}
 
 ::: {.origem}
-[P2C01](https://jurimetria-usp.github.io/livro/capitulos/P2C01-ambiente-computacional.html)  ·  [P2C06](https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html)
+[Parte II · Cap. 5](https://jurimetria-usp.github.io/livro/capitulos/P2C01-ambiente-computacional.html)  ·  [Parte II · Cap. 10](https://jurimetria-usp.github.io/livro/capitulos/P2C06-exemplo-integrado-ecossistema.html)
 :::
 
 ### Como vamos seguir?
@@ -860,5 +860,5 @@ Uma pesquisa jurimétrica reproduzível conecta a pergunta jurídica às decisõ
 :::
 
 ::: {.notes}
-3 min · Encerrar a recapitulação e abrir o capítulo P2C01. A dinâmica e os produtos da oficina serão detalhados pelos professores.
+3 min · Encerrar a recapitulação e abrir o capítulo 5 da Parte II. A dinâmica e os produtos da oficina serão detalhados pelos professores.
 :::
