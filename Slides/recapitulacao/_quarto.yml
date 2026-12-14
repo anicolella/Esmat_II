@@ -54,3 +54,48 @@ include-after-body:
         titleAuthor.insertAdjacentHTML('afterend', '<span style="display:flex;justify-content:center;gap:0.7em;margin:0.35em 0;font-size:0.42em"><a href="https://orcid.org/0000-0002-1006-6527" aria-label="ORCID" title="ORCID" style="color:white;background:#52751c;border-radius:50%;padding:0.15em 0.28em">iD</a><a href="https://lattes.cnpq.br/1375868138002604" aria-label="Currículo Lattes" title="Currículo Lattes" style="color:white;background:#345b7e;border-radius:0.2em;padding:0.15em 0.35em">Lattes</a><a href="https://github.com/anicolella" aria-label="GitHub" title="GitHub" style="color:white;background:#30363d;border-radius:0.2em;padding:0.15em 0.35em">GitHub</a></span>');
     });
     </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const viewer = document.createElement('dialog');
+      viewer.id = 'figura-ampliada';
+      viewer.setAttribute('aria-label', 'Figura ampliada');
+      viewer.innerHTML = '<button type="button" autofocus>× Fechar</button><div><img alt=""></div>';
+      document.body.append(viewer);
+      const picture = viewer.querySelector('img');
+      const close = viewer.querySelector('button');
+      close.onclick = () => viewer.close();
+      viewer.addEventListener('click', e => {
+        if (e.target === viewer) viewer.close();
+      });
+      viewer.addEventListener('keydown', e => {
+        e.stopPropagation();
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          viewer.close();
+        }
+      });
+      document.querySelectorAll('.reveal .slides section img').forEach(img => {
+        if (img.closest('a, button, aside, .quarto-title-block')) return;
+        const description = img.alt || img.getAttribute('aria-label') || 'Figura';
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        img.setAttribute('aria-haspopup', 'dialog');
+        img.setAttribute('aria-label', 'Ampliar figura. ' + description);
+        img.title = 'Clique para ampliar';
+        function expand(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          picture.alt = description;
+          picture.src = img.currentSrc || img.src || img.dataset.src;
+          picture.classList.toggle('panorama', img.naturalWidth > 4 * img.naturalHeight);
+          viewer.showModal();
+          picture.parentElement.scrollLeft = 0;
+        }
+        img.addEventListener('click', expand);
+        img.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') expand(e);
+        });
+      });
+    });
+    </script>
