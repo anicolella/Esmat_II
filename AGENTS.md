@@ -8,6 +8,15 @@ Mantenha o Livro e as demais fontes externas intactos. Registre propostas na wik
 
 Execute análises e renderize somente com autorização expressa. Confira erros, estilos, figuras, links, navegação e legibilidade em tela cheia. Informe arquivos alterados, verificações e pendências.
 
+## Autoria e fidelidade ao Livro
+
+Alexandre Nicolella e José de Jesus Filho são os autores e decidem sobre o conteúdo. A IA verifica, aponta problemas e propõe alternativas.
+
+- Antes de adaptar o Livro, confira as seções pertinentes, inclusive as notas, as figuras e as sínteses. Preserve os títulos das seções citadas, a terminologia, os pressupostos e os limites do argumento. Perguntas de revisão podem orientar a exposição, sem introduzir conceitos novos.
+- Em cada slide de revisão, indique a parte, o capítulo e os links diretos das seções que sustentam o conteúdo. A caixa “O que aprendemos” deve ligar o tópico à mensagem do capítulo. Confira também as notas do apresentador.
+- Se uma explicação adicional, correção conceitual ou fonte externa puder melhorar o texto, apresente-a aos autores e registre-a em [Sugestões editoriais](wiki/SUGESTOES.md), com a localização, o problema e a proposta. Sem aprovação expressa, preserve o texto dos autores e mantenha a sugestão fora do material didático.
+- Distinga a programação própria da Esmat das afirmações atribuídas ao Livro. Não altere o Livro neste repositório.
+
 ## Git e coautoria
 
 Os responsáveis autorizam o assistente a fazer commits e sincronizar o Esmat_II com o GitHub. Essa autorização vale apenas para este repositório.

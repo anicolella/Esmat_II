@@ -11,6 +11,8 @@ Antes de criar ou revisar uma apresentação, releia o [protocolo de slides do L
 - Vincule o complemento e as referências no item da atividade. Mantenha os capítulos e os botões do Livro intactos.
 - Execute análises e renderize somente com autorização. Depois, confira a capa, os links e a legibilidade do HTML em tela cheia.
 
+- Confira a origem de cada síntese nas seções vinculadas. Registre possíveis complementações em [Sugestões editoriais](SUGESTOES.md) para decisão dos autores.
+
 ## Atividades do curso
 
 [Programa de 24 horas para revisão](PROGRAMA.md) · O programa organiza os três dias e vincula cada atividade aos capítulos e slides do Livro. Acrescente os materiais da Esmat ao item correspondente quando estiverem prontos.
