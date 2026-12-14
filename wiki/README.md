@@ -19,6 +19,8 @@ Antes de criar ou revisar uma apresentação, releia o [protocolo de slides do L
 
 ## Aprendizados
 
+[Proposta de atualização do protocolo de slides do Livro](PROPOSTA-ATUALIZACAO-PROTOCOLO-LIVRO.md) — para avaliação dos autores após o curso. As regras atuais permanecem em vigor.
+
 Registre aqui o que surgiu na prática e o que vale rever. Se houver uma sugestão para o Livro, indique o trecho e a mudança proposta. O formato definitivo dos registros fica em aberto.
 
 ## Capítulos e slides disponíveis
