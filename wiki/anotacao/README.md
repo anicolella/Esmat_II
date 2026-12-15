@@ -25,9 +25,9 @@ A pergunta se inspira na apresentação "Árvore de decisão aplicada ao direito
 
 **Materiais da Esmat nesta pasta**
 
-- [Livro de códigos](livro-de-codigos.md): 15 perguntas em 5 seções. A versão 0.1 foi usada na oficina; a versão 2.0, de 15/12/2026, reescreve os critérios a partir das divergências observadas.
-- [questionario.json](questionario.json): o mesmo questionário (versão 2.0), para importar no validador.
-- [Prompt da LLM](prompt/README.md): prompt v2, escrito a partir do livro de códigos 2.0, para aplicar às demais sentenças.
+- [Livro de códigos](livro-de-codigos.md): 15 perguntas em 5 seções. A versão 0.1 foi usada na oficina; a versão 2.1, de 15/12/2026, é a definitiva, com critérios reescritos a partir das divergências observadas e testados com a LLM.
+- [questionario.json](questionario.json): o mesmo questionário (versão 2.1), para importar no validador.
+- [Prompt da LLM](prompt/README.md): prompt v2.1, versão definitiva para aplicar às demais sentenças.
 - [Guia da plataforma](guia-plataforma.md): uma página para os participantes.
 - [anotacao.qmd](anotacao.qmd): slides complementares (o caso, o livro de códigos e as regras da anotação).
 - [scripts/coletar_cjpg_tjsp.R](scripts/coletar_cjpg_tjsp.R): coleta as sentenças e sorteia a amostra.

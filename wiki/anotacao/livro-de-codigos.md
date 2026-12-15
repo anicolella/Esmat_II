@@ -1,6 +1,6 @@
 # Livro de códigos · tráfico ou porte?
 
-**Versão 2.0, de 15/12/2026, revista depois da oficina.** A versão 0.1 foi usada na oficina de 14 e 15/12/2026 (24 sentenças com duas leituras e adjudicação). Esta versão troca os critérios que geraram divergência por regras operacionais: onde procurar, que palavras contam e o que fazer nos casos de fronteira. As alterações estão no [registro de alterações](#registro-de-alteracoes) e não valem para as anotações já feitas.
+**Versão 2.1, de 15/12/2026, definitiva para a aplicação às demais sentenças.** A versão 0.1 foi usada na oficina de 14 e 15/12/2026 (24 sentenças com duas leituras e adjudicação). A versão 2.0 trocou os critérios que geraram divergência por regras operacionais: onde procurar, que palavras contam e o que fazer nos casos de fronteira. A versão 2.1 fecha as brechas que apareceram quando o prompt v2 foi testado nas 24 sentenças. As alterações estão no [registro de alterações](#registro-de-alterações) e não valem para as anotações já feitas.
 
 O mesmo texto alimenta o [questionário do validador](questionario.json) e o [prompt da LLM](prompt/README.md). Se mudar uma regra aqui, mude também a orientação da pergunta no questionário e gere o prompt de novo.
 
@@ -54,6 +54,7 @@ Leia o dispositivo e procure o nome do réu selecionado.
 
 Casos de fronteira:
 - "Parcialmente procedente" com condenação pelo art. 33 é condenação. A procedência parcial costuma vir de uma causa de aumento afastada ou de outro crime absolvido.
+- "Condeno… como incurso no art. 28", quando a denúncia imputava o art. 33, é desclassificação, mesmo sem a palavra "desclassifico".
 - O pedido de desclassificação feito pela defesa não é desfecho. Só conta a desclassificação que o juiz declara no dispositivo.
 
 **2. A sentença registra pedido da defesa de desclassificação para o art. 28?** · sim ou não
@@ -111,9 +112,9 @@ Esta foi a pergunta com mais divergência na oficina. A regra agora depende do l
 | --- | --- | --- |
 | Droga fracionada ou embalada | Porções, invólucros, eppendorfs, pinos, trouxinhas, papelotes, pedras individualizadas, tijolos, "embalada para venda" | Uma única embalagem com toda a droga |
 | Dinheiro apreendido | Qualquer quantia em dinheiro apreendida com o réu, em notas miúdas ou não | Dinheiro mencionado só como renda do réu |
-| Balança ou outros petrechos | Balança de precisão, embalagens vazias, plástico filme, tesoura ou faca com resíduo, caderno ou anotações de contabilidade do tráfico | Celular sem referência a conversas de venda |
+| Balança ou outros petrechos | Balança de precisão, embalagens vazias (pinos, eppendorfs, saquinhos), plástico filme, máquina seladora, tesoura, faca ou lâmina com resíduo, rádio comunicador, caderno ou anotações de contabilidade do tráfico | Celular sem referência a conversas de venda |
 | Local conhecido de venda | "Ponto de venda", "biqueira", "local conhecido pelo tráfico", "ponto de tráfico", "área dominada pelo tráfico" | Bairro pobre ou periferia, sem referência ao tráfico |
-| Denúncia anônima ou investigação prévia | Denúncia anônima, informação recebida pela polícia, investigação, campana, monitoramento, interceptação, mandado de busca fruto de investigação | Patrulhamento de rotina; "atitude suspeita" sem informação prévia |
+| Denúncia anônima ou investigação prévia | Denúncia anônima, informação recebida pela polícia, reclamações de moradores, investigação, campana, monitoramento, interceptação ou mandado de busca, desde que anteriores à abordagem | Patrulhamento de rotina; "atitude suspeita" sem informação prévia; inquérito, perícia de celulares ou investigação feitos depois da apreensão |
 | Nenhum mencionado | Nenhum dos anteriores aparece na fundamentação | Só pode ser marcado sozinho |
 
 **7. A prova da autoria se resume aos depoimentos de policiais?** · sim ou não; aparece se houve condenação ou desclassificação
@@ -157,6 +158,7 @@ Casos de fronteira:
 - Processos em andamento, inquéritos e atos infracionais não são reincidência nem maus antecedentes (Súmula 444 do STJ). Se o juiz os usa para negar o § 4º por "dedicação a atividades criminosas", a resposta aqui continua sendo "Não" (se o réu é declarado primário) ou "Não informado".
 - "Pena-base no mínimo legal" sem menção a antecedentes é "Não informado".
 - "Tecnicamente primário, mas com maus antecedentes" é "Sim".
+- Condenação anterior só conta quando a sentença a chama de reincidência ou de maus antecedentes, ou informa o trânsito em julgado. Condenação anterior sem essas indicações, usada para negar o § 4º ("não se trata de traficante iniciante"), segue a regra dos processos em andamento.
 
 **10. A sentença menciona o Tema 506 do STF ou o RE 635.659?** · sim ou não
 
@@ -177,6 +179,8 @@ Casos de fronteira:
 - "Concedo o direito de recorrer em liberdade", sem alvará de soltura e sem outra menção à prisão, é "Não informado".
 - Preso em flagrante e solto na audiência de custódia é "Não" se a sentença registra a soltura. A prisão em flagrante vai na pergunta 8.
 - Se a sentença diz apenas que o réu está preso por outro processo, a resposta é "Não", e o caso vai para a pergunta 15.
+- A menção ao tempo de prisão provisória para a detração mostra que o réu esteve preso, não que continua preso. Sozinha, não basta para "Sim".
+- A revogação de medidas cautelares diversas da prisão ("revogadas as medidas cautelares então fixadas") indica réu solto: "Não".
 
 ### Seção 4 · Pena (aparece só se a resposta à pergunta 1 foi condenação por tráfico)
 
@@ -195,7 +199,7 @@ Casos de fronteira:
 
 **13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?** · número
 
-- Use a pena do art. 33 ao fim da terceira fase, antes da soma com outros crimes e sem detração.
+- Use a pena do art. 33 ao fim da terceira fase ("pena definitiva", "tornando-a definitiva"), antes da soma com outros crimes e sem detração. Não use a pena-base (primeira fase) nem a intermediária (segunda fase), salvo quando a sentença diz que a pena se torna definitiva nesse patamar.
 - Converta para meses: anos × 12 + meses; ignore os dias e a multa. Exemplos: 5 anos = 60; 1 ano e 8 meses = 20; 6 anos, 5 meses e 15 dias = 77.
 - A substituição por penas restritivas de direitos não muda a resposta: registre a pena privativa fixada.
 - Se a sentença só informa a pena total de vários crimes, use a total e registre na pergunta 15.
@@ -234,7 +238,7 @@ As perguntas condicionais (4, 5, 7, 12 e 13) têm menos casos para a concordânc
 
 Concordância entre as anotadoras nas 24 sentenças com duas leituras (versão 0.1), e acerto da LLM (prompt v1) contra o padrão-ouro:
 
-| Pergunta | Alfa humano | Acerto da LLM | Origem das divergências | Mudança na versão 2.0 |
+| Pergunta | Alfa humano | Acerto da LLM (v1) | Origem das divergências | Mudança nas versões 2.0 e 2.1 |
 | --- | --- | --- | --- | --- |
 | 1. Desfecho | 0,86 | 96% | "Parcialmente procedente" lido como outro desfecho | Exemplos de redação e casos de fronteira |
 | 2. Pedido de desclassificação | 0,61 | 88% | Versão do réu confundida com pedido da defesa | Só conta o pedido do defensor |
@@ -250,6 +254,15 @@ Concordância entre as anotadoras nas 24 sentenças com duas leituras (versão 0
 
 O padrão-ouro da oficina também tem erros que estas regras corrigem. Por exemplo, em uma das sentenças o § 4º foi reconhecido, e a adjudicação registrou "Não discutido". Por isso, o acerto da LLM nas perguntas adjudicadas mede o modelo e a adjudicação ao mesmo tempo.
 
+## Teste do prompt com as versões 2.0 e 2.1
+
+Em 15/12/2026, os prompts v2 (livro 2.0) e v2.1 (livro 2.1) foram rodados nas mesmas 24 sentenças, num projeto de teste do validador (OpenRouter, `gpt-6-luna`, US$ 0,08 por rodada).
+
+- Contra o padrão-ouro da oficina, o acerto ficou em 76%, contra 75% do v1. O número engana, porque esse padrão-ouro seguiu a versão 0.1.
+- Revisadas uma a uma com o trecho citado pelo modelo, cerca de 63 das 71 divergências do v2 eram respostas certas pelas regras 2.0. O padrão-ouro estava errado, por exemplo, nas 8 divergências do § 4º e nas confissões em juízo da pergunta 7. O acerto estimado pelas regras novas fica perto de 97%. É uma estimativa de revisão, não uma adjudicação formal.
+- Os erros reais do v2 deram origem às mudanças da versão 2.1 (registro abaixo). No v2.1, os cinco casos que motivaram as mudanças saíram corretos.
+- Entre duas rodadas, 21 das 336 respostas mudaram, a maioria na pergunta 6. Esse é o ruído do próprio modelo; a pergunta 6 continua a menos estável.
+
 ## Registro de alterações
 
 | Data | Versão | Pergunta | Alteração | Motivo |
@@ -262,3 +275,8 @@ O padrão-ouro da oficina também tem erros que estas regras corrigem. Por exemp
 | 15/12/2026 | 2.0 | 7 | Rótulo e critério trocados por lista de provas independentes | Alfa de 0,15; "principalmente" dependia do juízo de quem lia |
 | 15/12/2026 | 2.0 | 11 | Rótulo passa a "quando a sentença foi proferida"; sinais de cada resposta | Dúvida entre a situação antes e depois da sentença |
 | 15/12/2026 | 2.0 | 8, 9, 12, 13, 14 | Critérios operacionais e casos de fronteira | Divergências da oficina |
+| 15/12/2026 | 2.1 | 1 | Condenação "no art. 28" é desclassificação | Teste do prompt v2 |
+| 15/12/2026 | 2.1 | 6 | Investigação só conta se anterior à abordagem; rádio, seladora e lâmina entram como petrechos | Teste do prompt v2 |
+| 15/12/2026 | 2.1 | 9 | Condenação anterior só conta como reincidência ou maus antecedentes se a sentença a qualifica assim | Teste do prompt v2 |
+| 15/12/2026 | 2.1 | 11 | Detração sozinha não indica réu preso; revogação de cautelares diversas indica réu solto | Teste do prompt v2 |
+| 15/12/2026 | 2.1 | 13 | Pena definitiva, não a pena-base nem a intermediária | Teste do prompt v2 |

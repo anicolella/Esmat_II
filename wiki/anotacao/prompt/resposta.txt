@@ -7,6 +7,7 @@ Perguntas:
 {{questions_block}}
 
 Responda APENAS com um objeto JSON cujas chaves são os rótulos das perguntas exatamente como aparecem acima e cujos valores são a resposta.
+- A resposta final de cada pergunta é a resposta provisória da análise. Só a mude se a análise mostrar erro evidente na aplicação da orientação; nas perguntas de múltipla escolha, inclua todas as opções que a análise justificou.
 - Quando a pergunta trouxer valores permitidos, use um deles literalmente.
 - Nas perguntas de múltipla escolha, o valor é uma lista JSON com todas as opções aplicáveis.
 - Perguntas de sim ou não: "Sim" ou "Não".

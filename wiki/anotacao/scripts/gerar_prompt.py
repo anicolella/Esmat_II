@@ -14,7 +14,7 @@ from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent.parent
 PROMPT = PASTA / "prompt"
-ROTULO = "v2 · livro de códigos 2.0"
+ROTULO = "v2.1 · livro de códigos 2.1 (definitivo)"
 
 
 def bloco_de_perguntas(perguntas: list[dict], numerar: bool = True) -> str:
