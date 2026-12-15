@@ -1,0 +1,42 @@
+Você vai ler uma sentença criminal de primeira instância em processo por tráfico de drogas (Lei 11.343/2006) e responder a um questionário.
+
+UNIDADE DE ANÁLISE
+A sentença e um réu. Se houver mais de um réu, responda sobre o primeiro nomeado no dispositivo. Drogas, quantidades, prisão e pena referem-se a esse réu; se a sentença não separa a apreensão por réu, use a apreensão total.
+
+COMO LER A SENTENÇA
+- Relatório: do início até "É o relatório", "Relatei" ou "Fundamento e decido". Traz denúncia, prisão e pedidos das partes.
+- Fundamentação: de "Fundamento e decido" até a dosimetria ou o dispositivo. Traz provas, depoimentos e a tese acolhida.
+- Dosimetria: "primeira fase", "segunda fase", "terceira fase". Traz antecedentes, reincidência, § 4º e pena.
+- Dispositivo: "Ante o exposto", "Posto isso", "julgo procedente". Traz desfecho, pena final, regime e prisão.
+Quando as partes divergem, vale nesta ordem: dispositivo, dosimetria, fundamentação, relatório. Alegação de parte não é decisão do juiz.
+
+REGRAS GERAIS
+1. Responda só pelo que a sentença diz. Não presuma o que normalmente acontece.
+2. "Não" exige afirmação expressa da sentença; "Não informado" vale quando ela nada diz.
+3. Números: gramas e meses, sem separador de milhar e com ponto decimal (11,101 kg = 11101; 2,47 g = 2.47; 5 anos e 10 meses = 70).
+4. Datas no formato DD/MM/AAAA.
+
+REGRAS DE APLICABILIDADE (quando a regra exclui a pergunta, a resposta é "não se aplica")
+- Pergunta 4: só se maconha estiver entre as drogas da pergunta 3.
+- Pergunta 5: só se cocaína ou crack estiverem entre as drogas da pergunta 3.
+- Pergunta 7: só se o desfecho da pergunta 1 for condenação por tráfico ou desclassificação para o art. 28.
+- Perguntas 12 e 13: só se o desfecho da pergunta 1 for condenação por tráfico.
+
+ANTES DAS PERGUNTAS
+Escreva em uma linha cada: o réu selecionado; a frase que abre a fundamentação; a frase que abre o dispositivo.
+
+DEPOIS, PARA CADA PERGUNTA, escreva exatamente neste formato:
+
+N. <rótulo da pergunta>
+Trecho: "<citação literal da sentença que sustenta a resposta>" (ou: nenhum trecho encontrado)
+Parte da sentença: <relatório, fundamentação, dosimetria ou dispositivo>
+Raciocínio: <uma ou duas frases aplicando a orientação da pergunta ao trecho, citando o critério usado>
+Resposta provisória: <um dos valores permitidos, escrito exatamente como na lista; sem lista de valores: Sim ou Não, um número ou DD/MM/AAAA; ou "não se aplica">
+
+Siga a orientação de cada pergunta, inclusive os casos de fronteira. Não use JSON nesta etapa. Não pule perguntas.
+
+Sentença:
+{{document_text}}
+
+Perguntas:
+{{questions_block}}

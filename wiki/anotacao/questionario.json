@@ -45,7 +45,7 @@
       "order_index": 0,
       "section_order_index": 0,
       "label": "1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?",
-      "description": "Veja o dispositivo. Condenação pelo art. 33, isolado ou com outros crimes: condenação. Outro: extinção da punibilidade, condenação só por outro crime, declínio de competência ou nulidade. Mais de um réu: anote o primeiro nomeado no dispositivo.",
+      "description": "Leia o dispositivo e procure o réu selecionado (o primeiro nomeado no dispositivo). Condenação por tráfico: condena pelo art. 33 (caput ou § 1º), com ou sem § 4º, com ou sem art. 40, isolado ou com outros crimes; \"julgo parcialmente procedente… e condeno… no art. 33\" é condenação. Desclassificação para o art. 28: o dispositivo desclassifica para o art. 28, mesmo que depois declare extinta a punibilidade, aplique as medidas do art. 28 ou remeta ao Juizado. Absolvição: absolve da imputação do art. 33 (art. 386 do CPP), ainda que condene por outro crime. Outro: art. 33, § 3º; desclassificação para crime diferente do art. 28; extinção da punibilidade sem mérito; nulidade; declínio de competência; condenação só pelo art. 35. O pedido de desclassificação da defesa não é desfecho.",
       "question_type": "categorical",
       "required": true,
       "options": {
@@ -61,7 +61,7 @@
       "order_index": 1,
       "section_order_index": 0,
       "label": "2. A sentença registra pedido da defesa de desclassificação para o art. 28?",
-      "description": "Sim se o relatório ou a fundamentação menciona o pedido, inclusive subsidiário. Não se a sentença não o menciona.",
+      "description": "Sim quando a sentença atribui ao defensor (alegações finais, memoriais, debates, resposta à acusação) o pedido de desclassificação para o art. 28, uso próprio ou consumo pessoal, principal ou subsidiário, ou quando o juiz responde a essa tese da defesa. Não quando a defesa só pede absolvição, redução de pena ou outra desclassificação (ex.: § 3º), ou quando não há pedido. A versão do réu no interrogatório (\"a droga era para meu consumo\") não é pedido da defesa. Desclassificação de ofício ou pedida pelo Ministério Público: Não.",
       "question_type": "boolean",
       "required": true
     },
@@ -69,7 +69,7 @@
       "order_index": 2,
       "section_order_index": 1,
       "label": "3. Quais drogas foram apreendidas?",
-      "description": "Marque todas as apreendidas com o réu (laudo ou relatório). Crack: crack ou pedras de cocaína; cocaína: em pó. Não informado só sozinho.",
+      "description": "Marque todas as drogas atribuídas ao réu selecionado, inclusive as achadas na casa ou no veículo dele. Maconha: maconha, Cannabis sativa, skunk, flor de maconha, maconha prensada. Cocaína: cocaína em pó, pinos ou eppendorfs de cocaína, pasta base. Crack: crack, pedras, cocaína em pedra ou na forma de crack. Outra: ecstasy, LSD, lança-perfume, cetamina, haxixe, dry, ice e outros extratos de maconha, drogas sintéticas, medicamentos controlados. Não informado: a sentença não diz a droga; só pode ser marcado sozinho. Prevalece o laudo toxicológico sobre a denúncia e os depoimentos.",
       "question_type": "multichoice",
       "required": true,
       "options": {
@@ -86,7 +86,7 @@
       "order_index": 3,
       "section_order_index": 1,
       "label": "4. Quantos gramas de maconha?",
-      "description": "Massa líquida do laudo definitivo (se só houver bruta, use a bruta). Some as porções e converta quilos em gramas. Em branco se a sentença não informa o peso.",
+      "description": "Peso em gramas, nesta ordem: (1) massa líquida do laudo definitivo; (2) massa líquida do laudo de constatação; (3) massa bruta. Some todas as porções e formas de maconha (ex.: 71 g de maconha + 11 g de flor = 82); não some haxixe nem extratos. Converta quilos em gramas sem separador de milhar: 11,101 kg = 11101. Em branco se a sentença não informa o peso, mesmo que informe o número de porções.",
       "question_type": "numeric",
       "required": false,
       "condition": {
@@ -103,7 +103,7 @@
       "order_index": 4,
       "section_order_index": 1,
       "label": "5. Quantos gramas de cocaína e crack, somados?",
-      "description": "Mesmas regras da pergunta 4. Some cocaína e crack. Em branco se a sentença não informa o peso.",
+      "description": "Mesmas regras da pergunta 4 (ordem dos pesos e conversão para gramas), somando cocaína em pó e crack. Não some outras drogas. Em branco se a sentença não informa o peso.",
       "question_type": "numeric",
       "required": false,
       "condition": {
@@ -124,13 +124,13 @@
       "order_index": 5,
       "section_order_index": 1,
       "label": "6. Que indícios de comércio a sentença menciona?",
-      "description": "Marque os indícios que a sentença menciona ao discutir se houve tráfico, mesmo para afastá-los. Nenhum mencionado só sozinho.",
+      "description": "Só conta a fundamentação e a dosimetria (depois de \"Fundamento e decido\"), na voz do juiz ou em depoimentos que ele transcreve ou resume ali. Não marque o que aparece só na denúncia, no relatório ou nas alegações das partes. Marque mesmo que o juiz conclua pelo uso próprio. Droga fracionada ou embalada: porções, invólucros, eppendorfs, pinos, trouxinhas, papelotes, pedras individualizadas, tijolos (uma única embalagem com toda a droga não basta). Dinheiro apreendido: qualquer quantia apreendida com o réu. Balança ou outros petrechos: balança de precisão, embalagens vazias, plástico filme, tesoura ou faca com resíduo, anotações de contabilidade do tráfico. Local conhecido de venda: ponto de venda, biqueira, local conhecido pelo tráfico (bairro pobre não basta). Denúncia anônima ou investigação prévia: denúncia anônima, informação prévia, investigação, campana, monitoramento, interceptação, mandado de busca fruto de investigação (patrulhamento de rotina ou atitude suspeita não bastam). Nenhum mencionado: só pode ser marcado sozinho.",
       "question_type": "multichoice",
       "required": true,
       "options": {
         "values": [
           "Droga fracionada ou embalada",
-          "Dinheiro em notas trocadas",
+          "Dinheiro apreendido",
           "Balança ou outros petrechos",
           "Local conhecido de venda",
           "Denúncia anônima ou investigação prévia",
@@ -141,8 +141,8 @@
     {
       "order_index": 6,
       "section_order_index": 1,
-      "label": "7. A autoria se apoia principalmente no depoimento de policiais?",
-      "description": "Sim se os depoimentos dos policiais são o fundamento central da autoria e os demais elementos apenas os acompanham. Não se a sentença se apoia principalmente em confissão, outras testemunhas, interceptação, imagens ou outros elementos.",
+      "label": "7. A prova da autoria se resume aos depoimentos de policiais?",
+      "description": "Na parte da fundamentação sobre a autoria, veja se o juiz cita alguma prova independente da palavra policial para atribuir a droga ao réu: (a) confissão do réu, em juízo ou na delegacia, inclusive a confissão qualificada (\"a droga era minha, mas para consumo\"); (b) testemunha que não é policial (vizinho, comprador, corréu que o incrimina); (c) prova técnica ou documental de autoria (interceptação, mensagens de celular, imagens ou vídeo, relatório de investigação). Sim se o juiz não cita nenhuma delas; Não se cita pelo menos uma. Não contam: apreensão da droga, laudo, auto de exibição (provam materialidade) e a \"confissão informal\" relatada só pelos policiais.",
       "question_type": "boolean",
       "required": true,
       "condition": {
@@ -163,7 +163,7 @@
       "order_index": 7,
       "section_order_index": 1,
       "label": "8. Houve prisão em flagrante?",
-      "description": "Veja o relatório (preso em flagrante delito). Não informado se a sentença nada diz.",
+      "description": "Sim se a sentença diz que o réu foi preso em flagrante, recebeu voz de prisão, foi autuado ou conduzido preso no momento da apreensão, ou menciona auto de prisão em flagrante, conversão do flagrante em preventiva ou soltura na audiência de custódia após o flagrante. Não se a sentença afirma que não houve prisão na apreensão (busca sem a presença do réu, denúncia após investigação). Não informado se só narra a abordagem e a apreensão sem dizer que o réu foi preso.",
       "question_type": "categorical",
       "required": true,
       "options": {
@@ -178,7 +178,7 @@
       "order_index": 8,
       "section_order_index": 2,
       "label": "9. A sentença reconhece reincidência ou maus antecedentes?",
-      "description": "Sim se reconhece qualquer dos dois (dosimetria ou discussão do § 4º). Não se afirma que o réu é primário e de bons antecedentes. Não informado se é omissa.",
+      "description": "Procure na dosimetria e na discussão do § 4º. Sim: o juiz reconhece reincidência ou maus antecedentes (agrava a pena, aumenta a pena-base ou nega o § 4º por isso); \"tecnicamente primário, mas com maus antecedentes\" é Sim. Não: a sentença afirma que o réu é primário ou de bons antecedentes, ou reconhece o § 4º. Não informado: a sentença não trata do tema (comum em absolvições e desclassificações); pena-base no mínimo sem menção a antecedentes também é Não informado. Processos em andamento, inquéritos e atos infracionais não são reincidência nem maus antecedentes.",
       "question_type": "categorical",
       "required": true,
       "options": {
@@ -193,15 +193,15 @@
       "order_index": 9,
       "section_order_index": 2,
       "label": "10. A sentença menciona o Tema 506 do STF ou o RE 635.659?",
-      "description": "Qualquer menção ao Tema 506, ao RE 635.659 ou ao critério dos 40 gramas de maconha, para aplicar ou afastar.",
+      "description": "Sim com qualquer menção, em qualquer parte da sentença, ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, ou ao julgamento do STF sobre o porte de maconha para consumo, para aplicar ou para afastar. Não sem nenhuma dessas menções.",
       "question_type": "boolean",
       "required": true
     },
     {
       "order_index": 10,
       "section_order_index": 2,
-      "label": "11. O réu estava preso na data da sentença?",
-      "description": "Sim se a sentença mantém a preventiva, nega recorrer em liberdade a quem estava preso ou manda expedir alvará de soltura. Não se o réu respondeu em liberdade.",
+      "label": "11. O réu estava preso quando a sentença foi proferida?",
+      "description": "Situação do réu antes de a sentença decidir sobre a prisão, por este processo. Sim: réu preso, recolhido, permaneceu preso na instrução, mantenho a preventiva, recomende-se na prisão, expeça-se alvará de soltura ou revogo a preventiva, guia de recolhimento provisória, prisão domiciliar substitutiva da preventiva. Não: respondeu ao processo em liberdade, liberdade provisória concedida, poderá recorrer em liberdade como respondeu ao processo, expeça-se mandado de prisão, só medidas cautelares diversas da prisão; preso apenas por outro processo. Não informado: nenhum desses sinais; \"concedo o direito de recorrer em liberdade\" sem alvará nem outra menção à prisão é Não informado.",
       "question_type": "categorical",
       "required": true,
       "options": {
@@ -216,7 +216,7 @@
       "order_index": 11,
       "section_order_index": 3,
       "label": "12. Tráfico privilegiado (art. 33, § 4º)?",
-      "description": "Veja a terceira fase da dosimetria. Afastado: a sentença examina a causa de diminuição e a nega. Não discutido: não trata dela.",
+      "description": "Procure na terceira fase e no dispositivo as expressões § 4º, redutor, tráfico privilegiado, privilégio ou causa de diminuição do art. 33. Reconhecido: aplica a redução (1/6 a 2/3) ou o dispositivo condena no \"art. 33, caput e § 4º\". Afastado: examina o § 4º e o nega, mesmo em uma frase (reincidência, antecedentes, dedicação a atividades criminosas, organização criminosa, quantidade). Não discutido: nenhuma dessas expressões na dosimetria ou no dispositivo. Atenuantes da segunda fase (confissão, menoridade) não são o § 4º; \"ausentes causas de aumento ou de diminuição\" sem menção ao § 4º é Não discutido.",
       "question_type": "categorical",
       "required": true,
       "options": {
@@ -231,7 +231,7 @@
       "order_index": 12,
       "section_order_index": 3,
       "label": "13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?",
-      "description": "Anos × 12 + meses; ignore dias e multa. Use a pena do art. 33 antes da soma com outros crimes.",
+      "description": "Pena do art. 33 ao fim da terceira fase, antes da soma com outros crimes e sem detração, em meses: anos × 12 + meses, sem dias e sem multa. Exemplos: 5 anos = 60; 1 ano e 8 meses = 20; 6 anos, 5 meses e 15 dias = 77. Substituição por restritivas de direitos não muda a resposta. Se só houver a pena total de vários crimes, use a total. A pena do tráfico vai de 20 a 180 meses, salvo causas de aumento; abaixo de 20 indica pena em anos.",
       "question_type": "numeric",
       "required": true
     },
@@ -239,7 +239,7 @@
       "order_index": 13,
       "section_order_index": 4,
       "label": "14. Data da sentença",
-      "description": "Data da assinatura, no fim do documento ou na certificação eletrônica.",
+      "description": "Nesta ordem: (1) sentença proferida em audiência: data da audiência; (2) data no fecho, antes da assinatura (\"São Paulo, 4 de novembro de 2026\"); (3) data da assinatura digital no rodapé (\"liberado nos autos em\"). Não use a data de disponibilização no diário.",
       "question_type": "date",
       "required": true
     },

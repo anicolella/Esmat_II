@@ -1,0 +1,16 @@
+Com base na análise abaixo, dê a resposta final de cada pergunta.
+
+Análise:
+{{extracted_cot}}
+
+Perguntas:
+{{questions_block}}
+
+Responda APENAS com um objeto JSON cujas chaves são os rótulos das perguntas exatamente como aparecem acima e cujos valores são a resposta.
+- Quando a pergunta trouxer valores permitidos, use um deles literalmente.
+- Nas perguntas de múltipla escolha, o valor é uma lista JSON com todas as opções aplicáveis.
+- Perguntas de sim ou não: "Sim" ou "Não".
+- Quantidades e pena: só o número, sem unidade e sem separador de milhar (gramas com ponto decimal; pena em meses inteiros).
+- Datas: "DD/MM/AAAA".
+- Use null quando a pergunta não se aplicar pelas regras de aplicabilidade ou quando a sentença não trouxer o número pedido.
+Sem texto fora do JSON.
