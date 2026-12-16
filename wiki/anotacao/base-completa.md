@@ -64,3 +64,14 @@ anotados <- dplyr::filter(julgados, situacao_llm == "anotado")
 - **Unidade:** o primeiro réu nomeado no dispositivo. Processos com vários réus aparecem uma vez por julgado, e `julgados_no_processo` indica processos com mais de um julgado na base.
 - **A LLM não foi validada nesta base.** O teste com as 24 sentenças da oficina sugere acerto alto, mas a pergunta 6 (indícios de comércio) é a menos estável. Antes de publicar resultados, confira com leitura humana, pelo livro de códigos 2.1, a amostra aleatória de `base/amostra_conferencia.csv`.
 - **Triagem por expressões.** O campo `tipo_documento` só decide o envio à LLM. Uma sentença sem as expressões procuradas fica de fora, e a contagem por `tipo_documento` mostra quantas.
+
+## Análise: o que separa o tráfico do porte?
+
+O relatório [relatorio/relatorio.pdf](relatorio/relatorio.pdf) (também em [Word](relatorio/relatorio.docx)) traz as estatísticas descritivas e dois modelos de classificação da desclassificação para o art. 28: regressão logística penalizada e LightGBM, com divisão em treino e teste agrupada por processo, ajuste de hiperparâmetros por validação cruzada e tratamento do desbalanceamento (pesos de classe e limiar de decisão). Para refazer, da raiz do repositório:
+
+```bash
+Rscript wiki/anotacao/scripts/modelar_desclassificacao.R wiki/anotacao/dados/cjpg_20261101_20261130   # cerca de 10 min
+cd wiki/anotacao/relatorio && quarto render relatorio.qmd   # PDF e Word
+```
+
+O script grava em `modelos/` os resultados usados no relatório (`resultados.rds`) e os modelos finais (`lightgbm.txt`, `glmnet.rds`). Exige os pacotes `glmnet`, `lightgbm`, `rsample` e `yardstick`.

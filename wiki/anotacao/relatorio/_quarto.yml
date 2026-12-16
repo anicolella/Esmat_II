@@ -1,0 +1,9 @@
+project:
+  type: default
+  render:
+    - relatorio.qmd
+
+execute:
+  echo: false
+  warning: false
+  message: false

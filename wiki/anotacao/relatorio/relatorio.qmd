@@ -1,0 +1,599 @@
+---
+title: "O que separa o tráfico do porte?"
+subtitle: "Sentenças de primeiro grau do TJSP de novembro de 2026: estatísticas descritivas e modelos de classificação da desclassificação para o art. 28"
+lang: pt-BR
+date: last-modified
+date-format: "D [de] MMMM [de] YYYY"
+author:
+  - name: "José de Jesus Filho"
+
+format:
+  pdf:
+    documentclass: scrartcl
+    include-before-body: capa.tex
+    include-in-header:
+      text: |
+        \renewcommand{\maketitle}{}
+        \usepackage{tikz}
+        \usepackage{xcolor}
+        \usepackage{booktabs}
+        \usepackage{longtable}
+        \usepackage{array}
+        \usepackage{float}
+        \floatplacement{table}{H}
+        \usepackage{titlesec}
+        \definecolor{petroleo}{HTML}{0F3B57}
+        \definecolor{ambar}{HTML}{D98E04}
+        \definecolor{cinzamedio}{HTML}{9A9893}
+        \newcommand{\titulocapa}{O que separa o tráfico do porte?}
+        \newcommand{\subtitulocapa}{Sentenças de primeiro grau do TJSP de novembro de 2026: estatísticas descritivas e modelos de classificação da desclassificação para o art.~28}
+        \newcommand{\autorcapa}{José de Jesus Filho}
+        \newcommand{\datacapa}{Dezembro de 2026}
+        \newcommand{\sectionbreak}{\clearpage}
+        \titleformat{\section}
+          {\color{petroleo}\Large\bfseries\raggedright}
+          {\thesection}{1em}{}
+          [\vspace{2pt}\textcolor{ambar}{\hrule height 1.5pt}\vspace{4pt}]
+        \titleformat{\subsection}
+          {\color{petroleo}\large\bfseries\raggedright}
+          {\thesubsection}{1em}{}
+        \AtBeginDocument{\hypersetup{colorlinks=true, linkcolor=petroleo, citecolor=petroleo, urlcolor=petroleo}}
+        \addtokomafont{caption}{\small}
+        \setkomafont{captionlabel}{\small\bfseries\color{petroleo}}
+    number-sections: true
+    toc: true
+    toc-depth: 2
+    toc-title: "Sumário"
+    lof: true
+    lot: true
+    fontsize: 11pt
+    mainfont: "DejaVu Sans"
+    sansfont: "DejaVu Sans"
+    linestretch: 1.25
+    geometry: "top=3cm, bottom=2.5cm, left=3cm, right=2.5cm"
+    papersize: a4
+    fig-pos: "H"
+    tbl-pos: "H"
+    fig-width: 6.5
+    fig-height: 3.8
+    keep-tex: false
+
+  docx:
+    number-sections: true
+    toc: true
+    toc-depth: 2
+    toc-title: "Sumário"
+    fig-width: 6.5
+    fig-height: 3.8
+    fig-dpi: 200
+
+bibliography: referencias.bib
+csl: abnt.csl
+link-citations: true
+crossref:
+  fig-prefix: "figura"
+  tbl-prefix: "tabela"
+  sec-prefix: "seção"
+  fig-title: "Figura"
+  tbl-title: "Tabela"
+
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r setup}
+#| include: false
+source("relatorio_dados.R")
+knitr::opts_chunk$set(fig.align = "center", out.width = "100%", dev = if (knitr::is_latex_output()) "cairo_pdf" else "png")
+```
+
+```{r ficha-tecnica}
+#| output: asis
+if (eh_pdf) {
+  cat('\\thispagestyle{empty}\n\\vspace*{\\fill}\n\\begin{description}\n')
+  cat('\\item[\\textcolor{petroleo}{\\bfseries AUTOR:}] José de Jesus Filho.\n\n')
+  cat('\\item[\\textcolor{petroleo}{\\bfseries CONTEXTO:}] Material da oficina de anotação de processos judiciais do curso Jurimetria II (Esmat II), dezembro de 2026.\n\n')
+  cat('\\item[\\textcolor{petroleo}{\\bfseries DADOS E CÓDIGO:}] \\url{https://github.com/anicolella/Esmat_II}, pasta \\texttt{wiki/anotacao}.\n\n')
+  cat('\\item[\\textcolor{petroleo}{\\bfseries APOIO:}] a anotação das sentenças foi feita por um modelo de linguagem, e a preparação deste relatório contou com assistência de inteligência artificial. As escolhas de pesquisa e as conclusões são do autor.\n\n')
+  cat('\\end{description}\n\\newpage\n')
+} else {
+  cat('**Autor:** José de Jesus Filho.\n\n**Contexto:** material da oficina de anotação de processos judiciais do curso Jurimetria II (Esmat II), dezembro de 2026.\n\n**Dados e código:** <https://github.com/anicolella/Esmat_II>, pasta `wiki/anotacao`.\n\n**Apoio:** a anotação das sentenças foi feita por um modelo de linguagem, e a preparação deste relatório contou com assistência de inteligência artificial. As escolhas de pesquisa e as conclusões são do autor.\n\n')
+}
+```
+
+# Resumo executivo {.unnumbered}
+
+```{r resumo}
+#| output: asis
+s <- res$sensibilidade |> mutate(modelo = ROT_MODELO[modelo])
+s_sem <- s |> filter(conjunto != "Todos os preditores", modelo == "Regressão logística")
+s_com <- s |> filter(conjunto == "Todos os preditores", modelo == "Regressão logística")
+cat(sprintf(
+"Este relatório examina as sentenças de primeiro grau em processos de tráfico de drogas disponibilizadas pelo Tribunal de Justiça de São Paulo de %s a %s. Das %s decisões encontradas, %s eram sentenças de ações penais com texto disponível e foram lidas por um modelo de linguagem com o livro de códigos da oficina. A pergunta é a da oficina: o que, na sentença, separa a condenação por tráfico da desclassificação para o porte para consumo próprio (art. 28 da Lei 11.343/2006)?\n\n",
+  format(periodo[1], "%d/%m/%Y"), format(periodo[2], "%d/%m/%Y"), fmt_n(n$julgados), fmt_n(n$anotados)))
+cat(sprintf(
+"1. **Como os juízes decidem?** A condenação por tráfico domina: %s das sentenças anotadas. A absolvição aparece em %s e a desclassificação para o art. 28 em %s. Entre as sentenças que condenam ou desclassificam, a desclassificação é o evento raro (%s), o que torna a base desbalanceada.\n\n",
+  fmt_pct(p_desfecho("Condenação por tráfico"), 0), fmt_pct(p_desfecho("Absolvição"), 0),
+  fmt_pct(p_desfecho("Desclassificação para o art. 28"), 0), fmt_pct(taxa_desc, 1)))
+cat(sprintf(
+"2. **A quantidade importa?** Sim. Cada aumento de dez vezes na quantidade de cocaína ou crack reduz as chances de desclassificação a %s do que eram (intervalo de %s), e cada aumento de dez vezes na de maconha, a %s (%s). Mas a quantidade não basta: há condenações por tráfico com poucos gramas, e o recorte do Tema 506 (até 40 g de maconha) alcança poucas sentenças.\n\n",
+  fmt_d(or_de("log_g_cocaina_crack")$or), fmt_ic(or_de("log_g_cocaina_crack")$or_inf, or_de("log_g_cocaina_crack")$or_sup),
+  fmt_d(or_de("log_g_maconha")$or), fmt_ic(or_de("log_g_maconha")$or_inf, or_de("log_g_maconha")$or_sup)))
+cat(sprintf(
+"3. **Um modelo consegue prever a desclassificação?** Em parte. No conjunto de teste, a regressão logística atinge AUC ROC de %s e o LightGBM, de %s. A precisão média, métrica adequada à classe rara, fica em %s e %s, contra %s de um classificador ao acaso. A diferença entre os dois modelos não é estatisticamente distinguível de zero.\n\n",
+  fmt_d(m_val("Regressão logística", "auc_roc")), fmt_d(m_val("LightGBM", "auc_roc")),
+  fmt_d(m_val("Regressão logística", "precisao_media")), fmt_d(m_val("LightGBM", "precisao_media")),
+  fmt_d(res$n$eventos_teste / res$n$teste)))
+cat(sprintf(
+"4. **Como tratar o desbalanceamento?** Pesos de classe não melhoraram a precisão média na validação cruzada, em nenhum dos dois modelos. O que fez diferença foi escolher o limiar de decisão nas previsões fora da dobra (%s e %s, em vez de 0,5).\n\n",
+  fmt_d(lim$limiar[lim$modelo == "Regressão logística"]), fmt_d(lim$limiar[lim$modelo == "LightGBM"])))
+cat(sprintf(
+"5. **O teste é estável?** Não. Com %s desclassificações no teste, a precisão média depende muito do sorteio: em 30 divisões repetidas, a da regressão logística variou de %s a %s. O sorteio adotado, definido antes da análise, ficou no extremo inferior.\n\n",
+  res$n$eventos_teste, fmt_d(rep_resumo$ap_min[rep_resumo$modelo == "Regressão logística"]),
+  fmt_d(rep_resumo$ap_max[rep_resumo$modelo == "Regressão logística"])))
+cat(sprintf(
+"6. **O que o modelo aprende?** Sobretudo a forma da sentença. O preditor mais forte é a sentença não informar reincidência ou antecedentes (razão de chances de %s), porque a sentença que desclassifica raramente chega à dosimetria. Sem os indicadores de informação ausente, a precisão média da regressão logística cai de %s para %s na validação cruzada.\n\n",
+  fmt_d(or_de("reinc_nao_informado")$or, 0), fmt_d(s_com$ap_cv), fmt_d(s_sem$ap_cv)))
+cat("A anotação foi feita por um modelo de linguagem e **não foi conferida nesta base**. O prompt foi testado na amostra da oficina, mas os resultados devem ser lidos como exploratórios. Os modelos descrevem associações na fundamentação das sentenças; não medem o efeito causal de nenhuma característica sobre a decisão.\n")
+```
+
+# Introdução
+
+A Lei 11.343/2006 distingue o tráfico (art. 33) do porte de drogas para consumo pessoal (art. 28), e o § 2º do art. 28 manda o juiz considerar a natureza e a quantidade da substância, o local e as condições da ação, as circunstâncias sociais e pessoais, a conduta e os antecedentes do agente. A lei não fixa quantidades. Em 2024, no julgamento do Tema 506 da repercussão geral, o Supremo Tribunal Federal presumiu usuário quem porta até 40 gramas de maconha, ressalvada a prova de intuito de comércio [@stf2024re635659].
+
+Esta é a pergunta da oficina de anotação do curso: o que, na sentença, separa o tráfico do porte? A oficina construiu um livro de códigos de 14 perguntas, testou-o com anotadores humanos e com um modelo de linguagem e fechou uma versão definitiva. Este relatório aplica essa versão a um mês inteiro de sentenças do TJSP e usa a base resultante para três tarefas:
+
+1. descrever as sentenças, os desfechos e os elementos que a fundamentação menciona;
+2. ajustar dois modelos de classificação da desclassificação, uma regressão logística penalizada e um modelo de *boosting* (LightGBM), com divisão em treino e teste e ajuste de hiperparâmetros por validação cruzada;
+3. discutir o que os modelos aprendem e o que não se pode concluir deles.
+
+A desclassificação é rara, e a base é desbalanceada. Isso orienta as escolhas de métrica, de ajuste e de limiar de decisão descritas na @sec-metodos.
+
+# Dados e métodos {#sec-metodos}
+
+## Coleta
+
+As decisões vêm da consulta de julgados de primeiro grau (CJPG) do TJSP, pelo pacote `tjsp` do R, com os assuntos de tráfico de drogas e condutas afins e data de disponibilização de `r format(periodo[1], "%d/%m/%Y")` a `r format(periodo[2], "%d/%m/%Y")`. A busca, sem autenticação, devolve o texto de parte das decisões. As que vêm sem texto são, em geral, certidões de trânsito em julgado.
+
+Uma triagem por expressões separa as sentenças das certidões, dos despachos e dos textos curtos. Seguem para a anotação apenas as sentenças de classes de ação penal. A @tbl-funil resume o percurso.
+
+```{r tbl-funil}
+#| tbl-cap: "Da busca à base dos modelos"
+funil <- tribble(
+  ~Etapa, ~Decisões,
+  "Decisões únicas na busca", n$julgados,
+  "Sem texto na busca", n$sem_texto,
+  "Com texto, fora da anotação (certidões, despachos, textos curtos, classes não penais)", n$julgados - n$sem_texto - n$llm,
+  "Sentenças de ação penal anotadas pela LLM", n$anotados,
+  "Condenação por tráfico ou desclassificação (população dos modelos)", n$populacao
+) |> mutate(Decisões = fmt_n(Decisões))
+tab(funil, align = c("l", "r"), larguras = c("11cm", NA))
+```
+
+## Anotação
+
+Cada sentença foi lida pelo modelo `r modelo_llm`, por meio da OpenRouter, com o prompt da versão 2.1 do livro de códigos da oficina, em duas etapas: uma análise passo a passo, com o trecho da sentença que apoia cada resposta, e uma resposta estruturada. O custo total foi de `r fmt_usd(n$custo)`. Em `r fmt_n(n$problemas)` sentenças ao menos uma resposta veio fora do formato e ficou em branco, e `r fmt_n(n$cortados)` textos excederam o limite e foram enviados sem o trecho do meio.
+
+Na oficina, o prompt 2.1 foi comparado às anotações humanas adjudicadas de 24 sentenças. Nesta base, a anotação não foi conferida. A pasta de dados traz uma amostra sorteada de 40 sentenças para essa conferência.
+
+## População, desfecho e preditores
+
+A população dos modelos são as `r fmt_n(n$populacao)` sentenças que condenaram por tráfico ou desclassificaram para o art. 28. O evento é a desclassificação (`r fmt_n(n$desc)` sentenças, `r fmt_pct(taxa_desc)`). Absolvições e outros desfechos ficam de fora, porque não respondem à pergunta sobre a fronteira entre os dois tipos penais.
+
+Os preditores são características do caso narradas na sentença (@tbl-preditores). Três grupos de variáveis ficaram de fora de propósito:
+
+- **consequências da decisão**: pena, tráfico privilegiado e prisão na data da sentença só existem depois de decidido o tipo penal;
+- **argumentos da decisão**: a menção ao Tema 506 é parte da fundamentação que conclui pela desclassificação;
+- **classe processual**: o rito sumaríssimo reflete a capitulação inicial como porte, e usá-lo seria prever a desclassificação pela própria denúncia.
+
+```{r tbl-preditores}
+#| tbl-cap: "Preditores dos modelos"
+preds <- tibble(Preditor = unname(res$rotulos),
+                Tipo = c(rep("Indicador", 5), rep("Contínuo", 2), rep("Indicador", 13)),
+                Origem = c(rep("Pergunta 3", 5), "Pergunta 4", "Pergunta 5", "Perguntas 3 a 5",
+                           "Perguntas 3 a 5", rep("Pergunta 6", 5), "Pergunta 9", "Pergunta 9",
+                           "Pergunta 8", "Pergunta 8", "Pergunta 2", "Busca (comarca)"))
+tab(preds, align = c("l", "l", "l"), fonte = 8)
+```
+
+As quantidades entram como $\log_{10}(1 + g)$, em que $g$ é o peso em gramas; vale zero quando a droga não foi apreendida, e um indicador marca a droga apreendida sem peso informado. Reincidência e flagrante têm três categorias (sim, não, não informado), com "não" e "sim" como referência, respectivamente.
+
+## Divisão, validação cruzada e métrica
+
+A base foi dividida em treino (75%) e teste (25%), com estratificação pelo desfecho e agrupamento por processo, para que julgados do mesmo processo não fiquem dos dois lados. O treino tem `r fmt_n(res$n$treino)` sentenças (`r res$n$eventos_treino` desclassificações) e o teste, `r fmt_n(res$n$teste)` (`r res$n$eventos_teste`). O teste ficou guardado até o fim e foi usado uma única vez.
+
+Os hiperparâmetros foram escolhidos por validação cruzada no treino, com 5 dobras repetidas 3 vezes (`r res$n$dobras` ajustes por configuração), também estratificada e agrupada por processo. O critério é a **precisão média** (*average precision*), a área sob a curva de precisão e sensibilidade. Com 5% de eventos, a acurácia premia o classificador que nunca prevê desclassificação, e a AUC ROC é pouco exigente com os falsos positivos; a precisão média mede o quanto o modelo concentra as desclassificações no topo da ordenação [@saito2015precision]. Um classificador ao acaso tem precisão média igual à prevalência.
+
+## Desbalanceamento
+
+Duas estratégias foram avaliadas:
+
+- **pesos de classe**, tratados como hiperparâmetro: sem peso, peso balanceado (cada desclassificação pesa `r fmt_d(res$n$razao, 1)` vezes uma condenação) e, no LightGBM, a raiz quadrada dessa razão;
+- **limiar de decisão** escolhido nas previsões fora da dobra da primeira repetição da validação cruzada, no ponto que maximiza o F1 (média harmônica de precisão e sensibilidade), em vez do limiar convencional de 0,5.
+
+Pesos e reamostragem mudam a escala das probabilidades previstas e, com frequência, pioram a calibração sem melhorar a discriminação [@vandengoorbergh2022harm]. Por isso a escolha entre as estratégias ficou a cargo da validação cruzada.
+
+## Modelos
+
+**Regressão logística penalizada** (*elastic net*), com o pacote `glmnet` [@friedman2010glmnet; @zou2005elastic]. A grade combina o parâmetro de mistura $\alpha \in \{0; 0{,}25; 0{,}5; 0{,}75; 1\}$ (de *ridge* a *lasso*), 60 valores de penalização $\lambda$ e os dois esquemas de peso. Para a interpretação, uma regressão logística sem penalização e sem pesos foi ajustada no treino, e seus coeficientes são apresentados como razões de chances.
+
+**LightGBM** [@ke2017lightgbm], um *boosting* de árvores de decisão. Foram sorteadas `r nrow(res$cv_lgb)` configurações (busca aleatória) no espaço da @tbl-espaco. O número de árvores de cada configuração foi definido por parada antecipada na validação cruzada (150 rodadas sem melhora). A contribuição de cada preditor às previsões do teste é medida pelos valores SHAP [@lundberg2017shap].
+
+```{r tbl-espaco}
+#| tbl-cap: "Espaço de busca do LightGBM e configuração escolhida"
+espaco <- tribble(
+  ~Hiperparâmetro, ~`Valores sorteados`, ~Escolhido,
+  "Folhas por árvore", "4, 8, 15 ou 31", as.character(res$melhor_lgb$num_leaves),
+  "Taxa de aprendizado", "0,005 a 0,1 (escala log)", fmt_d(res$melhor_lgb$learning_rate, 3),
+  "Mínimo de casos por folha", "5, 10, 20, 40 ou 80", as.character(res$melhor_lgb$min_data_in_leaf),
+  "Fração de preditores por árvore", "0,5 a 1", fmt_d(res$melhor_lgb$feature_fraction),
+  "Fração de casos por árvore", "0,6 a 1", fmt_d(res$melhor_lgb$bagging_fraction),
+  "Penalização L2", "0,001 a 10 (escala log)", fmt_d(res$melhor_lgb$lambda_l2, 3),
+  "Peso da classe rara", "1, raiz da razão ou razão", res$melhor_lgb$peso,
+  "Número de árvores", "parada antecipada (até 3.000)", as.character(res$melhor_lgb$rodadas))
+tab(espaco, align = c("l", "l", "r"))
+```
+
+## Avaliação no teste
+
+No teste, cada modelo foi ajustado no treino inteiro com a configuração escolhida. As métricas são a AUC ROC, a precisão média, o escore de Brier (erro quadrático das probabilidades) e, no limiar escolhido, sensibilidade, especificidade, precisão e F1. Os intervalos de 95% vêm de `r fmt_n(2000)` reamostras *bootstrap* estratificadas do teste, as mesmas para os dois modelos, o que permite comparar as diferenças. Como o teste tem poucas desclassificações, os hiperparâmetros escolhidos foram reavaliados em 30 novas divisões de treino e teste, apenas para medir quanto a métrica depende do sorteio.
+
+# Estatísticas descritivas
+
+## Desfechos
+
+```{r fig-desfecho}
+#| fig-cap: "Desfecho quanto ao art. 33 nas sentenças anotadas"
+#| fig-height: 2.4
+conta_desfecho |>
+  mutate(desfecho = fct_reorder(desfecho, n), rotulo = paste0(fmt_n(n), " (", fmt_pct(p, 0), ")")) |>
+  ggplot(aes(n, desfecho)) +
+  geom_col(width = 0.6, fill = PETROLEO) +
+  geom_text(aes(label = rotulo), hjust = -0.08, size = 3.2, color = "#191919") +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.3)), labels = label_number(big.mark = ".")) +
+  labs(x = "Sentenças", y = NULL) +
+  theme(panel.grid.major.y = element_blank())
+```
+
+A @fig-desfecho mostra o peso da condenação por tráfico. "Outro" reúne sentenças em que o art. 33 não é decidido no mérito, como extinções da punibilidade, desclassificações para outros crimes e condenações só por associação. A @tbl-caracteristicas compara os elementos registrados em cada desfecho.
+
+```{r tbl-caracteristicas}
+#| tbl-cap: "Características registradas, por desfecho"
+pct <- function(x) fmt_pct(mean(x, na.rm = TRUE), 0)
+med <- function(x) if (all(is.na(x))) "—" else fmt_d(median(x, na.rm = TRUE), 1)
+linha <- function(rotulo, f) {
+  v <- map_chr(DESFECHOS, \(dd) f(anotados |> filter(desfecho == dd)))
+  tibble(Característica = rotulo, !!!set_names(as.list(v), DESFECHOS), Total = f(anotados))
+}
+car <- bind_rows(
+  linha("Sentenças", \(x) fmt_n(nrow(x))),
+  linha("Defesa pediu desclassificação", \(x) pct(x$pedido_desclassificacao)),
+  linha("Prisão em flagrante", \(x) pct(x$flagrante == "Sim")),
+  linha("Reincidência ou maus antecedentes", \(x) pct(x$reincidencia_antecedentes == "Sim")),
+  linha("Reincidência não informada", \(x) pct(x$reincidencia_antecedentes == "Não informado")),
+  linha("Maconha", \(x) pct(x$droga_maconha)),
+  linha("Cocaína", \(x) pct(x$droga_cocaina)),
+  linha("Crack", \(x) pct(x$droga_crack)),
+  linha("Só maconha", \(x) pct(x$so_maconha)),
+  linha("Maconha, mediana em g", \(x) med(x$gramas_maconha)),
+  linha("Cocaína e crack, mediana em g", \(x) med(x$gramas_cocaina_crack)),
+  linha("Droga fracionada ou embalada", \(x) pct(x$indicio_fracionada)),
+  linha("Dinheiro apreendido", \(x) pct(x$indicio_dinheiro)),
+  linha("Balança ou petrechos", \(x) pct(x$indicio_petrechos)),
+  linha("Local conhecido de venda", \(x) pct(x$indicio_local)),
+  linha("Denúncia ou investigação prévia", \(x) pct(x$indicio_denuncia)),
+  linha("Menciona o Tema 506", \(x) pct(x$tema_506)),
+  linha("Réu preso na sentença", \(x) pct(x$preso_na_sentenca == "Sim")))
+names(car) <- c("Característica", "Condenação", "Desclassificação", "Absolvição", "Outro", "Total")
+tab(car, align = c("l", rep("r", 5)), fonte = 8)
+```
+
+## Quantidade de droga
+
+```{r fig-quantidade}
+#| fig-cap: "Quantidade apreendida, por desfecho (escala logarítmica)"
+#| fig-height: 3.4
+q <- populacao |>
+  transmute(desfecho, Maconha = gramas_maconha, `Cocaína e crack` = gramas_cocaina_crack) |>
+  pivot_longer(-desfecho, names_to = "droga", values_to = "g") |>
+  filter(!is.na(g), g > 0) |>
+  mutate(droga = factor(droga, levels = c("Maconha", "Cocaína e crack")),
+         desfecho = fct_relevel(fct_drop(desfecho), "Condenação por tráfico"))
+q_med <- q |> group_by(droga, desfecho) |> summarise(m = median(g), n = n(), .groups = "drop")
+ggplot(q, aes(g, desfecho, color = desfecho)) +
+  geom_jitter(height = 0.22, alpha = 0.25, size = 0.9, stroke = 0) +
+  geom_point(data = q_med, aes(m), shape = 21, size = 3.2, fill = "white", stroke = 1.4) +
+  geom_text(data = q_med, aes(m, label = paste0(fmt_d(m, 1), " g")), vjust = -1.25, size = 3, color = "#191919") +
+  geom_vline(data = tibble(droga = factor("Maconha", levels = levels(q$droga)), x = 40),
+             aes(xintercept = x), linetype = "dashed", color = CINZA_TEXTO, linewidth = 0.4) +
+  facet_wrap(~droga, ncol = 1) +
+  scale_x_log10(labels = c("0,1", "1", "10", "100", "1.000", "10.000", "100.000"), breaks = 10^(-1:5)) +
+  scale_color_manual(values = COR_DESFECHO, guide = "none") +
+  scale_y_discrete(labels = c("Condenação por tráfico" = "Condenação", "Desclassificação para o art. 28" = "Desclassificação")) +
+  labs(x = "Gramas (escala logarítmica)", y = NULL,
+       caption = "Pontos brancos: mediana. Linha tracejada: 40 g de maconha (Tema 506).")
+```
+
+```{r maconha-faixas}
+faixas <- populacao |>
+  filter(so_maconha, !is.na(gramas_maconha)) |>
+  mutate(faixa = cut(gramas_maconha, c(0, 10, 40, 100, 500, Inf),
+                     labels = c("até 10 g", "10 a 40 g", "40 a 100 g", "100 a 500 g", "mais de 500 g"),
+                     include.lowest = TRUE)) |>
+  group_by(faixa) |>
+  summarise(n = n(), desc = sum(desfecho == "Desclassificação para o art. 28"), taxa = desc / n)
+ate40 <- populacao |> filter(maconha_ate_40g)
+```
+
+As desclassificações se concentram nas menores quantidades (@fig-quantidade), mas as distribuições se sobrepõem muito: há condenações por tráfico com poucos gramas e desclassificações com quantidades altas. Nas sentenças em que só havia maconha, `r fmt_n(nrow(ate40))` envolviam até 40 g, e dessas apenas `r fmt_n(sum(ate40$desfecho == "Desclassificação para o art. 28"))` terminaram em desclassificação (@fig-faixas). A presunção do Tema 506 admite prova em contrário, e as sentenças de tráfico com pouca maconha em geral invocam indícios de comércio.
+
+```{r fig-faixas}
+#| fig-cap: "Taxa de desclassificação por quantidade, nas sentenças com apreensão só de maconha"
+#| fig-height: 2.6
+ggplot(faixas, aes(faixa, taxa)) +
+  geom_col(width = 0.6, fill = LARANJA) +
+  geom_text(aes(label = paste0(fmt_pct(taxa, 0), "\n", desc, " de ", n)), vjust = -0.25, size = 3, lineheight = 0.9, color = "#191919") +
+  scale_y_continuous(labels = label_percent(decimal.mark = ","), expand = expansion(mult = c(0, 0.35))) +
+  labs(x = NULL, y = "Desclassificações") +
+  theme(panel.grid.major.x = element_blank())
+```
+
+## Indícios de comércio
+
+```{r fig-indicios}
+#| fig-cap: "Indícios de comércio mencionados na fundamentação, por desfecho"
+#| fig-height: 2.9
+ind <- populacao |>
+  select(desfecho, starts_with("indicio_")) |>
+  pivot_longer(-desfecho, names_to = "indicio", values_to = "v") |>
+  group_by(desfecho, indicio) |>
+  summarise(p = mean(v), .groups = "drop") |>
+  mutate(indicio = recode(indicio, indicio_fracionada = "Droga fracionada ou embalada",
+                          indicio_dinheiro = "Dinheiro apreendido", indicio_petrechos = "Balança ou petrechos",
+                          indicio_local = "Local conhecido de venda", indicio_denuncia = "Denúncia ou investigação prévia"),
+         indicio = fct_reorder(indicio, p, .fun = max),
+         desfecho = recode(desfecho, "Condenação por tráfico" = "Condenação", "Desclassificação para o art. 28" = "Desclassificação"))
+ggplot(ind, aes(p, indicio)) +
+  geom_line(aes(group = indicio), color = GRADE, linewidth = 1.6) +
+  geom_point(aes(color = desfecho), size = 3) +
+  scale_color_manual(values = c(Condenação = AZUL, Desclassificação = LARANJA)) +
+  scale_x_continuous(labels = label_percent(decimal.mark = ","), limits = c(0, 1)) +
+  labs(x = "Sentenças que mencionam o indício", y = NULL)
+```
+
+Os indícios de comércio do art. 28, § 2º, aparecem nos dois desfechos, mas com frequência bem maior nas condenações (@fig-indicios). A droga fracionada ou embalada é mencionada na maioria das sentenças de ambos os grupos, o que limita seu poder de separação.
+
+## Penas nas condenações
+
+```{r tbl-pena}
+#| tbl-cap: "Pena privativa de liberdade nas condenações por tráfico"
+cond <- anotados |> filter(desfecho == "Condenação por tráfico")
+pena <- cond |>
+  mutate(`Tráfico privilegiado` = fct_na_value_to_level(trafico_privilegiado, "Sem resposta")) |>
+  group_by(`Tráfico privilegiado`) |>
+  summarise(Sentenças = n(), `Com pena informada` = sum(!is.na(pena_meses)),
+            `Pena mediana (meses)` = median(pena_meses, na.rm = TRUE),
+            `1º quartil` = quantile(pena_meses, 0.25, na.rm = TRUE),
+            `3º quartil` = quantile(pena_meses, 0.75, na.rm = TRUE)) |>
+  mutate(across(c(Sentenças, `Com pena informada`), fmt_n),
+         across(c(`Pena mediana (meses)`, `1º quartil`, `3º quartil`), \(x) fmt_d(x, 0)))
+tab(pena, align = c("l", rep("r", 5)), fonte = 8)
+```
+
+A @tbl-pena separa as condenações conforme o reconhecimento do tráfico privilegiado (art. 33, § 4º), que reduz a pena de um sexto a dois terços. Pena e privilégio são consequências da condenação e não entram nos modelos.
+
+# Ajuste dos hiperparâmetros
+
+```{r fig-cv}
+#| fig-cap: "Precisão média na validação cruzada, por estratégia de peso"
+#| fig-height: 3
+cvg <- res$cv_glmnet |> group_by(peso, alfa) |> slice_max(ap_media, n = 1, with_ties = FALSE) |> ungroup() |>
+  transmute(modelo = "Regressão logística", peso, ap = ap_media)
+cvl <- res$cv_lgb |> transmute(modelo = "LightGBM", peso, ap = ap_media)
+cvd <- bind_rows(cvg, cvl) |>
+  mutate(peso = factor(peso, levels = c("sem peso", "raiz da razão", "balanceado")),
+         modelo = factor(modelo, levels = names(COR_MODELO)))
+ggplot(cvd, aes(ap, peso, color = modelo)) +
+  geom_jitter(height = 0.15, width = 0, size = 2, alpha = 0.7) +
+  geom_vline(xintercept = res$n$eventos_treino / res$n$treino, linetype = "dashed", color = CINZA_TEXTO, linewidth = 0.4) +
+  facet_wrap(~modelo, ncol = 2) +
+  scale_color_manual(values = COR_MODELO, guide = "none") +
+  scale_x_continuous(labels = label_number(decimal.mark = ",", accuracy = 0.01)) +
+  labs(x = "Precisão média (média das 15 dobras)", y = "Peso da classe rara",
+       caption = "Logística: melhor λ de cada α. LightGBM: cada ponto é uma configuração sorteada.\nLinha tracejada: prevalência (classificador ao acaso).")
+```
+
+```{r cv-resumo}
+mg <- res$melhor_glmnet
+ml <- res$melhor_lgb
+melhor_por_peso <- bind_rows(cvg, cvl) |> group_by(modelo, peso) |> summarise(ap = max(ap), .groups = "drop")
+```
+
+Na regressão logística, a melhor combinação foi $\alpha$ = `r fmt_d(mg$alfa)` e $\lambda$ = `r fmt_d(mg$lambda, 4)`, `r mg$peso`, com precisão média de `r fmt_d(mg$ap_media, 3)` na validação cruzada (erro-padrão de `r fmt_d(mg$ap_ep, 3)`). No LightGBM, a melhor configuração usa árvores pequenas (`r ml$num_leaves` folhas), taxa de aprendizado baixa e `r ml$rodadas` árvores, `r ml$peso`, com precisão média de `r fmt_d(ml$ap_media, 3)`. As diferenças entre as configurações próximas do topo são menores que o erro-padrão.
+
+O resultado mais instrutivo está na @fig-cv: em nenhum dos modelos os pesos de classe melhoraram a precisão média. Pesar a classe rara desloca as probabilidades para cima, mas não muda a ordenação das sentenças, e é a ordenação que a precisão média avalia. O desbalanceamento foi tratado, então, pelo limiar de decisão (@tbl-limiar).
+
+```{r tbl-limiar}
+#| tbl-cap: "Limiar escolhido nas previsões fora da dobra (primeira repetição)"
+lt <- lim |> transmute(Modelo = modelo, Limiar = fmt_d(limiar), Sensibilidade = fmt_pct(sensibilidade, 0),
+                       Especificidade = fmt_pct(especificidade, 1), Precisão = fmt_pct(precisao, 0), F1 = fmt_d(f1))
+tab(lt, align = c("l", rep("r", 5)))
+```
+
+# Desempenho no teste
+
+```{r tbl-teste}
+#| tbl-cap: "Métricas no conjunto de teste, com intervalos bootstrap de 95%"
+metricas <- c(auc_roc = "AUC ROC", precisao_media = "Precisão média", brier = "Escore de Brier",
+              sensibilidade = "Sensibilidade", especificidade = "Especificidade", precisao = "Precisão", f1 = "F1")
+tt <- map_dfr(names(metricas), \(m) tibble(
+  Métrica = metricas[[m]],
+  `Regressão logística` = paste0(fmt_d(m_val("Regressão logística", m), 3), " (", m_ic("Regressão logística", m, 3), ")"),
+  LightGBM = paste0(fmt_d(m_val("LightGBM", m), 3), " (", m_ic("LightGBM", m, 3), ")")))
+tab(tt, align = c("l", "r", "r"))
+```
+
+```{r dif}
+d_auc <- dif |> filter(metrica == "auc_roc"); d_ap <- dif |> filter(metrica == "precisao_media")
+```
+
+Os dois modelos discriminam bem as sentenças pela AUC ROC, mas a precisão média, bem acima da prevalência de `r fmt_d(res$n$eventos_teste / res$n$teste, 3)`, mostra que a tarefa continua difícil (@tbl-teste). No limiar escolhido, os modelos encontram de um quinto a um quarto das desclassificações do teste. A diferença entre o LightGBM e a regressão logística é de `r fmt_d(d_auc$dif, 3)` na AUC ROC (intervalo de `r fmt_ic(d_auc$inf, d_auc$sup, 3)`) e de `r fmt_d(d_ap$dif, 3)` na precisão média (`r fmt_ic(d_ap$inf, d_ap$sup, 3)`): os dois intervalos incluem o zero.
+
+```{r fig-curvas}
+#| fig-cap: "Curvas ROC e de precisão e sensibilidade no teste"
+#| fig-height: 3.3
+cv_t <- res$curvas_teste |>
+  mutate(modelo = factor(ROT_MODELO[modelo], levels = names(COR_MODELO)),
+         curva = factor(curva, levels = c("roc", "pr"), labels = c("ROC", "Precisão e sensibilidade")))
+ref <- tibble(curva = factor(c("ROC", "Precisão e sensibilidade"), levels = levels(cv_t$curva)),
+              x = c(0, 0), xend = c(1, 1), y = c(0, res$n$eventos_teste / res$n$teste),
+              yend = c(1, res$n$eventos_teste / res$n$teste))
+ggplot(cv_t, aes(x, y, color = modelo)) +
+  geom_segment(data = ref, aes(x = x, xend = xend, y = y, yend = yend), inherit.aes = FALSE,
+               linetype = "dashed", color = CINZA_TEXTO, linewidth = 0.4) +
+  geom_path(linewidth = 0.8) +
+  facet_wrap(~curva, ncol = 2) +
+  scale_color_manual(values = COR_MODELO) +
+  scale_x_continuous(labels = label_number(decimal.mark = ",")) +
+  scale_y_continuous(labels = label_number(decimal.mark = ","), limits = c(0, 1)) +
+  labs(x = NULL, y = NULL,
+       caption = "ROC: 1 − especificidade (horizontal) e sensibilidade (vertical). Precisão e sensibilidade: sensibilidade\n(horizontal) e precisão (vertical). Linhas tracejadas: classificador ao acaso.") +
+  theme(panel.spacing.x = unit(1.2, "cm"))
+```
+
+## Calibração
+
+```{r fig-calibracao}
+#| fig-cap: "Calibração no teste: probabilidade prevista e taxa observada, por quintil"
+#| fig-height: 3
+cal <- res$calibracao |> mutate(modelo = factor(ROT_MODELO[modelo], levels = names(COR_MODELO)))
+ggplot(cal, aes(prevista, observada, color = modelo)) +
+  geom_abline(linetype = "dashed", color = CINZA_TEXTO, linewidth = 0.4) +
+  geom_line(linewidth = 0.7) +
+  geom_point(size = 2.6) +
+  scale_color_manual(values = COR_MODELO) +
+  scale_x_continuous(labels = label_percent(decimal.mark = ",")) +
+  scale_y_continuous(labels = label_percent(decimal.mark = ",")) +
+  labs(x = "Probabilidade média prevista", y = "Taxa observada")
+```
+
+Como os modelos escolhidos não usam pesos, as probabilidades previstas permanecem na escala da taxa observada (@fig-calibracao). Os quatro quintis inferiores têm probabilidade prevista abaixo de 5%, e quase todas as desclassificações do teste estão no quintil superior.
+
+## Dependência do sorteio
+
+```{r fig-repeticoes}
+#| fig-cap: "Precisão média no teste em 30 divisões de treino e teste, com os hiperparâmetros escolhidos"
+#| fig-height: 2.6
+rp <- res$repeticoes |> mutate(modelo = factor(ROT_MODELO[modelo], levels = names(COR_MODELO)))
+adotado <- pont |> mutate(modelo = factor(modelo, levels = names(COR_MODELO)))
+ggplot(rp, aes(precisao_media, modelo, color = modelo)) +
+  geom_jitter(height = 0.12, width = 0, size = 2, alpha = 0.6) +
+  geom_point(data = adotado, aes(precisao_media, modelo), shape = 4, size = 4, stroke = 1.4, color = "#191919") +
+  scale_color_manual(values = COR_MODELO, guide = "none") +
+  scale_x_continuous(labels = label_number(decimal.mark = ",", accuracy = 0.1)) +
+  labs(x = "Precisão média no teste", y = NULL, caption = "×: divisão adotada neste relatório, definida antes da análise.")
+```
+
+Com `r res$n$eventos_teste` desclassificações no teste, cada acerto ou erro no topo da ordenação move a precisão média de forma visível. Nas 30 divisões repetidas (@fig-repeticoes), a mediana foi de `r fmt_d(rep_resumo$ap_med[rep_resumo$modelo == "Regressão logística"])` para a regressão logística e de `r fmt_d(rep_resumo$ap_med[rep_resumo$modelo == "LightGBM"])` para o LightGBM, que superou a logística em `r fmt_pct(rep_lgb_vence, 0)` das divisões. A divisão adotada ficou entre as piores para os dois modelos. Não se trocou a divisão depois de ver o resultado: escolher o sorteio mais favorável seria uma forma de ajustar o modelo ao teste.
+
+# O que pesa na decisão
+
+## Razões de chances
+
+```{r fig-or}
+#| fig-cap: "Razões de chances da desclassificação (regressão logística sem penalização, treino)"
+#| fig-height: 4.6
+or |>
+  mutate(rotulo = fct_reorder(rotulo, or), sig = or_inf > 1 | or_sup < 1) |>
+  ggplot(aes(or, rotulo)) +
+  geom_vline(xintercept = 1, color = CINZA_TEXTO, linewidth = 0.4) +
+  geom_errorbarh(aes(xmin = or_inf, xmax = or_sup), height = 0, color = PETROLEO, linewidth = 0.6) +
+  geom_point(aes(fill = sig), shape = 21, size = 2.6, color = PETROLEO, stroke = 0.8) +
+  scale_fill_manual(values = c(`TRUE` = PETROLEO, `FALSE` = "white"), guide = "none") +
+  scale_x_log10(labels = label_number(decimal.mark = ",", accuracy = 0.01), breaks = c(0.05, 0.1, 0.25, 0.5, 1, 2, 4, 10, 40)) +
+  labs(x = "Razão de chances (escala logarítmica, IC 95%)", y = NULL,
+       caption = "Pontos cheios: intervalo que não inclui 1.\nQuantidades: efeito de multiplicar (1 + g) por dez.")
+```
+
+A @fig-or reúne as associações de cada preditor, mantidos constantes os demais. Três grupos se destacam:
+
+- **quantidade**: mais droga, menos desclassificação, sobretudo de cocaína e crack;
+- **pedido da defesa**: a desclassificação é mais provável quando a defesa a pede (razão de chances de `r fmt_d(or_de("pedido_defesa")$or)`), o que é esperado, porque o juiz responde ao que lhe é pedido;
+- **informação ausente**: sentenças que não registram reincidência (razão de chances de `r fmt_d(or_de("reinc_nao_informado")$or, 0)`) ou flagrante (`r fmt_d(or_de("flagrante_nao_informado")$or)`) desclassificam muito mais.
+
+O último grupo não descreve o caso, e sim a sentença. Quem desclassifica para o art. 28 não chega à dosimetria do tráfico e, por isso, não discute antecedentes; muitas dessas sentenças vêm de termos circunstanciados, em que o flagrante não é lavrado. Os indícios de comércio, quando controlados pela quantidade e pelo pedido, têm associações fracas, com exceção do local conhecido de venda.
+
+## Contribuições no LightGBM
+
+```{r fig-shap}
+#| fig-cap: "Contribuição média de cada preditor às previsões do LightGBM no teste (|SHAP|)"
+#| fig-height: 4.2
+res$shap |>
+  group_by(rotulo) |>
+  summarise(m = mean(abs(shap)), .groups = "drop") |>
+  filter(m > 0) |>
+  mutate(rotulo = fct_reorder(rotulo, m)) |>
+  ggplot(aes(m, rotulo)) +
+  geom_col(width = 0.65, fill = LARANJA) +
+  scale_x_continuous(labels = label_number(decimal.mark = ",", accuracy = 0.01), expand = expansion(mult = c(0, 0.05))) +
+  labs(x = "Média de |SHAP| (escala do log das chances)", y = NULL) +
+  theme(panel.grid.major.y = element_blank())
+```
+
+```{r fig-shap-qtd}
+#| fig-cap: "Contribuição da quantidade às previsões do LightGBM no teste"
+#| fig-height: 2.8
+res$shap |>
+  filter(variavel %in% c("log_g_maconha", "log_g_cocaina_crack"), valor > 0) |>
+  mutate(g = 10^valor - 1,
+         droga = if_else(variavel == "log_g_maconha", "Maconha", "Cocaína e crack"),
+         droga = factor(droga, levels = c("Maconha", "Cocaína e crack"))) |>
+  ggplot(aes(g, shap)) +
+  geom_hline(yintercept = 0, color = CINZA_TEXTO, linewidth = 0.4) +
+  geom_point(color = LARANJA, alpha = 0.5, size = 1.4) +
+  facet_wrap(~droga, ncol = 2) +
+  scale_x_log10(labels = label_number(big.mark = ".", decimal.mark = ",", accuracy = 1), breaks = 10^c(0, 2, 4)) +
+  scale_y_continuous(labels = label_number(decimal.mark = ",")) +
+  labs(x = "Gramas (escala logarítmica)", y = "SHAP (log das chances)") +
+  theme(panel.spacing.x = unit(0.8, "cm"))
+```
+
+O LightGBM ordena os preditores de modo parecido com a regressão logística (@fig-shap). A @fig-shap-qtd mostra a forma da relação com a quantidade, que o *boosting* não precisa supor linear: a contribuição cai em degraus à medida que a quantidade cresce, e a queda é mais acentuada para cocaína e crack. Com árvores de quatro folhas, o modelo escolhido é quase aditivo, o que ajuda a entender por que não supera a regressão logística.
+
+## Sem os indicadores de informação ausente
+
+```{r tbl-sensibilidade}
+#| tbl-cap: "Precisão média (PM) e AUC ROC com e sem os indicadores de informação ausente (mesmos hiperparâmetros)"
+sens <- res$sensibilidade |>
+  transmute(Preditores = if_else(conjunto == "Todos os preditores", "Todos", "Sem informação ausente"),
+            Modelo = ROT_MODELO[modelo],
+            `PM, validação (EP)` = paste0(fmt_d(ap_cv, 3), " (", fmt_d(ap_cv_ep, 3), ")"),
+            `PM, teste` = fmt_d(ap_teste, 3), `AUC ROC, teste` = fmt_d(auc_teste, 3))
+tab(sens, align = c("l", "l", "r", "r", "r"), fonte = 8)
+```
+
+Para medir o quanto o desempenho depende da forma da sentença, os dois modelos foram reavaliados sem os indicadores de informação ausente: reincidência e flagrante não informados, droga não informada e droga sem peso (@tbl-sensibilidade). O que sobra são as características materiais do caso. A perda de desempenho é a parte da previsão que vem de como a sentença foi escrita, e não do que aconteceu.
+
+```{r sens-texto}
+sv <- res$sensibilidade |> mutate(modelo = ROT_MODELO[modelo])
+sv_val <- function(conj, mod, col) sv[[col]][sv$conjunto == conj & sv$modelo == mod]
+TODOS <- "Todos os preditores"; SEM <- "Sem indicadores de informação ausente"
+```
+
+Na validação cruzada, a precisão média da regressão logística cai de `r fmt_d(sv_val(TODOS, "Regressão logística", "ap_cv"), 2)` para `r fmt_d(sv_val(SEM, "Regressão logística", "ap_cv"), 2)`, e a do LightGBM, de `r fmt_d(sv_val(TODOS, "LightGBM", "ap_cv"), 2)` para `r fmt_d(sv_val(SEM, "LightGBM", "ap_cv"), 2)`: cerca de metade do que os modelos acertam no topo da ordenação vem da redação. No teste, a queda é menor e a AUC ROC quase não muda, mas o teste tem poucas desclassificações e, como se viu, é pouco estável. As características materiais ainda separam os desfechos muito melhor que o acaso, mas, sozinhas, pouco ajudam a identificar com precisão quais sentenças vão desclassificar.
+
+# Limitações
+
+- **Anotação não conferida.** As respostas são do modelo de linguagem, sem revisão humana nesta base. Erros sistemáticos da anotação, por exemplo na pergunta sobre reincidência, passam diretamente para os modelos. A amostra de 40 sentenças na pasta de dados permite estimar a concordância com anotadores humanos.
+- **A fonte é a sentença.** Todos os preditores vêm do texto de quem decidiu. O juiz que desclassifica narra o caso de modo diferente do juiz que condena, e por isso os modelos descrevem a fundamentação, não o caso como chegou ao juízo. Para medir o que leva à decisão, seria preciso ler a denúncia ou o auto de prisão.
+- **Associação, não causa.** As razões de chances e os valores SHAP não medem efeitos causais. A quantidade apreendida, por exemplo, se correlaciona com fatores não observados, como o local e a forma da abordagem.
+- **Recorte de um mês.** As sentenças disponibilizadas em novembro de 2026 não são uma amostra aleatória dos processos de tráfico: refletem o que foi julgado no mês e condicionam ao desfecho. A base não serve para estudar a duração dos processos.
+- **Poucos eventos.** Com `r n$desc` desclassificações, as estimativas do teste são imprecisas, como mostra a variação entre sorteios. As comparações finas entre modelos exigiriam mais meses de dados.
+- **Triagem por expressões.** Sentenças com redação incomum podem ter ficado fora da anotação, e documentos sem texto na busca não foram baixados.
+
+# Referências {.unnumbered}
+
+::: {#refs}
+:::

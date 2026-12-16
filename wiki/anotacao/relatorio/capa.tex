@@ -1,0 +1,27 @@
+% Capa própria do relatório (TikZ): fundo azul-petróleo, fio âmbar e títulos em branco.
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[petroleo] (current page.south west) rectangle (current page.north east);
+  % faixa clara inferior
+  \fill[white] (current page.south west) rectangle ([yshift=5.2cm]current page.south east);
+  \fill[ambar] ([yshift=5.2cm]current page.south west) rectangle ([yshift=5.45cm]current page.south east);
+  % grade discreta de pontos, motivo de dados
+  \foreach \x in {0,...,13} \foreach \y in {0,...,5}
+    \fill[white, opacity=0.10] ([xshift=11.2cm+\x*0.62cm, yshift=-2.2cm-\y*0.62cm]current page.north west) circle (1.1pt);
+  \foreach \x/\y in {3/1,7/2,10/0,12/4,5/4,1/3}
+    \fill[ambar, opacity=0.9] ([xshift=11.2cm+\x*0.62cm, yshift=-2.2cm-\y*0.62cm]current page.north west) circle (2.2pt);
+  % textos
+  \node[anchor=north west, text=white, font=\sffamily\small\bfseries, align=left]
+    at ([xshift=2.5cm, yshift=-2.4cm]current page.north west) {JURIMETRIA II\\[-1pt]\mdseries OFICINA DE ANOTAÇÃO};
+  \node[anchor=north west, text=ambar, font=\sffamily\small]
+    at ([xshift=2.5cm, yshift=-3.6cm]current page.north west) {Relatório técnico};
+  \node[anchor=north west, text width=15.5cm, text=white, font=\sffamily\fontsize{28}{33}\selectfont\bfseries, align=left]
+    at ([xshift=2.5cm, yshift=-8.2cm]current page.north west) {\titulocapa};
+  \node[anchor=north west, text width=15cm, text=white!85!petroleo, font=\sffamily\large, align=left]
+    at ([xshift=2.5cm, yshift=-14.2cm]current page.north west) {\subtitulocapa};
+  \node[anchor=south west, text=petroleo, font=\sffamily\normalsize\bfseries, align=left]
+    at ([xshift=2.5cm, yshift=2.6cm]current page.south west) {\autorcapa};
+  \node[anchor=south west, text=petroleo!70, font=\sffamily\small, align=left]
+    at ([xshift=2.5cm, yshift=1.7cm]current page.south west) {\datacapa};
+\end{tikzpicture}
+\newpage
