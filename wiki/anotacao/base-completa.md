@@ -35,6 +35,7 @@ Tudo fica em `wiki/anotacao/dados/cjpg_20261101_20261130/`, fora do git, porque 
 | `base/julgados.csv` | O mesmo em CSV, com as perguntas de múltipla escolha em colunas 0/1 |
 | `base/analises.rds` | Análise e JSON da LLM por julgado, para auditoria |
 | `base/dicionario.csv` | Descrição de cada variável |
+| `base/amostra_conferencia.csv` | 40 julgados anotados sorteados para conferência humana |
 
 Na análise:
 
@@ -45,10 +46,10 @@ anotados <- dplyr::filter(julgados, situacao_llm == "anotado")
 
 ## Decisões da coleta
 
-- **Assuntos:** 3607, 5885, 6317, 6318, 3608 e 5894 a 5901 da tabela do CNJ, a pedido do professor. A busca de novembro de 2026 devolveu 7.244 julgados.
+- **Assuntos:** 3607, 5885, 6317, 6318, 3608 e 5894 a 5901 da tabela do CNJ, a pedido do professor. A busca de novembro de 2026 devolveu 7.244 julgados, 7.050 deles únicos.
 - **Sem login.** A busca e a leitura usam só o acesso público, pelo pacote `tjsp`.
-- **Julgados sem texto na busca.** Cerca de 44% vêm sem texto na listagem. Na oficina e em 12 de 12 sorteados nesta base, eram certidões de trânsito em julgado. Por isso, o download do inteiro teor (`teor`) não roda por padrão; a etapa continua disponível no script.
-- **O que vai à LLM:** julgados de classes de ação penal (procedimento da Lei Antitóxicos, ordinário, sumário, sumaríssimo, termo circunstanciado e júri) cujo texto tem pelo menos 1.500 caracteres e alguma expressão de sentença ("condeno", "absolvo", "desclassifico", "julgo procedente", "declaro extinta"…). Na amostra de teste, eram 48% dos julgados. Os demais ficam na base com `situacao_llm = "fora da LLM"`.
+- **Julgados sem texto na busca.** 3.284 (47%) vêm sem texto na listagem. Na oficina e em 12 de 12 sorteados nesta base, eram certidões de trânsito em julgado. Por isso, o download do inteiro teor (`teor`) não roda por padrão; a etapa continua disponível no script.
+- **O que vai à LLM:** julgados de classes de ação penal (procedimento da Lei Antitóxicos, ordinário, sumário, sumaríssimo, termo circunstanciado e júri) cujo texto tem pelo menos 1.500 caracteres e alguma expressão de julgamento ("condeno", "para condenar", "absolvo", "desclassifico", "julgo procedente", "declaro extinta", "homologo", "pronuncio"…). São 3.265 julgados; 66 textos de classe penal sem essas expressões ficaram de fora (decisões sem julgamento). Os demais ficam na base com `situacao_llm = "fora da LLM"`.
 
 ## Decisões da anotação
 
@@ -61,5 +62,5 @@ anotados <- dplyr::filter(julgados, situacao_llm == "anotado")
 
 - **A base é de sentenças, não de processos distribuídos.** Ela é condicionada ao desfecho e não serve para medir duração (P4C03). Para o tempo do processo, parta de uma coorte de distribuição.
 - **Unidade:** o primeiro réu nomeado no dispositivo. Processos com vários réus aparecem uma vez por julgado, e `julgados_no_processo` indica processos com mais de um julgado na base.
-- **A LLM não foi validada nesta base.** O teste com as 24 sentenças da oficina sugere acerto alto, mas a pergunta 6 (indícios de comércio) é a menos estável. Antes de publicar resultados, confira uma amostra aleatória com leitura humana, pelo livro de códigos 2.1.
+- **A LLM não foi validada nesta base.** O teste com as 24 sentenças da oficina sugere acerto alto, mas a pergunta 6 (indícios de comércio) é a menos estável. Antes de publicar resultados, confira com leitura humana, pelo livro de códigos 2.1, a amostra aleatória de `base/amostra_conferencia.csv`.
 - **Triagem por expressões.** O campo `tipo_documento` só decide o envio à LLM. Uma sentença sem as expressões procuradas fica de fora, e a contagem por `tipo_documento` mostra quantas.

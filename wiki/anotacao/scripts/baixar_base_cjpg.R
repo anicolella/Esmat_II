@@ -43,7 +43,8 @@ classes_penais <- c(
   "Ação Penal - Procedimento Sumário",
   "Ação Penal - Procedimento Sumaríssimo",
   "Termo Circunstanciado",
-  "Procedimento Especial dos Crimes de Competência do Júri"
+  "Procedimento Especial dos Crimes de Competência do Júri",
+  "Ação Penal de Competência do Júri"
 )
 # Abaixo disso o texto não costuma ser sentença de mérito (certidão, despacho)
 caracteres_min <- 1500
@@ -109,7 +110,11 @@ tipo_documento <- function(texto) {
     str_detect(inicio_texto, "^\\W*certid[aã]o|certifico que") ~ "certidão",
     str_detect(
       str_to_lower(texto),
-      "\\b(condeno|absolvo|desclassifico|julgo (parcialmente )?(procedente|improcedente)|declaro extinta|julgo extint)"
+      str_c(
+        "\\b(condeno|condenar|condená-l|absolvo|absolver|absolvê-l|desclassific(o|ar)|",
+        "julgo,? (pois,? )?(parcialmente )?(procedente|improcedente)|procedente (em parte )?a (pretensão|denúncia|ação)|",
+        "declar(o|ar) extint|julgo extint|extingo|homologo|pronuncio|impronuncio|rejeito a denúncia)"
+      )
     ) ~ "sentença",
     .default = "outro"
   )

@@ -12,6 +12,7 @@
 #   julgados.csv    o mesmo, em CSV (múltipla escolha como colunas 0/1)
 #   analises.rds    análise e JSON devolvidos pela LLM, para auditoria
 #   dicionario.csv  descrição de cada variável
+#   amostra_conferencia.csv  40 julgados sorteados para conferência humana
 #
 # Leitura na análise:
 #   julgados <- readr::read_rds("wiki/anotacao/dados/cjpg_20261101_20261130/base/julgados.rds")
@@ -170,6 +171,18 @@ dicionario <- tribble(
   "maconha_ate_40g", "derivada", "Só maconha e até 40 g (presunção de uso do Tema 506)"
 )
 write_csv(dicionario, file.path(dir_base, "dicionario.csv"))
+
+# ---------------------------------------------------------------- amostra para conferência
+# Sorteio simples de 40 julgados anotados, para leitura humana com o livro de
+# códigos 2.1 antes de publicar resultados. A semente fixa mantém a mesma
+# amostra enquanto a base não mudar.
+set.seed(20261216)
+julgados |>
+  filter(situacao_llm == "anotado") |>
+  slice_sample(n = 40) |>
+  select(cd_doc, processo, classe, comarca, vara, desfecho:data_sentenca) |>
+  mutate(across(c(drogas, indicios), \(l) map_chr(l, \(x) str_c(x, collapse = "; ")))) |>
+  write_csv(file.path(dir_base, "amostra_conferencia.csv"), na = "")
 
 # ---------------------------------------------------------------- resumo
 message("julgados na base: ", nrow(julgados))
