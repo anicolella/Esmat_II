@@ -1,0 +1,41 @@
+{
+ "cd_doc": "CM0000H930000-50--79976371",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:04:31+00:00",
+ "texto_cortado": false,
+ "caracteres": 39486,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Outra"
+  ],
+  "4": null,
+  "5": 104.19,
+  "6": [
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JEFFERSON HILÁRIO SCHMIDT  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Diante do exposto, JULGO PROCEDENTE a ação penal e CONDENO o réu JEFFERSON HILÁRIO SCHMIDT, qualificado nos autos, como incurso no artigo 33, caput, da Lei n.º 11.343/2006”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENO o réu JEFFERSON HILÁRIO SCHMIDT, qualificado nos autos, como incurso no artigo 33, caput, da Lei n.º 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei de Drogas.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa requereu a improcedência da ação por falta de provas. Requereu fixação da pena no mínimo legal; na terceira fase requereu o redutor em favor dos acusados. Requereu a substituição da pena privativa de liberdade por restritiva de direitos.”\nParte da sentença: relatório\nRaciocínio: A enumeração dos pedidos da defesa não inclui desclassificação para o art. 28 ou uso próprio. O pedido de absolvição não equivale a pedido de desclassificação.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “O laudo de constatação de fls. 44/48 indica que a natureza da substância era Tetrahidrocannabinol, Cocaína, Diclorometano (Cloreto de Metileno) e Tricloroetileno”\nParte da sentença: relatório\nRaciocínio: Para o réu selecionado, a sentença identifica cocaína e tetrahidrocannabinol, além de outras substâncias. Não há identificação de maconha ou crack pelo laudo citado; o tetrahidrocannabinol e os solventes entram em “Outra”.\nResposta provisória: [\"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Tetrahidrocannabinol”\nParte da sentença: relatório\nRaciocínio: A droga identificada para o réu selecionado não é nomeada como maconha; consta como tetrahidrocannabinol. Como “Maconha” não está entre as drogas da pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “27,73 gramas de cocaína” e “76,46 gramas de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença informa duas quantidades de cocaína atribuídas a Jefferson, que somam 104.19 g. Não foi identificada quantidade de crack pelo laudo citado.\nResposta provisória: 104.19\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O Policial Militar PEDRO HENRIQUE DOS SANTOS SILVA disse que o local era conhecido pelo tráfico.” / “Com Jefferson Hilário Schmidt foi localizado um telefone celular da marca iPhone, igualmente inacessível em razão do bloqueio, bem como a quantia de R$ 489,75 (quatrocentos e oitenta e nove reais e setenta e cinco centavos) em dinheiro”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona local conhecido pelo tráfico e dinheiro apreendido com Jefferson. Não descreve drogas individualizadas ou embaladas, petrechos de tráfico ou investigação prévia.\nResposta provisória: [\"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Conforme imagens disponibilizadas à folha 183, no arquivo intitulado com a numeração 04_00_00-08_00_00, na hora aproximada 06:36:30 das gravações, por volta das 09:54, da manhã, inicia a entrevista informal e o Policial Militar indaga há quanto tempo os acusados estão ‘na função’ e JEFFERSON informa que é seu primeiro dia”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita imagens de câmera corporal como prova documental, além dos depoimentos policiais. Portanto, a autoria não se resume à palavra policial.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “o acusado JEFFERSON teve sua prisão em flagrante convertida em liberdade provisória.”\nParte da sentença: relatório\nRaciocínio: A sentença registra expressamente a prisão em flagrante e sua conversão em liberdade provisória.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “De fato, o acusado é primário e não há nos autos provas de que se dedica a atividades criminosas ou de que integra organização criminosa”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que o réu é primário e reconhece o redutor do § 4º, sem reconhecer reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhuma\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “o acusado JEFFERSON teve sua prisão em flagrante convertida em liberdade provisória.”\nParte da sentença: relatório\nRaciocínio: A sentença registra que Jefferson obteve liberdade provisória. O dispositivo também lhe faculta recorrer em liberdade, sem indicar que estivesse preso por este processo quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira fase de aplicação da pena, reputo presentes os pressupostos previstos no artigo 33, §4.º, da Lei n. 11.343/06, de modo que reduzo a reprimenda pelo máximo (2/3)”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece os pressupostos do § 4º e aplica a redução de dois terços.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de 01 (um) ano e 08 (oito) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena definitiva é de um ano e oito meses. Convertendo para meses, são 20 meses.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Publicada em audiência” / “São Paulo, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença foi publicada em audiência, e a data indicada no fecho é 16/11/2026.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 104.19,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. 14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 18797,
+  "tokens_saida": 3804,
+  "custo_usd": 0.004251475
+ },
+ "erro": null,
+ "segundos": 26.1
+}

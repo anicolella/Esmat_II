@@ -1,0 +1,41 @@
+{
+ "cd_doc": "AP00039LS0000-477--101846191",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:43:56+00:00",
+ "texto_cortado": false,
+ "caracteres": 31484,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": null,
+  "5": 83.0,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 26.0,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JAELSON DOS SANTOS CABRAL  \nFrase que abre a fundamentação: “À fundamentação.”  \nFrase que abre o dispositivo: “Dispositivo.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva veiculada na denúncia para JAELSON DOS SANTOS CABRAL, qualificado nos autos, como incurso no artigo 33, caput e §4º, c.c. artigo 40, inciso III, ambos da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput e § 4º, da Lei de Drogas. O critério é a condenação expressa por tráfico no dispositivo.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por sua vez, em alegações finais apresentadas no termo de audiência, requereu a absolvição do acusado por insuficiência probatória. Subsidiariamente, fixação da pena-base no mínimo legal e aplicação do tráfico privilegiado.”\nParte da sentença: relatório\nRaciocínio: A defesa pediu absolvição e, subsidiariamente, redução da pena e aplicação do tráfico privilegiado, sem pedir desclassificação para o art. 28 ou uso próprio. O critério é haver pedido atribuído à defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “49 eppendorfs de cocaína, pesando aproximadamente 56 gramas, 89 pedras de crack, pesando aproximadamente 27 gramas, e 08 eppendorfs de K2, pesando aproximadamente 9 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona cocaína, crack e K2. Cocaína e crack correspondem a opções próprias, e K2 é outra droga mencionada.\nResposta provisória: [\"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “49 eppendorfs de cocaína, pesando aproximadamente 56 gramas, 89 pedras de crack, pesando aproximadamente 27 gramas, e 08 eppendorfs de K2, pesando aproximadamente 9 gramas”\nParte da sentença: fundamentação\nRaciocínio: A lista de drogas apreendidas não inclui maconha. Pelo critério de aplicabilidade, esta pergunta só se aplica quando maconha estiver entre as drogas da pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “49 eppendorfs de cocaína, pesando aproximadamente 56 gramas, 89 pedras de crack, pesando aproximadamente 27 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa aproximadamente 56 gramas de cocaína e 27 gramas de crack. Somando os pesos informados, o total é 83 gramas.\nResposta provisória: 83\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “a quantidade e diversidade de drogas encontradas (49 eppendorfs de cocaína, pesando aproximadamente 56 gramas, 89 pedras de crack, pesando aproximadamente 27 gramas, e 08 eppendorfs de K2, pesando aproximadamente 9 gramas págs. 14/15 e 113/116)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas divididas em eppendorfs e pedras individualizadas, o que se enquadra em droga fracionada ou embalada. Não menciona, nessa parte, dinheiro apreendido, petrechos, local conhecido de venda ou denúncia/investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Em juízo, a testemunha guarda civil municipal Vinicius, inquirida, disse: que estava em patrulhamento” e “Em similaridade, a testemunha, guarda civil municipal Daniel, narrou”\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação sobre autoria, as testemunhas citadas são guardas civis municipais; o réu, por sua vez, negou o delito na fase policial. Não é citada confissão, testemunha não policial ou prova técnica/documental de autoria independente da palavra policial.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “O réu foi preso em flagrante e, em audiência de custódia, a prisão foi convertida em preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante e que a prisão foi convertida em preventiva. Esse é um dos critérios expressos para responder Sim.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “observo que o réu é primário (pág. 31)” e “Assim, preenchidos os requisitos do aludido parágrafo 4º”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que o réu é primário e reconhece o preenchimento dos requisitos do § 4º. Pelo critério, isso corresponde a Não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Impetrado habeas corpus, foi deferida a medida liminar, com expedição de alvará de soltura” e “podendo recorrer em liberdade.”\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença registra a expedição de alvará de soltura durante o processo e permite que o réu recorra em liberdade. O critério indica que respondeu em liberdade.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Assim, preenchidos os requisitos do aludido parágrafo 4º e sem elementos que justifiquem a redução em patamar inferior, reduzo a pena no patamar máximo de 2/3 (dois terços)”\nParte da sentença: dosimetria\nRaciocínio: A sentença aplica a causa de diminuição do art. 33, § 4º, reduzindo a pena em dois terços. O critério para Reconhecido é a aplicação expressa da redução.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “resultando em uma pena privativa de liberdade final de 2 (dois) anos, 2 (dois) meses e 7 (sete) dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 2 anos e 2 meses. Convertendo anos e meses para meses, sem contar os dias, o resultado é 26 meses.\nResposta provisória: 26\n\n14. Data da sentença\nTrecho: “Praia Grande, 13 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 13 de novembro de 2026. Conforme o formato exigido, a data é escrita como DD/MM/AAAA.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 83,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 26,\n  \"14. 14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 16061,
+  "tokens_saida": 3121,
+  "custo_usd": 0.003567975
+ },
+ "erro": null,
+ "segundos": 21.4
+}

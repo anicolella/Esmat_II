@@ -1,0 +1,44 @@
+{
+ "cd_doc": "FA0000KOG0000-510--159512285",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:16:43+00:00",
+ "texto_cortado": false,
+ "caracteres": 21380,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 20.0,
+  "5": 7.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-18"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: SÉRGIO RICARDO AGOSTINHO JÚNIOR  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a presente ação penal que a Justiça Pública move contra SÉRGIO RICARDO AGOSTINHO JÚNIOR para CONDENÁ-LO à pena de 05 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial fechado, e ao pagamento de 583 (quinhentos e oitenta e três) dias-multa, no mínimo legal, pela prática do crime previsto no artigo 33, \"caput\", da Lei nº 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “para CONDENÁ-LO à pena de 05 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial fechado, e ao pagamento de 583 (quinhentos e oitenta e três) dias-multa, no mínimo legal, pela prática do crime previsto no artigo 33, \"caput\", da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, da Lei nº 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defensoria Pública, por seu turno, requereu a absolvição do acusado diante da fragilidade do quadro probatório. Subsidiariamente, pleiteou a desclassificação do delito para a conduta prevista no artigo 28 da Lei nº 11.343/06.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à Defensoria Pública pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “09 porções de maconha, pesando cerca de 20g, 01 porção de maconha tipo \"dry\", pesando cerca de 1g, e 06 porções de cocaína, pesando cerca de 7g”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha e cocaína, além de “dry”, que se enquadra em Outra conforme a orientação. Não há menção a crack apreendido com o réu.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “09 porções de maconha, pesando cerca de 20g, 01 porção de maconha tipo \"dry\", pesando cerca de 1g”\nParte da sentença: relatório\nRaciocínio: A sentença informa cerca de 20 g de maconha. “Dry” é extrato e não deve ser somado ao peso de maconha.\nResposta provisória: 20\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “06 porções de cocaína, pesando cerca de 7g”\nParte da sentença: relatório\nRaciocínio: A sentença informa cerca de 7 g de cocaína; não há peso de crack apreendido com o réu a somar.\nResposta provisória: 7\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “todas já fracionadas e individualmente embaladas para comercialização”; “a quantia de R$ 110,00 em notas diversas no bolso do moletom do réu”; “local conhecido como ponto de tráfico”; “informações prévias indicando que o réu atuava no tráfico noturno naquele ponto de venda.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas fracionadas e embaladas, dinheiro apreendido, local conhecido como ponto de tráfico e informações prévias sobre a atuação do réu. Não menciona balança ou outros petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Em juízo, o réu alterou substancialmente sua versão sobre os fatos. Negou a prática do tráfico de drogas, mas admitiu que estava na posse direta dos entorpecentes descritos na denúncia, alegando agora que as substâncias se destinavam exclusivamente ao seu consumo pessoal.”\nParte da sentença: fundamentação\nRaciocínio: O juiz registra admissão judicial do réu quanto à posse dos entorpecentes, que conta como confissão qualificada para este critério. Assim, a prova da autoria não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Auto de prisão em flagrante (fls. 01)” \nParte da sentença: relatório\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Na segunda fase, reconheço a agravante da reincidência específica (fls. 77/78 – processo nº 1503387-73.2020.8.26.0510).”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência específica e a utiliza como agravante.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não foi encontrada menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “tendo em vista que permaneceu preso durante toda a instrução”; “Recomendo que permaneça recolhido no estabelecimento em que se encontra.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que o réu permaneceu preso durante a instrução e determina que continue recolhido.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira fase, deixo de aplicar a causa de diminuição de pena prevista no § 4º, do artigo 33, da Lei nº 11.343/06, tendo em vista que o réu é reincidente específico.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e a afasta pela reincidência específica.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “passando a 05 anos e 10 meses de reclusão”; “não há outras causas de aumento ou de diminuição, de forma que torno a pena acima fixada definitiva.”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva indicada é de 5 anos e 10 meses. Convertendo para meses: 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Rio Claro, 18 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 18 de novembro de 2026; convertida para o formato solicitado, fica DD/MM/AAAA.\nResposta provisória: 18/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 20,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 7,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. 14. Data da sentença\": \"18/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13466,
+  "tokens_saida": 2749,
+  "custo_usd": 0.0030576
+ },
+ "erro": null,
+ "segundos": 15.9
+}

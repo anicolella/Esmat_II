@@ -1,0 +1,39 @@
+{
+ "cd_doc": "CA0000BRF0000-114--159854222",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:57:20+00:00",
+ "texto_cortado": false,
+ "caracteres": 3690,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": "Sim",
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-19"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JULIO CESAR CHAGAS  \nFrase que abre a fundamentação: não há fundamentação identificável neste texto; ele começa com “Vistos.”  \nFrase que abre o dispositivo: “Posto isso, declaro EXTINTA A PENA imposta ao acusado JULIO CESAR CHAGAS, em face do cumprimento dela, nos termos do artigo 66, inciso II, da Lei de Execução Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “foi proferida sentença aos 29/10/2026, que desclassificou a imputação de crime de tráfico para aquela prevista no artigo 28, ‘caput’, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que a imputação de tráfico foi desclassificada para o art. 28. A declaração posterior de extinção da pena não altera esse desfecho.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: O texto não registra pedido da defesa nem atribui a ela uma tese de desclassificação.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “providencie a destruição das amostras de droga ilícita guardadas para eventual contraprova.”\nParte da sentença: dispositivo\nRaciocínio: A sentença menciona droga ilícita, mas não identifica qual substância; por isso, não é possível marcar uma droga específica.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: Maconha não foi identificada entre as drogas da pergunta 3, então esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: Cocaína e crack não foram identificados entre as drogas da pergunta 3, então esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há fundamentação ou dosimetria com menção a indícios de comércio neste texto. Assim, nenhum dos indícios listados é mencionado na parte que a orientação considera.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: O desfecho foi desclassificação para o art. 28, de modo que a pergunta se aplica. O texto não cita confissão, testemunha não policial ou prova técnica ou documental de autoria.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: O texto não informa prisão em flagrante, autuação ou outro sinal de prisão no momento da apreensão.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: Não há dosimetria nem menção a reincidência, maus antecedentes, primariedade ou bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Caso o réu esteja preso quando de sua intimação”\nParte da sentença: dispositivo\nRaciocínio: A passagem é condicional e trata de uma situação futura, sem informar se o réu estava preso quando a sentença foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: O desfecho não foi condenação por tráfico; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: O desfecho não foi condenação por tráfico e o texto não informa pena privativa de liberdade pelo art. 33; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Campinas, 19 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de que a sentença tenha sido proferida em audiência; aplica-se a data que consta no fecho.\nResposta provisória: 19/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"19/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8364,
+  "tokens_saida": 2710,
+  "custo_usd": 0.00240035
+ },
+ "erro": null,
+ "segundos": 17.1
+}

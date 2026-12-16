@@ -1,0 +1,45 @@
+{
+ "cd_doc": "CA00005NS0000-114--159386057",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:56:42+00:00",
+ "texto_cortado": false,
+ "caracteres": 43144,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 485.1,
+  "5": 321.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-06"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: LUAN BISPO LEITE (primeiro nomeado no dispositivo).\nFrase que abre a fundamentação: “Fundamento e decido.”\nFrase que abre o dispositivo: “Ante o exposto julgo PARCIALMENTE PROCEDENTE o pedido a fim de ABSOLVER o acusado LUAN BISPO LEITE, da imputação do delito previsto no artigo 33, caput, da Lei 11.343/06, com base no artigo 386, inciso VII, do Código de Processo Penal;”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER o acusado LUAN BISPO LEITE, da imputação do delito previsto no artigo 33, caput, da Lei 11.343/06, com base no artigo 386, inciso VII, do Código de Processo Penal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu selecionado da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa de Luan pleiteou pelo reconhecimento da nulidade da abordagem policial e de todas as provas dela derivadas, por ausência de fundada suspeita; o desentranhamento das provas ilícitas dos autos; absolvição do réu, nos termos do artigo 386, VII, do Código de Processo Penal.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição e outros pedidos subsidiários, mas não atribui à defesa pedido de desclassificação para o art. 28 ou uso pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “sendo detectadas, de fato, a presença de maconha, haxixe, crack e cocaína.”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica maconha, cocaína, crack e haxixe. Como a apreensão não é separada por réu, considero o total apreendido, conforme a orientação.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “15 (quinze) porções (tubos) contendo Tetraidrocanabinol (THC) - maconha, com massa líquida de 13,1 (treze gramas e um decigrama)” e “289 (duzentos e noventa e nove) porções (invólucros plásticos) contendo Tetraidrocanabinol (THC) - maconha, com massa líquida de 472 (quatrocentos e setenta e duas gramas)”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 13,1 g e 472 g de maconha. Somadas as duas quantidades, o total é 485,1 g.\nResposta provisória: 485.1\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “360 (trezentos e sessenta) porções (invólucros plásticos) contendo cocaína, com massa líquida de 149,4”; “727 (setecentos e vinte e sete) porções (microtubos) contendo cocaína na forma de crack, com massa líquida de 116,6”; e “162 (cento e sessenta e duas) porções (microtubos) contendo cocaína, com massa líquida de 55 (cinquenta e cinco) gramas”\nParte da sentença: fundamentação\nRaciocínio: Somo as massas líquidas informadas para cocaína e crack: 149,4 + 116,6 + 55 = 321 g.\nResposta provisória: 321\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “as porções estavam prontas para serem distribuídas para comercializar”; “local conhecido pela venda e uso de entorpecente”; “um morador anônimo denunciou que uma casa estava sendo usada para guardar entorpecentes”; e “onde foi localizado variedade de entorpecentes em grande quantidade, além de R$ 3.646,25”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas em porções prontas para comercialização, dinheiro apreendido, local conhecido pela venda e denúncia anônima anterior à abordagem. Não menciona balança ou outros petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “ABSOLVER o acusado LUAN BISPO LEITE, da imputação do delito previsto no artigo 33, caput, da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica quando há condenação por tráfico ou desclassificação para o art. 28; o dispositivo absolve o réu selecionado.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Cleciane informou ali para a equipe, que as drogas e dinheiro era tudo dela [...] demos voz de prisão para ambos.”\nParte da sentença: fundamentação\nRaciocínio: O depoimento transcrito na fundamentação afirma que foi dada voz de prisão aos dois réus no local.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A dosimetria trata da pena de Cleciane, não reconhecendo reincidência ou maus antecedentes de Luan; quanto a ele, a sentença não informa esses dados.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A referência a ter respondido em liberdade e poder recorrer em liberdade diz respeito à ré Cleciane. A sentença não informa a situação prisional de Luan antes da decisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o acusado LUAN BISPO LEITE, da imputação do delito previsto no artigo 33, caput, da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica em caso de condenação por tráfico; Luan foi absolvido da imputação do art. 33.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o acusado LUAN BISPO LEITE, da imputação do delito previsto no artigo 33, caput, da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica em caso de condenação por tráfico; o réu selecionado foi absolvido e não recebeu pena pelo art. 33.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Campinas, 06 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 6 de novembro de 2026.\nResposta provisória: 06/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 485.1,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 321,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"06/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 19029,
+  "tokens_saida": 3604,
+  "custo_usd": 0.0041804749999999995
+ },
+ "erro": null,
+ "segundos": 20.9
+}

@@ -1,0 +1,39 @@
+{
+ "cd_doc": "HI0001LZN0000-604--159710874",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:29:02+00:00",
+ "texto_cortado": false,
+ "caracteres": 2105,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MARCOS ANTONIO TENDORO  \nFrase que abre a fundamentação: não há frase de abertura identificável; o texto começa com “Vistos.”  \nFrase que abre o dispositivo: não há dispositivo de julgamento do mérito nesta sentença; o texto começa com “1. Considerando-se o acusado esteve preso preventivamente...”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “que foi desclassificada para o art. 28 da Lei nº 11.343/2006 (Lei de Drogas)”\nParte da sentença: dispositivo\nRaciocínio: A sentença declara que a conduta foi desclassificada para o art. 28, hipótese prevista na orientação como desclassificação para uso pessoal.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não relata pedido da defesa nem informa que o juiz tenha respondido a uma tese defensiva de desclassificação.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “quanto aos entorpecentes guardados para contraprova”\nParte da sentença: dispositivo\nRaciocínio: A sentença menciona apenas “entorpecentes”, sem identificar quais drogas. Assim, aplica-se a opção de ausência de informação.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: “quanto aos entorpecentes guardados para contraprova”\nParte da sentença: dispositivo\nRaciocínio: A maconha não foi identificada entre as drogas da pergunta 3; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “quanto aos entorpecentes guardados para contraprova”\nParte da sentença: dispositivo\nRaciocínio: Cocaína e crack não foram identificados entre as drogas da pergunta 3; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há fundamentação ou dosimetria com menção a indícios de comércio. Aplica-se a opção “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não cita prova independente da palavra policial para atribuir a droga ao réu. Pela orientação, considera-se “Sim” quando nenhuma dessas provas é citada.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A origem do documento registra expressamente comunicação de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Considerando-se o acusado esteve preso preventivamente por estes autos”\nParte da sentença: dispositivo\nRaciocínio: A frase indica prisão preventiva anterior, mas não informa se o réu permanecia preso quando esta sentença foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “que foi desclassificada para o art. 28 da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não foi condenação por tráfico; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “que foi desclassificada para o art. 28 da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não foi condenação por tráfico; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sumaré, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença e deve ser apresentada no formato DD/MM/AAAA.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 7970,
+  "tokens_saida": 2567,
+  "custo_usd": 0.0022796
+ },
+ "erro": null,
+ "segundos": 16.8
+}

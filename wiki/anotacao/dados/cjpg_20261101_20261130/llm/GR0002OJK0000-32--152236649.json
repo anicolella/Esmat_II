@@ -1,0 +1,44 @@
+{
+ "cd_doc": "GR0002OJK0000-32--152236649",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:24:38+00:00",
+ "texto_cortado": false,
+ "caracteres": 31179,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 90.6,
+  "5": 23.31,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 81.0,
+  "14": "2026-11-04"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: DÊNIS APARECIDO ALVES MORETI  \nFrase que abre a fundamentação: “Fundamento e Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a presente ação penal para CONDENAR o acusado DÊNIS APARECIDO ALVES MORETI”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a presente ação penal para CONDENAR o acusado DÊNIS APARECIDO ALVES MORETI, qualificado nos autos, na pena do artigo 33, ‘caput’ da Lei n° 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa de Dênis, por fim, requereu o reconhecimento da ilegalidade da entrada dos policiais na residência e a exclusão das provas obtidas. No mérito, requereu a absolvição por insuficiência probatória. Subsidiariamente, pediu a desclassificação para o artigo 28 da Lei 11.343/06 (porte para consumo pessoal).”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa de Dênis pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “90,60g de Tetrahidrocannabiol, separados em 03 porções de maconha, bem como 23,31g de Benzoilmetilecgonina, divididos em 81 microtubos e 01 porção a granel e em pó de cocaína” e “laudos toxicológicos definitivos (fls. 120/122, 123/125 e 133/135), que atestaram a presença de maconha e cocaína”\nParte da sentença: relatório; fundamentação\nRaciocínio: A sentença atribui ao caso apreensão de maconha e cocaína, confirmadas pelos laudos definitivos. Conforme a orientação, uso a apreensão total quando não há separação por réu.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “90,60g de Tetrahidrocannabiol, separados em 03 porções de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença informa 90,60 g de maconha na apreensão total. Não há quantidade separada por réu.\nResposta provisória: 90.60\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “23,31g de Benzoilmetilecgonina, divididos em 81 microtubos e 01 porção a granel e em pó de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença informa 23,31 g de cocaína e não menciona crack; uso o peso total informado para a apreensão.\nResposta provisória: 23.31\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A apreensão de entorpecentes, parte deles já fracionada para venda, a presença de balanças de precisão, expressiva quantidade de embalagens destinadas ao acondicionamento de drogas, numerário em espécie” ; “o local já era conhecido pela polícia como ponto de venda de entorpecentes em razão de diversas denúncias recebidas pelo 190”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona droga fracionada, dinheiro, balanças e embalagens, além de local conhecido por venda e denúncias anteriores. Esses elementos correspondem às opções indicadas.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O policial Carlos Roberto Freitas relatou que observou o acusado em contato com Leandro Mazarin Júnior, ocasião em que houve uma troca entre eles.” ; “Marisa, por sua vez, confirmou que Dênis residia em outro endereço, próximo do local, mas não presenciou os fatos.”\nParte da sentença: fundamentação\nRaciocínio: Para atribuir a participação de Dênis na comercialização, o juiz se apoia no relato policial; a testemunha não policial citada não presenciou os fatos nem o incriminou. A sentença não cita confissão do réu ou prova técnica/documental de autoria.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Em razão dessas circunstâncias, foi dada voz de prisão em flagrante aos acusados”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que os acusados receberam voz de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “verifico que o acusado possui maus antecedentes, em razão da condenação definitiva no processo nº 1500836-98.2021.8.26.0603” e “reconheço a agravante da reincidência específica”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente maus antecedentes e reincidência específica para Dênis.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade indicados ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Não concedo ao acusado DÊNIS APARECIDO ALVES MORETI o direito de recorrer em liberdade, uma vez que respondeu ao processo preso preventivamente”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que Dênis respondeu preso preventivamente e manteve a custódia ao negar o direito de recorrer em liberdade.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira fase, a reincidência e os maus antecedentes impedem a aplicação da causa de diminuição prevista no artigo 33, §4º, da Lei nº 11.343/06.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina o § 4º e afasta sua aplicação por reincidência e maus antecedentes.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “torno definitiva a pena de 6 (seis) anos, 9 (nove) meses e 20 (vinte) dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva corresponde a 6 anos e 9 meses; convertendo anos e meses, são 81 meses, sem contar os dias.\nResposta provisória: 81\n\n14. Data da sentença\nTrecho: “Araçatuba, 04 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 04 de novembro de 2026.\nResposta provisória: 04/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": 90.60,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 23.31,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 81,\n  \"14. Data da sentença\": \"04/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15312,
+  "tokens_saida": 3332,
+  "custo_usd": 0.00357985
+ },
+ "erro": null,
+ "segundos": 22.3
+}

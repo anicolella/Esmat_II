@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CN00006D90000-609--135248850",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:09:59+00:00",
+ "texto_cortado": false,
+ "caracteres": 29328,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 569.3,
+  "5": 129.3,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-10-29"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: CARLOS WELBER MOREIRA DE OLIVEIRA  \nFrase que abre a fundamentação: “Fundamento e DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a presente ação penal para CONDENAR o réu CARLOS WELBER MOREIRA DE OLIVEIRA como incurso no artigo 33, caput, da Lei nº 11.343/06”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a presente ação penal para CONDENAR o réu CARLOS WELBER MOREIRA DE OLIVEIRA como incurso no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei nº 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “As defesas, por seus turnos, requerem a absolvição por insuficiência probatória em favor de ambos os réus. Subsidiariamente requereram a aplicação da pena em patamares mínimos”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedidos de absolvição e de aplicação da pena em patamares mínimos, mas não pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “254 (duzentos e cinquenta e quatro) invólucros plásticos de Cannabis sativa L., vulgarmente conhecida como ‘maconha’”; “175 (cento e setenta e cinco) invólucros plásticos e microtubos do tipo eppendorf de cocaína”; “153 (cento e cinquenta e três) invólucros plásticos de cocaína na forma petrificada (‘crack’)”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação identifica maconha, cocaína e crack entre as drogas apreendidas.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “massa líquida de 569,3g (quinhentos e sessenta e nove gramas e três decigramas)”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a massa líquida da maconha no laudo definitivo; esse é o critério prioritário para a resposta.\nResposta provisória: 569.3\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “cocaína, com massa líquida de 91,1g”; “cocaína na forma petrificada (‘crack’), com massa líquida de 38,2g”\nParte da sentença: fundamentação\nRaciocínio: Somo as massas líquidas informadas para cocaína e crack: 91,1 + 38,2 = 129,3 gramas.\nResposta provisória: 129.3\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “254 (duzentos e cinquenta e quatro) invólucros plásticos”; “apreensão concomitante da quantia de R$ 154,00 (cento e cinquenta e quatro reais)”; “os acusados [...] estavam trabalhando no ponto de venda de entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas acondicionadas em porções, dinheiro apreendido e relato de atuação em ponto de venda. Não há menção a balança ou outros petrechos, nem a denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “o réu CARLOS WELBER MOREIRA DE OLIVEIRA confessou os fatos narrados na denúncia”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita confissão judicial do réu, que constitui prova independente dos depoimentos policiais conforme a orientação da pergunta.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “a prisão em flagrante dos autuados foi homologada e convertida em prisão preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença registra expressamente a prisão em flagrante do réu e sua conversão em preventiva.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o réu ostenta maus antecedentes”; “também incide a agravante da reincidência”\nParte da sentença: dosimetria\nRaciocínio: A dosimetria reconhece expressamente maus antecedentes e reincidência do réu selecionado.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério de 40 gramas ou seis plantas fêmeas, nem julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Nego ao réu CARLOS WELBER MOREIRA DE OLIVEIRA o direito de recorrer em liberdade”; “Recomende-se o réu no cárcere em que se encontra.”\nParte da sentença: dispositivo\nRaciocínio: A sentença nega ao réu o direito de recorrer em liberdade e determina que seja recomendado no cárcere.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “O réu não se beneficia do disposto no artigo 33, §4º, da Lei nº 11.343/06, pois reincidente e portador de maus antecedentes.”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente o § 4º e afasta sua aplicação ao réu selecionado.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “definitivamente condenado à pena de 05 (cinco) anos e 10 (dez) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 5 anos e 10 meses; convertendo para meses, 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Publicada em audiência, saem os presentes intimados Taboão da Serra, 29 de outubro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que foi publicada em audiência e registra a data de 29 de outubro de 2026.\nResposta provisória: 29/10/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 569.3,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 129.3,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. 14. Data da sentença\": \"29/10/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15497,
+  "tokens_saida": 2906,
+  "custo_usd": 0.003389975
+ },
+ "erro": null,
+ "segundos": 18.6
+}

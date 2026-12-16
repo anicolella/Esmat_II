@@ -1,0 +1,42 @@
+{
+ "cd_doc": "AZ0000I190000-204--105908110",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:52:07+00:00",
+ "texto_cortado": false,
+ "caracteres": 181457,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 86.0,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {
+  "14": "data inválida: Não informado"
+ },
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: HIGOR DIEGO D.S.  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGA-SE PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na presente ação penal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR o acusado HIGOR DIEGO D.S. como incurso nas sanções do artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Higor pelo art. 35, mas não pelo art. 33; condenação apenas por outro crime corresponde a “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório, fundamentação\nRaciocínio: Não há registro de pedido da defesa de Higor para desclassificar a imputação para o art. 28, nem de resposta do juiz a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “a apreensão de 86 gramas de maconha, fracionadas em cinco porções, na residência do casal”\nParte da sentença: fundamentação\nRaciocínio: A apreensão expressamente atribuída à residência de Higor e Taynara é de maconha. A sentença não atribui a Higor apreensão de cocaína ou crack.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “a apreensão de 86 gramas de maconha, fracionadas em cinco porções, na residência do casal”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 86 gramas de maconha apreendidas na residência do casal; como não separa a quantidade por réu, considera-se o total.\nResposta provisória: 86\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “a apreensão de 86 gramas de maconha, fracionadas em cinco porções, na residência do casal”\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica se cocaína ou crack estiverem entre as drogas apreendidas atribuídas ao réu na pergunta 3. Para Higor, foi indicada apenas maconha.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “a apreensão de 86 gramas de maconha, fracionadas em cinco porções, na residência do casal”; “relatório de investigação da Operação ‘Alvo Oculto’”\nParte da sentença: fundamentação\nRaciocínio: A droga estava dividida em porções, e a sentença menciona investigação prévia. Não menciona dinheiro apreendido, balança ou outro petrecho, nem caracteriza a região da Cohab como local conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não se aplica, pois o dispositivo não condena Higor por tráfico nem desclassifica a imputação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “foram mantidas as prisões preventivas de JOSÉ MARCELO R. B., HIGOR D. DOS S., ARTHUR C. G. DE M., JOÃO GABRIEL F. F., JOÃO VÍTOR DE O. N. e TUANI C. A. C.”\nParte da sentença: relatório\nRaciocínio: A sentença informa prisão preventiva, mas não afirma que Higor tenha sido preso em flagrante ou que tenha sido autuado em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “incide a circunstância agravante da reincidência (artigo 61, inciso I, do Código Penal), decorrente de condenação criminal definitiva”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência de Higor na segunda fase da dosimetria.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Quanto aos réus condenados ao cumprimento de pena em regime inicial fechado que permaneceram segregados durante a instrução criminal (Alex Ferrari, José Marcelo, Higor Diego e João Vítor)”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que Higor permaneceu preso durante a instrução e lhe nega o direito de recorrer em liberdade.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “CONDENAR o acusado HIGOR DIEGO D.S. como incurso nas sanções do artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não se aplica, pois Higor não foi condenado por tráfico; a condenação foi pelo art. 35.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “CONDENAR o acusado HIGOR DIEGO D.S. como incurso nas sanções do artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não se aplica, pois a sentença não condena Higor pelo art. 33.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “General Salgado, data da assinatura digital.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data específica, e não consta data de prolação em audiência.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. Quantos gramas de maconha?\": 86,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"Não informado\"\n}",
+ "uso": {
+  "tokens_entrada": 56134,
+  "tokens_saida": 3734,
+  "custo_usd": 0.0088836
+ },
+ "erro": null,
+ "segundos": 25.7
+}

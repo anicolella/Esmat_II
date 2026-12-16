@@ -1,0 +1,43 @@
+{
+ "cd_doc": "AI0000SGC0000-602--140792351",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:41:25+00:00",
+ "texto_cortado": false,
+ "caracteres": 16336,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 7.66,
+  "5": 4.22,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 23.0,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MARCIO MARTINS DE OLIVEIRA  \nFrase que abre a fundamentação: “A ação penal é procedente.”  \nFrase que abre o dispositivo: “Isso posto, e pelo o mais que dos autos consta, JULGO PROCEDENTE a ação penal”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a ação penal e o faço para CONDENAR o réu MARCIO MARTINS DE OLIVEIRA [...] como incurso no artigo 33, caput, c.c. o artigo 40, inciso III, na forma do artigo 33, § 4º, todos da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, com a incidência do art. 40, III, e do § 4º. O critério é a condenação expressa pelo art. 33.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, requereu a desclassificação da conduta para o artigo 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido subsidiário de desclassificação para o art. 28. Isso atende ao critério, ainda que o pedido não tenha sido acolhido.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “concluindo-se que se tratava mesmo de 13 (treze) porções de cocaína com massa líquida de 3,17g; 05 (cinco) porções de maconha com massa líquida de 7,66g; e 06 (seis) porções de crack com massa líquida de 1,05g”\nParte da sentença: fundamentação\nRaciocínio: O trecho identifica cocaína, maconha e crack como as substâncias apreendidas. O critério é prevalecer a identificação do exame químico-toxicológico.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “05 (cinco) porções de maconha com massa líquida de 7,66g”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a massa líquida de maconha em gramas. Aplica-se o peso informado no laudo.\nResposta provisória: 7.66\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “13 (treze) porções de cocaína com massa líquida de 3,17g; [...] 06 (seis) porções de crack com massa líquida de 1,05g”\nParte da sentença: fundamentação\nRaciocínio: A cocaína pesa 3,17 g e o crack, 1,05 g; somados, totalizam 4,22 g. O critério é somar apenas cocaína e crack.\nResposta provisória: 4.22\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “localizaram treze porções de cocaína, cinco de maconha e seis de crack. Em revista pessoal, encontraram em seu poder uma quantia em dinheiro, estimada em cerca de quarenta reais” e “Confirmou, outrossim, que o trecho era conhecido como ponto de comercialização de drogas”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas divididas em porções, dinheiro apreendido com o réu e local conhecido como ponto de comercialização. Esses trechos correspondem às três opções indicadas.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O guarda municipal Alan Rodrigues Cassemiro relatou que” e “No mesmo sentido o depoimento do também guarda municipal Edivanio Luiz dos Santos.” Também consta: “O réu Marcio Martins de Oliveira, que em sede policial optou pelo silêncio (fls. 10/11), revel (fl. 176), não pode ser interrogado judicialmente.”\nParte da sentença: fundamentação\nRaciocínio: A autoria é atribuída aos relatos dos guardas municipais, e o réu não confessou em sede policial nem foi interrogado judicialmente. A confissão informal narrada pelos guardas não conta como prova independente segundo o critério da pergunta.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Auto de Prisão em Flagrante (fls. 01/02)”\nParte da sentença: relatório\nRaciocínio: A sentença registra expressamente a juntada do Auto de Prisão em Flagrante. Esse registro satisfaz o critério para responder afirmativamente.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “A teor de fls. 31/32, o réu é primário e sem antecedentes desabonadores.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que o réu é primário e não tem antecedentes desabonadores. Pelo critério, isso corresponde a não reconhecer reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “com menção à tese firmada pelo Supremo Tribunal Federal no Tema 506 de Repercussão Geral quanto ao porte de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença menciona expressamente o Tema 506 do STF. O critério considera qualquer menção em qualquer parte da sentença.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Superadas as razões que as determinaram, revogo as cautelares impostas às fls. 36/39.”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra a revogação de medidas cautelares, sem indicar prisão preventiva ou que o réu estivesse preso. Pelo critério, a revogação de cautelares diversas da prisão indica que não estava preso.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “diminuo a pena em 2/3 (dois terços) pela causa de diminuição do artigo 33, § 4º, da Lei nº 11.343/06”\nParte da sentença: dosimetria\nRaciocínio: A sentença aplica expressamente a causa de diminuição do art. 33, § 4º, na fração de dois terços. O critério considera reconhecido quando há aplicação do redutor.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “obtendo a pena privativa de liberdade final de 01 (um) ano e 11 (onze) meses e 10 (dez) dias de reclusão.”\nParte da sentença: dosimetria\nRaciocínio: A pena final corresponde a um ano e onze meses; desconsideram-se os dias para a conversão em meses. O cálculo é 12 + 11.\nResposta provisória: 23\n\n14. Data da sentença\nTrecho: “Sorocaba, 13 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença. Convertida para o formato solicitado, é 13/11/2026.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 7.66,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 4.22,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 23,\n  \"14. 14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12284,
+  "tokens_saida": 3047,
+  "custo_usd": 0.00305885
+ },
+ "erro": null,
+ "segundos": 18.4
+}

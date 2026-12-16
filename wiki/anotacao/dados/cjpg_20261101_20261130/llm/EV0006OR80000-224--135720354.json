@@ -1,0 +1,43 @@
+{
+ "cd_doc": "EV0006OR80000-224--135720354",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:12:34+00:00",
+ "texto_cortado": false,
+ "caracteres": 9408,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 33.8,
+  "5": 109.7,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: CARLOS ROBERTO SILVA DE SOUZA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Posto isso, JULGA-SE PROCEDENTE a ação penal para condenar CARLOS ROBERTO SILVA DE SOUZA por infração ao art. 33, caput, da Lei 11.343/06”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Posto isso, JULGA-SE PROCEDENTE a ação penal para condenar CARLOS ROBERTO SILVA DE SOUZA por infração ao art. 33, caput, da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, da Lei 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa pugnou pela absolvição, subsidiariamente, aplicação do tráfico privilegiado.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição e, subsidiariamente, de tráfico privilegiado, mas não pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “o DENUNCIADO, trazia consigo, para fins de tráfico, 287 porções contendo 109,7 g de cocaína e 62 porções contendo 33,8g de Cannabis Sativa L, vulgarmente conhecida como ‘maconha’”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína e Cannabis sativa, que corresponde a maconha. Não menciona crack nem outra droga.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “62 porções contendo 33,8g de Cannabis Sativa L, vulgarmente conhecida como ‘maconha’”\nParte da sentença: relatório\nRaciocínio: A sentença informa 33,8 g de maconha; convertendo para o formato numérico solicitado, o valor é 33.8.\nResposta provisória: 33.8\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “287 porções contendo 109,7 g de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença informa 109,7 g de cocaína e não menciona crack. Convertendo para o formato numérico solicitado, o valor é 109.7.\nResposta provisória: 109.7\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A testemunha Leonardo Barroso Manoel – Policial Civil, recebeu informação de individuo na prática do tráfico de entorpecentes, o local era conhecido como de venda de drogas, chegando lá, viu o réu com a sacola preta na mão, ao se aproximar dele o réu disse procurando o que, falou pó de 10, ele abaixou a cabeça para pegar, anunciou a prisão, havia maconha e cocaína mais de 200 unidades. Havia pequena quantidade de dinheiro.” (...) “A quantidade que ele trazia com ele era para venda, estava fracionado, havia dinheiro, o ponto de drogas caracterizava o tráfico”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas fracionadas, dinheiro apreendido, local conhecido como ponto de venda e informação recebida antes da abordagem. Não menciona balança ou outros petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Em que pese o silencio do indigitado, as testemunhas, pessoas estranhas ao réu, foram uníssonas nas duas fases da persecução penal em apontá-lo em situação de traficância. A testemunha Leonardo Barroso Manoel – Policial Civil” (...) “A testemunha Rodrigo de Carvalho Rala – Policial Civil”\nParte da sentença: fundamentação\nRaciocínio: Na discussão da autoria, a sentença cita o silêncio do réu e depoimentos de dois policiais, mas não cita confissão, testemunha não policial ou prova técnica ou documental de autoria. A apreensão e os laudos mencionados dizem respeito à materialidade.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “anunciou a prisão”\nParte da sentença: fundamentação\nRaciocínio: O depoimento transcrito afirma que o policial anunciou a prisão no momento da abordagem.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Na primeira fase, fixo a pena base um pouco acima do mínimo legal face maus antecedentes” (...) “entendo que o réu não pode ser favorecido pela causa de diminuição de pena do art. 33, parágrafo 4º da Lei de Entorpecente, com efeito, ele ostenta maus antecedentes por tráfico”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece expressamente maus antecedentes e os utiliza para elevar a pena-base e afastar o privilégio.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério dos 40 gramas, seis plantas fêmeas ou o julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O RÉU está preso cautelarmente, razão pela qual não poderá recorrer em liberdade” (...) “mantenho sua prisão preventiva”\nParte da sentença: dispositivo\nRaciocínio: A sentença declara que o réu está preso cautelarmente e mantém a prisão preventiva.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira fase, em que pese manifestação Ministerial e do Defensor, entendo que o réu não pode ser favorecido pela causa de diminuição de pena do art. 33, parágrafo 4º da Lei de Entorpecente”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente a causa de diminuição do § 4º e nega sua aplicação por causa dos maus antecedentes.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “resta a pena final de 5 anos e 10 meses de reclusão.”\nParte da sentença: dosimetria\nRaciocínio: A pena final indicada é de 5 anos e 10 meses; convertendo para meses, 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Aos 16 de novembro de 2026” (...) “Publicada em Audiência”\nParte da sentença: dispositivo\nRaciocínio: A sentença foi proferida e publicada em audiência; portanto, aplica-se a data da audiência.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 33.8,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 109.7,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. 14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10430,
+  "tokens_saida": 3086,
+  "custo_usd": 0.0028466
+ },
+ "erro": null,
+ "segundos": 18.1
+}

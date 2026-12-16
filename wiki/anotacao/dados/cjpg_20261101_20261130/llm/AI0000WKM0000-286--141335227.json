@@ -1,0 +1,43 @@
+{
+ "cd_doc": "AI0000WKM0000-286--141335227",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:19:35+00:00",
+ "texto_cortado": false,
+ "caracteres": 7958,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Outra"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-30"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: JHONATAM CARLOS DOS SANTOS  \nFrase que abre a fundamentação: “RELATADOS, DECIDO.”  \nFrase que abre o dispositivo: “ANTE O EXPOSTO, julgo parcialmente procedente a ação penal para desclassificar a conduta imputada e condenar o réu JHONATAM CARLOS DOS SANTOS, qualificado nos autos, ao pagamento de prestação pecuniária de 02 (dois) salários-mínimos, em favor de entidade beneficente a ser indicada oportunamente, ao pagamento de 700 (setecentos) dias-multa, no valor mínimo legal, corrigidos desde a data do fato, por infração ao art. 33, § 3º, da Lei nº 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo parcialmente procedente a ação penal para desclassificar a conduta imputada e condenar o réu JHONATAM CARLOS DOS SANTOS [...] por infração ao art. 33, § 3º, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica a conduta para o art. 33, § 3º, e não para o art. 28. Conforme a orientação, condenação pelo § 3º corresponde a “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa pleiteou a desclassificação do delito para a modalidade do art. 33, § 3º, da Lei 11.343/06.”\nParte da sentença: relatório\nRaciocínio: O pedido da defesa foi de desclassificação para o § 3º, não para o art. 28 nem para uso próprio. A versão de consumo apresentada pelo réu não é pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “o laudo químico-toxicológico (fls. 110/112), que confirmou que a substância apreendida era maconha e continha tetrahidrocanabinol (THC)”; “02 (duas) porções de maconha, na modalidade conhecida como ‘dry’”\nParte da sentença: fundamentação; relatório\nRaciocínio: A sentença identifica a substância como maconha e também descreve a forma apreendida como “dry”, que a orientação classifica como “Outra”.\nResposta provisória: [\"Maconha\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “02 (duas) porções de maconha, na modalidade conhecida como ‘dry’, com peso aproximado de 180,5g.”\nParte da sentença: relatório\nRaciocínio: O peso informado é das porções de “dry”, que a orientação exclui da soma de gramas de maconha por se tratar de extrato. A sentença não informa peso separado de maconha que não seja extrato.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica maconha e “dry”, mas não informa apreensão de cocaína ou crack. Como nenhuma dessas drogas aparece na pergunta 3, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “encontraram em uma pochete cerca de 180 gramas de ‘dry’, uma balança de precisão, um aparelho celular e R$ 3.985,00 em espécie.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona balança de precisão e dinheiro apreendido. Não marco droga fracionada, pois a referência a duas porções aparece apenas no relatório.\nResposta provisória: [\"Dinheiro apreendido\", \"Balança ou outros petrechos\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “julgo parcialmente procedente a ação penal para desclassificar a conduta imputada e condenar o réu [...] por infração ao art. 33, § 3º”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando o desfecho é condenação por tráfico ou desclassificação para o art. 28. O desfecho foi condenação pelo art. 33, § 3º.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “O réu foi preso em flagrante e obteve liberdade provisória (fls. 45/48).”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não reconhece reincidência nem maus antecedentes. A fixação da pena-base no mínimo, sem afirmação sobre antecedentes, não permite responder “Não”.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O réu foi preso em flagrante e obteve liberdade provisória (fls. 45/48).”; “Ficam revogadas as medidas cautelares de fls. 45/48.”\nParte da sentença: relatório; dispositivo\nRaciocínio: A sentença registra liberdade provisória e revoga medidas cautelares, sem indicar que o réu estivesse preso ao proferir a decisão.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “por infração ao art. 33, § 3º, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. O réu foi condenado pelo art. 33, § 3º, e não por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “por infração ao art. 33, § 3º, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. A condenação foi pelo art. 33, § 3º, não pelo crime de tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 30 de novembro de 2026, às 13:45h [...] foi instalada [...] a audiência de instrução, debates e julgamento”; “Publicada em audiência”\nParte da sentença: dispositivo\nRaciocínio: A sentença foi proferida em audiência; conforme a orientação, usa-se a data da audiência.\nResposta provisória: 30/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Dinheiro apreendido\", \"Balança ou outros petrechos\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"30/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10030,
+  "tokens_saida": 3779,
+  "custo_usd": 0.0031431000000000002
+ },
+ "erro": null,
+ "segundos": 24.4
+}

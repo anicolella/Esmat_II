@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CN000034I0000-177--135495686",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:09:42+00:00",
+ "texto_cortado": false,
+ "caracteres": 9810,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 133.4,
+  "5": 28.8,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Sim",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: ROGER QUIRINO DE OLIVEIRA  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal deduzida na denúncia para ABSOLVER o réu ROGER QUIRINO DE OLIVEIRA, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva estatal deduzida na denúncia para ABSOLVER o réu ROGER QUIRINO DE OLIVEIRA [...] da imputação da prática do crime previsto no artigo 33, caput”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação do art. 33; portanto, o desfecho é absolvição.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “no mérito, sustentou que o réu é mero usuário de maconha e se encontrava no local unicamente para adquirir droga, pleiteando a desclassificação para a conduta do artigo 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa o pedido de desclassificação para o art. 28 por uso próprio.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “o acusado trazia consigo e tinha em depósito [...] 71 porções de maconha, com peso líquido de 133,4g, e 78 porções de cocaína, com peso líquido de 28,8g”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha e cocaína entre as substâncias apreendidas. Não há indicação de crack ou outra droga.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “71 porções de maconha, com peso líquido de 133,4g”\nParte da sentença: relatório\nRaciocínio: A sentença informa o peso líquido da maconha em gramas; aplicando o critério de registrar o peso informado, a resposta é 133.4.\nResposta provisória: 133.4\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “78 porções de cocaína, com peso líquido de 28,8g”\nParte da sentença: relatório\nRaciocínio: A quantidade de cocaína é 28,8 g e não há crack informado; portanto, o total solicitado é 28.8.\nResposta provisória: 28.8\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “avistaram o acusado [...] e que um deles imediatamente fugiu para a mata fechada [...] O acusado permaneceu no local, tendo os agentes avistado a sacola plástica contendo porções de cocaína e maconha pousada no solo”; “local conhecido como ponto de tráfico”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona porções individualizadas, que se enquadram como droga fracionada ou embalada, e local conhecido como ponto de tráfico. Não marco outros indícios: a sentença diz que não houve apreensão de balança, anotações ou quantia expressiva em dinheiro, nem prévia campana.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A prova oral produzida sob o contraditório não permitiu infirmar a versão do réu nem dissipar a dúvida quanto à posse ou propriedade da sacola. Os agentes de segurança ouvidos relataram [...]”\nParte da sentença: fundamentação\nRaciocínio: O réu negou a prática, e a sentença não cita confissão, testemunha não policial ou prova técnica/documental de autoria que o vincule à sacola. Conforme o critério, a resposta é Sim quando não há prova independente dessa natureza citada.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A sentença narra abordagem e apreensão, mas não diz que o réu foi preso, autuado ou conduzido em flagrante. Sem afirmação sobre prisão, a resposta é Não informado.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A sentença não trata de reincidência, maus antecedentes, primariedade ou bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “No julgamento do Recurso Extraordinário nº 635.659 (Tema 506 da Repercussão Geral), o Supremo Tribunal Federal firmou tese vinculante”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente tanto o RE 635.659 quanto o Tema 506.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “determino a imediata CESSAÇÃO E REVOGAÇÃO de todas as medidas cautelares diversas da prisão anteriormente impostas ao réu”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra medidas cautelares diversas da prisão e determina sua revogação, sem indicar prisão por este processo. Pelo critério, isso indica que o réu não estava preso.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o réu ROGER QUIRINO DE OLIVEIRA [...] da imputação da prática do crime previsto no artigo 33, caput”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico; as perguntas 12 e 13 aplicam-se somente quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o réu ROGER QUIRINO DE OLIVEIRA [...] da imputação da prática do crime previsto no artigo 33, caput”\nParte da sentença: dispositivo\nRaciocínio: Como o réu foi absolvido da imputação de tráfico, não há pena definitiva pelo art. 33 a registrar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Embu-Guacu, 10 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença, conforme a ordem estabelecida, é 10/11/2026.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 133.4,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 28.8,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10303,
+  "tokens_saida": 3176,
+  "custo_usd": 0.002875725
+ },
+ "erro": null,
+ "segundos": 18.7
+}

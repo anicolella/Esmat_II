@@ -1,0 +1,41 @@
+{
+ "cd_doc": "1B000795D0000-47--112150418",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:31:14+00:00",
+ "texto_cortado": false,
+ "caracteres": 6130,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: LUCAS SIMÕES DOMINGUES  \nFrase que abre a fundamentação: “Entretanto, ao julgar o Recurso Extraordinário nº 635.659, o C. Supremo Tribunal Federal declarou a inconstitucionalidade, sem redução de texto, do art. 28 da Lei nº 11.343/2006”  \nFrase que abre o dispositivo: “Posto isso, JULGO EXTINTA A PUNIBILIDADE do autuado LUCAS SIMÕES DOMINGUES, nos termos do art. 107, III, do Código Penal, em razão da atipicidade penal da conduta.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO EXTINTA A PUNIBILIDADE do autuado LUCAS SIMÕES DOMINGUES, nos termos do art. 107, III, do Código Penal, em razão da atipicidade penal da conduta.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo extingue a punibilidade por atipicidade, sem condenar por tráfico, absolver da imputação do art. 33 ou desclassificar para o art. 28.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não atribui à defesa pedido de desclassificação, uso próprio ou consumo pessoal; a decisão sobre posse para consumo não é apresentada como resposta a uma tese da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “foi encontrado com o autuado uma porção de maconha.”\nParte da sentença: relatório\nRaciocínio: A única droga mencionada como apreendida é maconha.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “uma porção de maconha.”\nParte da sentença: relatório\nRaciocínio: A sentença informa a existência de uma porção, mas não informa seu peso em gramas.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “uma porção de maconha.”\nParte da sentença: relatório\nRaciocínio: Cocaína e crack não estão entre as drogas apreendidas mencionadas, portanto a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “bem como por não haver qualquer indício de que a conduta não se subsuma à posse de maconha para consumo pessoal”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação não menciona, como circunstância concreta do caso, droga fracionada, dinheiro, petrechos, local de venda, denúncia ou investigação prévia.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “JULGO EXTINTA A PUNIBILIDADE do autuado LUCAS SIMÕES DOMINGUES, nos termos do art. 107, III, do Código Penal, em razão da atipicidade penal da conduta.”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não é condenação por tráfico nem desclassificação para o art. 28, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “foi encontrado com o autuado uma porção de maconha.”\nParte da sentença: relatório\nRaciocínio: A sentença relata que a droga foi encontrada com o autuado, mas não afirma que ele foi preso em flagrante ou conduzido preso.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência, maus antecedentes, primariedade ou bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Ressalta-se a Tese fixado pelo C. STF no Tema nº 506 (RE 635.659)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o Tema 506 e o RE 635.659.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se o réu estava preso ou respondia ao processo em liberdade.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO EXTINTA A PUNIBILIDADE do autuado LUCAS SIMÕES DOMINGUES”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não é condenação por tráfico, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO EXTINTA A PUNIBILIDADE do autuado LUCAS SIMÕES DOMINGUES”\nParte da sentença: dispositivo\nRaciocínio: Não há condenação por tráfico nem pena privativa de liberdade pelo art. 33; por isso, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Assis, data da assinatura digital.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data específica, apenas menciona a data da assinatura digital.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 9158,
+  "tokens_saida": 3286,
+  "custo_usd": 0.0027876000000000003
+ },
+ "erro": null,
+ "segundos": 22.4
+}

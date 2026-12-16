@@ -1,0 +1,42 @@
+{
+ "cd_doc": "FY0000C000000-136--153759363",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:28:00+00:00",
+ "texto_cortado": false,
+ "caracteres": 43813,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 4.1,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 81.0,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: FRANCISCO WESLEY DA COSTA MEDEIROS  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Diante do exposto, por esses fundamentos e mais o que dos autos consta, JULGO PROCEDENTE EM PARTE a presente ação penal e, em consequência, CONDENO o réu FRANCISCO WESLEY DA COSTA MEDEIROS, qualificado nos autos, como incurso nas sanções do artigo 33, \"caput\", c.c. o artigo 40, inciso III, ambos da Lei nº 11.343/06, às penas de 06 (seis) anos, 09 (nove) meses e 20 (vinte) dias de reclusão, em regime inicial FECHADO, e ao pagamento de 680 (seiscentos e oitenta) dias-multa, fixado o valor unitário no mínimo legal de 1/30 (um trigésimo) do salário mínimo vigente à época dos fatos.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENO o réu FRANCISCO WESLEY DA COSTA MEDEIROS, qualificado nos autos, como incurso nas sanções do artigo 33, \"caput\", c.c. o artigo 40, inciso III, ambos da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput. A incidência também do art. 40, inciso III, não altera esse desfecho.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “no mérito, pela absolvição por ausência de prova suficiente da traficância ou, subsidiariamente, pela desclassificação da conduta para o delito previsto no artigo 28 da Lei nº 11.343/06”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido subsidiário de desclassificação para o art. 28. Isso satisfaz o critério mesmo que o pedido não tenha sido acolhido.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “laudo de exame químico-toxicológico definitivo (fls. 115/118), que atestou resultado positivo para cocaína”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica cocaína. A sentença não identifica maconha, crack ou outra droga.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “resultado positivo para cocaína”\nParte da sentença: fundamentação\nRaciocínio: Maconha não está entre as drogas identificadas na pergunta 3, então a pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “resultado positivo para cocaína, com massa bruta de 32,66g e massa líquida de 4,10g”\nParte da sentença: fundamentação\nRaciocínio: O peso líquido indicado pelo laudo definitivo prevalece sobre o peso bruto. Como não há crack, o total é 4.10 gramas.\nResposta provisória: 4.10\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “o entorpecente estava fracionado em 60 (sessenta) porções individualizadas em microtubos plásticos do tipo \"Eppendorf\", prontas para a entrega a varejo, escondidas em um canto do quarto, sob uma coberta, em imóvel situado em local notoriamente utilizado como ponto de venda de drogas, e acompanhadas de numerário em notas trocadas (uma nota de R$ 50,00 e duas de R$ 10,00)”\nParte da sentença: fundamentação\nRaciocínio: O juiz menciona droga fracionada, dinheiro apreendido e imóvel situado em local notoriamente utilizado como ponto de venda. A fundamentação também registra denúncias anteriores sobre o local, anteriores à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “o próprio acusado admitiu, em juízo, a propriedade da substância apreendida em sua residência”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita admissão do réu em juízo quanto à propriedade da droga, que é prova independente dos depoimentos policiais. Portanto, a autoria não se resume a esses depoimentos.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Em audiência de custódia realizada em 04 de junho de 2026, a prisão em flagrante foi convertida em prisão preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença declara que houve prisão em flagrante e que ela foi convertida em preventiva.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O acusado é tecnicamente primário e não ostenta condenações definitivas que configurem maus antecedentes”\nParte da sentença: dosimetria\nRaciocínio: O juiz afirma expressamente que o réu é primário e não possui maus antecedentes. Pelo critério da pergunta, a resposta é negativa.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Nego ao réu o direito de recorrer em liberdade, pois presentes os requisitos dos artigos 312 e 313, inciso I, do Código de Processo Penal, para a manutenção da prisão preventiva.”\nParte da sentença: dispositivo\nRaciocínio: A sentença mantém expressamente a prisão preventiva e ainda determina a recomendação do sentenciado no estabelecimento prisional.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Inaplicável ao caso a causa especial de diminuição de pena prevista no artigo 33, § 4º, da Lei de Drogas.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e a afasta.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Assim, torno definitiva a pena em 06 (seis) anos, 09 (nove) meses e 20 (vinte) dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de seis anos e nove meses. Convertendo anos e meses, sem considerar os dias, são 81 meses.\nResposta provisória: 81\n\n14. Data da sentença\nTrecho: “Cerqueira Cesar, datada eletronicamente”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data de prolação, e não há data de audiência ou de assinatura digital indicada. As datas de outros atos processuais não são a data da sentença.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 4.10,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 81,\n  \"14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 18686,
+  "tokens_saida": 3531,
+  "custo_usd": 0.0041011
+ },
+ "erro": null,
+ "segundos": 21.7
+}

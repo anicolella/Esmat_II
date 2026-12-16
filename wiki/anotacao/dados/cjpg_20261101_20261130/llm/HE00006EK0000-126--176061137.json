@@ -1,0 +1,46 @@
+{
+ "cd_doc": "HE00006EK0000-126--176061137",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:28:10+00:00",
+ "texto_cortado": false,
+ "caracteres": 29457,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 83.75,
+  "5": 134.25,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-23"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: JOÃO PAULO SILVA DA CONCEIÇÃO  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a presente ação para ABSOLVER o réU JOÃO PAULO SILVA DA CONCEIÇÃO, com fundamento no artigo 386, VII, do Código de Processo Penal.”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a presente ação para ABSOLVER o réU JOÃO PAULO SILVA DA CONCEIÇÃO, com fundamento no artigo 386, VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu com fundamento no art. 386, VII, do CPP. Conforme a orientação, esse desfecho corresponde à absolvição da imputação de tráfico.\nResposta provisória: Absolvição\n\n2. Pedido da defesa de desclassificação para o art. 28\nTrecho: “Subsidiariamente, pleiteou a desclassificação da conduta para o delito previsto no artigo 28 da Lei nº 11.343/2006.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa, em caráter subsidiário, o pedido de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Drogas apreendidas\nTrecho: “52 (cinquenta e duas) pedras de crack, com peso total de 24,99g; 13 (treze) porções de maconha, com peso total de 83,75g; 72 (setenta e duas) porções de cocaína, com peso total de 109,26g, e 05 (cinco) porções de haxixe, com peso total de 20, 56g”\nParte da sentença: relatório\nRaciocínio: A sentença menciona crack, maconha e cocaína, além de haxixe, que se enquadra na opção “Outra”. Como a apreensão não é separada por réu, considera-se o total informado.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Gramas de maconha\nTrecho: “13 (treze) porções de maconha, com peso total de 83,75g”\nParte da sentença: relatório\nRaciocínio: A sentença informa o peso total das porções de maconha. Convertendo a vírgula decimal para ponto, o peso é 83.75 gramas.\nResposta provisória: 83.75\n\n5. Gramas de cocaína e crack, somados\nTrecho: “52 (cinquenta e duas) pedras de crack, com peso total de 24,99g; [...] 72 (setenta e duas) porções de cocaína, com peso total de 109,26g”\nParte da sentença: relatório\nRaciocínio: Somo apenas os pesos de crack e cocaína informados: 24.99 + 109.26 = 134.25 gramas.\nResposta provisória: 134.25\n\n6. Indícios de comércio mencionados\nTrecho: “A quantidade e a variedade das substâncias apreendidas, bem como o fracionamento em porções individualizadas e a presença de dinheiro em espécie, constituem circunstâncias que apontam para a destinação mercantil do material.” Também: “em região conhecida por tráfico de drogas”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona porções individualizadas, dinheiro em espécie e região conhecida pelo tráfico, que correspondem aos critérios de droga fracionada, dinheiro apreendido e local conhecido de venda. Não menciona denúncia anônima, investigação prévia ou petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a presente ação para ABSOLVER o réU JOÃO PAULO SILVA DA CONCEIÇÃO”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico ou desclassificação para o art. 28. O desfecho foi absolvição.\nResposta provisória: não se aplica\n\n8. Prisão em flagrante\nTrecho: “O guarda municipal Rafael Alves dos Santos, guarda municipal, declarou que realizava patrulhamento pelo bairro Massaguaçu” e “com consequente prisão em flagrante delito”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente a prisão em flagrante delito; esse registro atende ao critério para resposta afirmativa.\nResposta provisória: Sim\n\n9. Reincidência ou maus antecedentes\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não apresenta dosimetria nem afirma reincidência, maus antecedentes, primariedade ou bons antecedentes. A referência testemunhal a outro processo por tráfico não constitui reconhecimento judicial desses fatores.\nResposta provisória: Não informado\n\n10. Menção ao Tema 506 do STF ou ao RE 635.659\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. Réu preso quando a sentença foi proferida\nTrecho: “Expeça-se Alvará de Soltura Clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A ordem de expedição de alvará de soltura é um dos sinais expressos previstos na orientação de que o réu estava preso antes da decisão sobre sua prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a presente ação para ABSOLVER o réU JOÃO PAULO SILVA DA CONCEIÇÃO”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico. O réu foi absolvido.\nResposta provisória: não se aplica\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a presente ação para ABSOLVER o réU JOÃO PAULO SILVA DA CONCEIÇÃO”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico. Como houve absolvição, não há pena definitiva pelo delito.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Caraguatatuba, 23 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de que a sentença tenha sido proferida em audiência; assim, aplica-se a data do fecho.\nResposta provisória: 23/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 83.75,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 134.25,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"23/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14408,
+  "tokens_saida": 3578,
+  "custo_usd": 0.00358985
+ },
+ "erro": null,
+ "segundos": 23.3
+}

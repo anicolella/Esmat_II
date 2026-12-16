@@ -1,0 +1,39 @@
+{
+ "cd_doc": "GS00075QB0000-604--159759451",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:24:55+00:00",
+ "texto_cortado": false,
+ "caracteres": 2054,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-17"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: PAULO RICARDO DE SOUZA SILVA  \nFrase que abre a fundamentação: “Trata-se de pedido de extinção da punibilidade da pena de multa formulado pelo Ministério Público, com base no disposto no art. 4º, I, da Resolução nº 1.229/2020-PGJ-CGMP, com redação alterada pela Resolução nº 1.511/2022-PGJ-CGMP.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO EXTINTA a PENA DE MULTA imposta a PAULO RICARDO DE SOUZA SILVA”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO EXTINTA a PENA DE MULTA imposta a PAULO RICARDO DE SOUZA SILVA”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo extingue a pena de multa, sem decidir o mérito da imputação de tráfico. A extinção da punibilidade sem desfecho sobre o crime se enquadra em “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A sentença relata pedido do Ministério Público sobre a pena de multa, mas não menciona pedido da defesa de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A sentença não informa quais drogas teriam sido apreendidas. Aplica-se apenas a opção “Não informado”.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A pergunta não se aplica porque maconha não consta entre as drogas informadas na pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A pergunta não se aplica porque cocaína ou crack não constam entre as drogas informadas na pergunta 3.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A fundamentação trata do pedido de extinção da pena de multa e não menciona indícios de comércio de drogas. Assim, aplica-se “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “JULGO EXTINTA a PENA DE MULTA imposta a PAULO RICARDO DE SOUZA SILVA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando o desfecho é condenação por tráfico ou desclassificação para o art. 28. O dispositivo não apresenta nenhum desses desfechos.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença registra comunicação de prisão em flagrante entre os documentos de origem do processo.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Tema Repetitivo 931 do Col. Superior Tribunal de Justiça”\nParte da sentença: fundamentação\nRaciocínio: A menção é ao Tema 931 do STJ, não ao Tema 506 do STF, ao RE 635.659 ou aos critérios indicados na orientação.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso”\nParte da sentença: relatório\nRaciocínio: A sentença identifica expressamente o réu como preso.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO EXTINTA a PENA DE MULTA imposta a PAULO RICARDO DE SOUZA SILVA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. O dispositivo trata apenas da extinção da pena de multa.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico, e esta sentença não apresenta condenação por esse crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sumaré, 17 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de sentença proferida em audiência; portanto, uso a data registrada no fecho.\nResposta provisória: 17/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"17/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8000,
+  "tokens_saida": 2721,
+  "custo_usd": 0.0023603499999999998
+ },
+ "erro": null,
+ "segundos": 18.4
+}

@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AX0001W230000-506--127052185",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:50:43+00:00",
+ "texto_cortado": false,
+ "caracteres": 9274,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 181.94,
+  "5": 6.57,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-23"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: PAULO CÉSAR SANTOS MARSOLA DE HOLANDA  \nFrase que abre a fundamentação: “Consigno inicialmente que o pedido de revogação da prisão preventiva formulado nos debates restou prejudicado em virtude da prolação desta sentença.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo improcedente o pedido da Justiça Pública para absolver Paulo César Santos Marsola de Holanda da imputação de ter violado o disposto no artigo 33, caput, da Lei nº 11.343/06, com fundamento no inciso VII do artigo 386 do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo improcedente o pedido da Justiça Pública para absolver Paulo César Santos Marsola de Holanda da imputação de ter violado o disposto no artigo 33, caput, da Lei nº 11.343/06, com fundamento no inciso VII do artigo 386 do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, requereu a desclassificação da conduta para aquela definida no art. 28, caput, da Lei de Drogas”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa, como pedido subsidiário, a desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “40,9 g de maconha [...] 75,08 g de maconha [...] 6,57 g de cocaína [...] 42,17 g de maconha [...] e 23,79 g de maconha”; “nos dezenove invólucros com a inscrição ICE (item 6) não foi identificada substância entorpecente”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença identifica maconha e cocaína entre as substâncias e menciona “ICE”, mas esclarece que nos invólucros com essa inscrição não foi identificada substância entorpecente. Considerando a orientação de prevalência do laudo, não marco “Outra”.\nResposta provisória: [\"Maconha\",\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “40,9 g de maconha [...] 75,08 g de maconha [...] 42,17 g de maconha [...] e 23,79 g de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença não informa a massa líquida dos laudos. Usando as quantidades de maconha descritas na sentença como massa bruta, a soma é 181.94 g.\nResposta provisória: 181.94\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “6,57 g de cocaína acondicionadas em 37 microtubos de plástico”\nParte da sentença: relatório\nRaciocínio: A sentença informa 6,57 g de cocaína e não menciona crack. Sem peso de laudo informado, uso a quantidade descrita na sentença.\nResposta provisória: 6.57\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O policial militar Igor Domingues Veronez depôs que a equipe realizava patrulhamento preventivo em local já conhecido pela prática recorrente de tráfico. Abordaram o indivíduo e, em busca pessoal, encontraram em seu bolso uma pequena porção de droga”; “localizaram um rádio HT”; “O policial militar Jhonny Wesley dos Santos Andrade depôs que [...] foram encontrados com ele dinheiro trocado”\nParte da sentença: fundamentação\nRaciocínio: Os depoimentos transcritos na fundamentação mencionam drogas em porções, dinheiro com o réu, rádio HT e local conhecido pelo tráfico. A sentença também afirma que não houve campana prévia, que não conta como investigação anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\",\"Dinheiro apreendido\",\"Balança ou outros petrechos\",\"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica quando o desfecho é condenação por tráfico ou desclassificação para o art. 28; o réu foi absolvido.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Consigno inicialmente que o pedido de revogação da prisão preventiva formulado nos debates restou prejudicado em virtude da prolação desta sentença.”; “Expeça-se alvará de soltura.”\nParte da sentença: fundamentação e dispositivo\nRaciocínio: A sentença registra prisão preventiva e determina alvará de soltura, indicando que o réu estava preso. Não informa expressamente que a prisão ocorreu em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve e não realiza dosimetria nem reconhece reincidência ou maus antecedentes. A referência a passagens da época em que o réu era menor não é reconhecimento judicial dessas circunstâncias.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhuma\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Consigno inicialmente que o pedido de revogação da prisão preventiva formulado nos debates restou prejudicado em virtude da prolação desta sentença.”; “Expeça-se alvará de soltura.”\nParte da sentença: fundamentação e dispositivo\nRaciocínio: O registro de pedido de revogação da prisão preventiva e a determinação de expedição de alvará de soltura indicam que o réu estava preso antes da decisão sobre sua prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; o desfecho foi absolvição.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; o dispositivo absolve o réu e não fixa pena.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Ribeirão Preto, 23 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data constante no fecho da sentença é 23 de novembro de 2026.\nResposta provisória: 23/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 181.94,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 6.57,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"23/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10191,
+  "tokens_saida": 4296,
+  "custo_usd": 0.003421725
+ },
+ "erro": null,
+ "segundos": 29.3
+}

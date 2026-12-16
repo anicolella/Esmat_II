@@ -1,0 +1,43 @@
+{
+ "cd_doc": "AI0000S0W0000-269--140827744",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:41:23+00:00",
+ "texto_cortado": false,
+ "caracteres": 22236,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 5.8,
+  "6": [
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Não",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-19"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: MATEUS HENRIQUE DE ALMEIDA GABRIEL DE SOUZA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Isto Posto, julgo parcialmente PROCEDENTE a pretensão punitiva desclassificar a imputação inicial e condenar o réu MATEUS HENRIQUE DE ALMEIDA GABRIEL DE SOUZA, devidamente qualificado nos autos, como incurso no art. 28, caput, da Lei nº 11.343/06, a pena de advertência sobre os efeitos da droga.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo parcialmente PROCEDENTE a pretensão punitiva desclassificar a imputação inicial e condenar o réu MATEUS HENRIQUE DE ALMEIDA GABRIEL DE SOUZA, devidamente qualificado nos autos, como incurso no art. 28, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica a imputação inicial e condena o réu pelo art. 28, não pelo art. 33.  \nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, caso se entenda comprovado o vínculo do acusado com as substâncias, o que se admite apenas por hipótese, impõe-se a desclassificação para o delito do artigo 28, caput, da Lei nº 11.343/06”\nParte da sentença: relatório\nRaciocínio: A defesa formulou expressamente pedido subsidiário de desclassificação para o art. 28.  \nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “drogas consistentes em 27 (vinte e sete) porções de ‘crack’, com massa líquida de 5,7g (cinco gramas e sete decigramas), e 01(uma) porção de cocaína, com massa líquida de 0,1g (um decigrama)”\nParte da sentença: relatório\nRaciocínio: A sentença identifica crack e cocaína entre as substâncias apreendidas e não menciona outras drogas.  \nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “drogas consistentes em 27 (vinte e sete) porções de ‘crack’ [...] e 01(uma) porção de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença não inclui maconha entre as drogas apreendidas; pela regra de aplicabilidade, esta pergunta não se aplica.  \nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “27 (vinte e sete) porções de ‘crack’, com massa líquida de 5,7g [...] e 01(uma) porção de cocaína, com massa líquida de 0,1g”\nParte da sentença: relatório\nRaciocínio: Crack e cocaína estão entre as drogas apreendidas; somando as massas líquidas informadas, 5,7 + 0,1 = 5,8 gramas.  \nResposta provisória: 5.8\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A testemunha Marcelo Augusto investigador ouvido como testemunha referida, disse que o local dos fatos é de intenso trafico, a busca se destinava ao encontro de entorpecente e arma. Houve campana”\nParte da sentença: fundamentação\nRaciocínio: O depoimento transcrito pelo juiz menciona local de intenso tráfico e campana anterior à busca, que indicam local conhecido de venda e investigação prévia.  \nResposta provisória: [\"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A testemunha Ricardo Taro Kadota, policial civil, em Juízo [...] Segundo o investigador Marcelo o réu praticava o tráfico de entorpecentes em frente a sua casa.”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui a autoria com base nos depoimentos policiais e não cita confissão, testemunha não policial ou prova técnica/documental independente de autoria. A referência à fala da genitora é relatada por um policial, não sendo depoimento independente dela.  \nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “quando do cumprimento de mandado de busca e apreensão, o réu não se encontrava no local, apenas sua genitora”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa que o réu não estava presente na busca, sem relatar prisão no momento da apreensão; conforme a orientação, essa situação indica que não houve prisão em flagrante.  \nResposta provisória: Não\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Observando a diretrizes gerais, traçadas no artigo 59 do Código Penal, e as específicas, previstas no artigo 42 da Lei 11.343/2006”\nParte da sentença: dosimetria\nRaciocínio: A dosimetria não reconhece reincidência nem maus antecedentes; a simples referência a diretrizes legais não equivale a esse reconhecimento.  \nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Apelo em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: A sentença concede apelo em liberdade, mas não informa se o réu estava preso ou respondia ao processo em liberdade antes da decisão sobre a prisão.  \nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “condenar o réu MATEUS HENRIQUE DE ALMEIDA GABRIEL DE SOUZA [...] como incurso no art. 28, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O desfecho foi a desclassificação para o art. 28, não uma condenação por tráfico; pela regra de aplicabilidade, esta pergunta não se aplica.  \nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “condenar o réu MATEUS HENRIQUE DE ALMEIDA GABRIEL DE SOUZA [...] como incurso no art. 28, caput, da Lei nº 11.343/06, a pena de advertência sobre os efeitos da droga.”\nParte da sentença: dispositivo\nRaciocínio: O réu não foi condenado por tráfico, e sim pelo art. 28; pela regra de aplicabilidade, esta pergunta não se aplica.  \nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Data da Audiência: 19/11/2026” e “Sentença publicada em audiência.”\nParte da sentença: dispositivo\nRaciocínio: Como a sentença foi proferida e publicada em audiência, aplica-se a data da audiência.  \nResposta provisória: 19/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 5.8,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"19/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13672,
+  "tokens_saida": 4777,
+  "custo_usd": 0.00409735
+ },
+ "erro": null,
+ "segundos": 31.9
+}

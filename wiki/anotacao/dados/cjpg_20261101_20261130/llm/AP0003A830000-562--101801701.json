@@ -1,0 +1,43 @@
+{
+ "cd_doc": "AP0003A830000-562--101801701",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:44:01+00:00",
+ "texto_cortado": false,
+ "caracteres": 7775,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 867.0,
+  "5": 444.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não informado",
+  "12": "Reconhecido",
+  "13": 30.0,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: RODRIGO AZEVEDO FERNANDES  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PARCIALMENTE PROCEDENTE pretensão punitiva estatal, condenando RODRIGO AZEVEDO FERNANDES às penas de 2 anos e 6 meses de reclusão e 250 dias-multa , por infração ao art. 33, caput e § 4º, da Lei n.º 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “condenando RODRIGO AZEVEDO FERNANDES às penas de 2 anos e 6 meses de reclusão e 250 dias-multa , por infração ao art. 33, caput e § 4º, da Lei n.º 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, ainda que com aplicação do § 4º.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa que houve defesa preliminar e memoriais, mas não registra pedido de desclassificação para o art. 28 nem resposta do juiz a essa tese. A alegação do réu no interrogatório não equivale a pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “resta incontroverso que o acusado trazia consigo 105 g de crack, 339 g de cocaína e 867 g de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui expressamente ao réu crack, cocaína e maconha. Os frascos de lança-perfume foram excluídos da atribuição ao réu, pois o juiz declarou que a prova não os vinculava a ele com certeza.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “867 g de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 867 g de maconha atribuídos ao réu.\nResposta provisória: 867\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “105 g de crack, 339 g de cocaína”\nParte da sentença: fundamentação\nRaciocínio: Somam-se os 105 g de crack e os 339 g de cocaína atribuídos ao réu: 444 g.\nResposta provisória: 444\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “localidade conhecida pelo tráfico de drogas”; “o modo de armazenamento dos invólucros”; “a apreensão de rádio comunicador”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona local conhecido pelo tráfico, armazenamento em invólucros e rádio comunicador. Esses trechos correspondem, respectivamente, a local conhecido de venda, droga fracionada ou embalada e balança ou outros petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “As imagens das câmeras corporais não registraram a fuga e perseguição do acusado, mas somente o momento em que a sacola por ele dispensada foi recuperada pelos policiais militares.”\nParte da sentença: fundamentação\nRaciocínio: A sentença não cita confissão, testemunha não policial ou prova técnica/documental que atribua independentemente a droga ao réu. As imagens mostram apenas a recuperação da sacola, não a fuga ou o ato de dispensá-la; assim, a atribuição da sacola ao réu se apoia nos depoimentos policiais.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “No auto de prisão em flagrante, Rodrigo Azevedo Fernandes utilizou-se da prerrogativa constitucional ao silêncio”\nParte da sentença: fundamentação\nRaciocínio: A menção expressa ao auto de prisão em flagrante satisfaz o critério para registrar que houve prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “presentes os requisitos dispostos no § 4º do art. 33 da Lei nº 11.343/06”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece os requisitos do § 4º e aplica o redutor. Pela orientação da pergunta, o reconhecimento do § 4º permite responder “Não” a reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “facultado o recurso em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: A sentença apenas faculta o recurso em liberdade, sem informar se o réu estava preso ou respondia solto antes da decisão sobre a prisão. Conforme a orientação, essa menção isolada não determina a situação prisional anterior.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “as penas são diminuídas de metade”; “por infração ao art. 33, caput e § 4º”\nParte da sentença: dosimetria e dispositivo\nRaciocínio: A dosimetria aplica a diminuição de metade e o dispositivo condena também pelo § 4º do art. 33.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “condenando RODRIGO AZEVEDO FERNANDES às penas de 2 anos e 6 meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena aplicada é de 2 anos e 6 meses, que correspondem a 30 meses.\nResposta provisória: 30\n\n14. Data da sentença\nTrecho: “Santos, 10 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença traz a data no fecho; convertida para o formato DD/MM/AAAA, é 10/11/2026.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)? [valores permitidos: Condenação por tráfico, Desclassificação para o art. 28, Absolvição, Outro]\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Maconha, Cocaína, Crack, Outra, Não informado]\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 867,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 444,\n  \"6. 6. Que indícios de comércio a sentença menciona? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Droga fracionada ou embalada, Dinheiro apreendido, Balança ou outros petrechos, Local conhecido de venda, Denúncia anônima ou investigação prévia, Nenhum mencionado]\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante? [valores permitidos: Sim, Não, Não informado]\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes? [valores permitidos: Sim, Não, Não informado]\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida? [valores permitidos: Sim, Não, Não informado]\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)? [valores permitidos: Reconhecido, Afastado, Não discutido]\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 30,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9800,
+  "tokens_saida": 3093,
+  "custo_usd": 0.00277135
+ },
+ "erro": null,
+ "segundos": 18.2
+}

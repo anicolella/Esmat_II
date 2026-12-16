@@ -1,0 +1,48 @@
+{
+ "cd_doc": "CM0000RSD0000-50--79735848",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:04:56+00:00",
+ "texto_cortado": false,
+ "caracteres": 8526,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 127.0,
+  "5": 33.4,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-05"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: LUIS KAYKY TEIXEIRA SANTOS  \nFrase que abre a fundamentação: “DECIDO. A presente ação penal é improcedente.”  \nFrase que abre o dispositivo: “ISTO POSTO, e por tudo mais que dos autos consta, julgo improcedente a presente ação penal, para absolver LUIS KAYKY TEIXEIRA SANTOS, GUILHERME RIBEIRO CARVALHO DA SILVA e RAFAEL CRISTHIAN MOREIRA DA SILVA, das penas do artigo 33, caput, c.c. artigo 40, VI da Lei n°11.343/06, com fundamento no artigo 386, inciso VII do Código de Processo Penal.”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)  \nTrecho: “julgo improcedente a presente ação penal, para absolver LUIS KAYKY TEIXEIRA SANTOS, GUILHERME RIBEIRO CARVALHO DA SILVA e RAFAEL CRISTHIAN MOREIRA DA SILVA, das penas do artigo 33, caput, c.c. artigo 40, VI da Lei n°11.343/06, com fundamento no artigo 386, inciso VII do Código de Processo Penal.”  \nParte da sentença: dispositivo  \nRaciocínio: O dispositivo absolve o réu selecionado da imputação do art. 33, com fundamento no art. 386, VII, do CPP.  \nResposta provisória: Absolvição\n\n2. Pedido da defesa de desclassificação para o art. 28  \nTrecho: “Subsidiariamente, pugnaram pelo reconhecimento do tráfico privilegiado, pena no mínimo, regime mais brando e direito de recurso em liberdade.”  \nParte da sentença: relatório  \nRaciocínio: A sentença registra pedidos subsidiários de tráfico privilegiado, pena mínima, regime mais brando e recurso em liberdade, mas não de desclassificação para o art. 28 ou uso pessoal.  \nResposta provisória: Não\n\n3. Drogas apreendidas  \nTrecho: “o laudo químico toxicológico de fls. 228/235, atestou que as substâncias apreendidas eram positivas para tetrahidrocannabinol e cocaína.”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença também identifica as substâncias como maconha, cocaína, crack e haxixe; este último se enquadra em “Outra”.  \nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?  \nTrecho: “81 porções de maconha, contendo tetrahidrocannabinol, com peso líquido de 127g”  \nParte da sentença: relatório  \nRaciocínio: A sentença informa o peso líquido da maconha como 127 g; não há peso diverso indicado no laudo transcrito.  \nResposta provisória: 127\n\n5. Quantos gramas de cocaína e crack, somados?  \nTrecho: “47 porções de cocaína, com peso líquido de 19g, 36 porções de cocaína na forma de ‘crack’, com peso líquido de 14.4g”  \nParte da sentença: relatório  \nRaciocínio: Somam-se os pesos informados para cocaína e crack: 19 + 14.4 = 33.4 g.  \nResposta provisória: 33.4\n\n6. Indícios de comércio mencionados  \nTrecho: “o local contém diversas denúncias de tráfico”; “foram encontradas substâncias ilícitas, dinheiro e anotações em poder do adolescente”; “os acusados estavam em local conhecido pela prática do tráfico de entorpecentes”; “81 porções de maconha”  \nParte da sentença: fundamentação  \nRaciocínio: A fundamentação menciona drogas em porções, anotações do tráfico, local conhecido pelo tráfico e denúncias existentes no local. O dinheiro é atribuído ao adolescente, não ao réu selecionado.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?  \nTrecho: “as imagens captadas pelas câmeras corporais dos policiais (bodycams) registram apenas o momento posterior à abordagem, quando os denunciados e os adolescentes já se encontravam detidos, não havendo qualquer registro que demonstre a efetiva participação dos acusados na comercialização de drogas.”  \nParte da sentença: fundamentação  \nRaciocínio: Embora a sentença mencione as imagens, afirma expressamente que elas não demonstram participação dos acusados; não cita outra prova independente que atribua a droga ao réu selecionado.  \nResposta provisória: Sim\n\n8. Houve prisão em flagrante?  \nTrecho: “Os policiais chegaram, encontraram os entorpecentes e prenderam a gente.”  \nParte da sentença: fundamentação  \nRaciocínio: O relato reproduzido na sentença afirma que os envolvidos foram presos no momento da abordagem.  \nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?  \nTrecho: nenhum trecho encontrado  \nParte da sentença: dosimetria  \nRaciocínio: A sentença absolve o réu e não discute reincidência nem maus antecedentes quanto a ele.  \nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?  \nTrecho: nenhum trecho encontrado  \nParte da sentença: fundamentação  \nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?  \nTrecho: “Réu Preso”; “Determino a revogação das cautelares inclusive junto ao BNMP.”  \nParte da sentença: dispositivo  \nRaciocínio: A identificação do processo registra o réu como preso, e o dispositivo determina a revogação das cautelares.  \nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?  \nTrecho: “julgo improcedente a presente ação penal, para absolver LUIS KAYKY TEIXEIRA SANTOS”  \nParte da sentença: dispositivo  \nRaciocínio: Como o desfecho é absolvição, a pergunta sobre o reconhecimento ou afastamento do tráfico privilegiado não se aplica.  \nResposta provisória: não se aplica\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses  \nTrecho: “julgo improcedente a presente ação penal, para absolver LUIS KAYKY TEIXEIRA SANTOS”  \nParte da sentença: dispositivo  \nRaciocínio: Como não houve condenação por tráfico, não há pena definitiva pelo art. 33 a informar.  \nResposta provisória: não se aplica\n\n14. Data da sentença  \nTrecho: “São Paulo, 05 de novembro de 2026.”  \nParte da sentença: dispositivo  \nRaciocínio: A data indicada no fecho da sentença é 05 de novembro de 2026.  \nResposta provisória: 05/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 127,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 33.4,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"05/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10051,
+  "tokens_saida": 4658,
+  "custo_usd": 0.003585225
+ },
+ "erro": null,
+ "segundos": 34.0
+}

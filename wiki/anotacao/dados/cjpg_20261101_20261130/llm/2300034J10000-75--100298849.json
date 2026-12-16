@@ -1,0 +1,40 @@
+{
+ "cd_doc": "2300034J10000-75--100298849",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:32:21+00:00",
+ "texto_cortado": false,
+ "caracteres": 11983,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Dinheiro apreendido",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: RICARDO BATISTA RIBEIRO  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante ao exposto, JULGO PROCEDENTE a pretensão punitiva estatal para CONDENAR RICARDO BATISTA RIBEIRO, qualificado nos autos, como incurso nas sanções do artigo 12 da Lei nº 10.826/03, à pena de 01 (um) ano e 04 (quatro) meses de detenção em regime inicial aberto, e pagamento de 13 (treze) dias-multa, fixados no valor mínimo legal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR RICARDO BATISTA RIBEIRO, qualificado nos autos, como incurso nas sanções do artigo 12 da Lei nº 10.826/03”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 12 da Lei 10.826/03, não pelo art. 33, nem desclassifica a imputação para o art. 28. Portanto, o desfecho quanto ao tráfico é outro.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “a defesa requereu a absolvição do réu.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, mas não pedido de desclassificação para o art. 28 ou uso próprio pela defesa. A declaração do réu sobre consumo pessoal não equivale a pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Também foi localizada uma porção de maconha, que o acusado declarou ser destinada ao seu consumo pessoal.”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica expressamente maconha entre as substâncias apreendidas e não menciona outra droga.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Também foi localizada uma porção de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a existência de uma porção, mas não informa seu peso em gramas. A quantidade de gramas fica em branco.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Também foi localizada uma porção de maconha”\nParte da sentença: fundamentação\nRaciocínio: A única droga mencionada é maconha; cocaína ou crack não estão entre as drogas da pergunta 3.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Encontraram ainda 5 mil reais, que seria da mãe de dezesseis” / “no dia dos fatos cumpriam uma série de mandados de busca referentes ao tráfico de drogas.”\nParte da sentença: fundamentação\nRaciocínio: O depoimento policial transcrito na fundamentação menciona dinheiro apreendido e mandados de busca referentes a investigações de tráfico, anteriores à abordagem. Não há menção a droga fracionada, petrechos ou local conhecido de venda.\nResposta provisória: [\"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “CONDENAR RICARDO BATISTA RIBEIRO, qualificado nos autos, como incurso nas sanções do artigo 12 da Lei nº 10.826/03”\nParte da sentença: dispositivo\nRaciocínio: O réu não foi condenado por tráfico nem teve o caso desclassificado para o art. 28. A pergunta não se aplica ao desfecho da pergunta 1.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença relata cumprimento de mandado de busca e apreensão, mas não afirma que o réu foi preso em flagrante, autuado ou conduzido preso. Como também não afirma expressamente que não houve prisão, a informação não foi dada.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “os antecedentes do réu são desfavoráveis, uma vez que ostenta condenação definitiva pela prática do crime previsto no artigo 157, § 2º, inciso I, c.c. artigo 14, inciso II, ambos do Código Penal”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente antecedentes desfavoráveis com base em condenação definitiva. Isso atende ao critério de maus antecedentes.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Faculto o recurso em liberdade, ante o regime de pena aplicado.”\nParte da sentença: dispositivo\nRaciocínio: A sentença permite recurso em liberdade, mas não informa que o réu estivesse preso ou que tenha sido solto, nem traz outro sinal previsto para determinar sua situação prisional anterior à decisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “CONDENAR RICARDO BATISTA RIBEIRO, qualificado nos autos, como incurso nas sanções do artigo 12 da Lei nº 10.826/03”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico; assim, a análise do § 4º não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de 01 (um) ano e 04 (quatro) meses de detenção”\nParte da sentença: dispositivo\nRaciocínio: A pena informada é pelo crime do art. 12 da Lei 10.826/03, e não por tráfico. Como não houve condenação por tráfico, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Bertioga, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que foi publicada em audiência e traz a data de 11 de novembro de 2026 no fecho. Não há outra data de audiência indicada.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10865,
+  "tokens_saida": 3014,
+  "custo_usd": 0.002864975
+ },
+ "erro": null,
+ "segundos": 20.8
+}

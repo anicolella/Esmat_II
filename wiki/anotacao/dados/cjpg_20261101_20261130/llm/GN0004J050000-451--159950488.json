@@ -1,0 +1,46 @@
+{
+ "cd_doc": "GN0004J050000-451--159950488",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:23:50+00:00",
+ "texto_cortado": false,
+ "caracteres": 50362,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Crack"
+  ],
+  "4": 758.0,
+  "5": 24.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-24"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: LUIS FERNANDO BATISTA LOPES  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Diante do exposto, JULGO PARCIALMENTE PROCEDENTE a ação penal”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER LUIS FERNANDO BATISTA LOPES, qualificado nos autos, da imputação que lhe é feita, pela prática dos crimes previstos no artigo 33, caput, da Lei nº 11.343/06 e no artigo 16, parágrafo único, inciso IV, da Lei nº 10.826/03”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente Luis da imputação do art. 33.  \nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa que a defesa de Luis se manifestou em debates, mas não especifica pedido de desclassificação para o art. 28. A versão do réu sobre os fatos não equivale a um pedido da defesa.  \nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “tinham em depósito [...] 01 invólucro plástico compactado na forma de tijolo contendo Cannabis sativa L., maconha, com peso líquido de 758g, e 52 invólucros plásticos contendo crack, substância derivada da cocaína, com peso líquido de 24g”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica maconha e crack entre as substâncias apreendidas. A referência à cocaína descreve o crack como substância derivada, não uma droga adicional.  \nResposta provisória: [\"Maconha\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “maconha, com peso líquido de 758g”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa o peso líquido da maconha em gramas.  \nResposta provisória: 758\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “52 invólucros plásticos contendo crack, substância derivada da cocaína, com peso líquido de 24g”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 24 gramas de crack; não há quantidade adicional de cocaína em pó a somar.  \nResposta provisória: 24\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “havia denúncia anônima detalhada, que informava que havia dois indivíduos em uma residência fracionando entorpecentes para a comercialização”; “a quantidade de entorpecente e seu formato de embalagem: 01 invólucro plástico compactado na forma de tijolo [...] e 52 invólucros plásticos contendo crack”; “também foram apreendidas anotações características do comércio ilegal [...] embalagens plásticas e balança”; “Também havia dinheiro trocado”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona droga em invólucros, dinheiro apreendido, balança e outros petrechos, além de denúncia anônima anterior à abordagem.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “a única coisa que liga Luís com a droga é o fato de ele ter sido localizado no interior da residência e o fato de que a denúncia descrevia duas pessoas”\nParte da sentença: fundamentação\nRaciocínio: A sentença não cita confissão de Luis, testemunha não policial ou prova técnica/documental independente que o vincule à droga. A própria fundamentação considera insuficientes sua presença na casa e a denúncia para provar o envolvimento.  \nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Diante dos fatos, Leonardo e Luis foram presos em flagrante e encaminhados à delegacia”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que Luis foi preso em flagrante.  \nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A menção a primariedade e antecedentes refere-se a Leonardo, não a Luis, que foi absolvido. Não há afirmação sobre reincidência ou maus antecedentes de Luis.  \nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O recebimento da denúncia foi mantido, revogando a prisão cautelar dos réus”\nParte da sentença: relatório\nRaciocínio: A sentença registra que a prisão cautelar de Luis foi revogada antes do julgamento.  \nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER LUIS FERNANDO BATISTA LOPES [...] da imputação que lhe é feita, pela prática dos crimes previstos no artigo 33, caput”\nParte da sentença: dispositivo\nRaciocínio: Luis foi absolvido da imputação de tráfico; portanto, a pergunta sobre o reconhecimento ou afastamento do § 4º não se aplica a ele.  \nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER LUIS FERNANDO BATISTA LOPES [...] da imputação que lhe é feita, pela prática dos crimes previstos no artigo 33, caput”\nParte da sentença: dispositivo\nRaciocínio: Como Luis foi absolvido do tráfico, não há pena definitiva pelo art. 33 a informar.  \nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 24 de novembro de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; aplica-se a data da audiência, indicada no início do termo.  \nResposta provisória: 24/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 758,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 24,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"24/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 20644,
+  "tokens_saida": 4127,
+  "custo_usd": 0.00464385
+ },
+ "erro": null,
+ "segundos": 26.4
+}

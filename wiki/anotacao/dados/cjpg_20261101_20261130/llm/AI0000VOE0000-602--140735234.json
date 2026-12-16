@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AI0000VOE0000-602--140735234",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:42:17+00:00",
+ "texto_cortado": false,
+ "caracteres": 8021,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 273.69,
+  "5": 57.54,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: HIAGO ALBERTO DE JESUS  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a ação penal e condeno HIAGO ALBERTO DE JESUS, RG 59889891/SP, às penas de 05(cinco) anos de reclusão, no regime inicial fechado, e ao pagamento de 500(quinhentos) dias-multa, de menor valor, como incurso no artigo 33, caput, da Lei 11.343/06.”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)  \nTrecho: “JULGO PROCEDENTE a ação penal e condeno HIAGO ALBERTO DE JESUS [...] como incurso no artigo 33, caput, da Lei 11.343/06.”  \nParte da sentença: dispositivo  \nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput.  \nResposta provisória: Condenação por tráfico\n\n2. Pedido da defesa de desclassificação para o art. 28  \nTrecho: “o Dr. Defensor postulou, preliminarmente, pela nulidade da abordagem e, no mérito, pela absolvição do réu por insuficiência de provas e, subsidiariamente, requereu a aplicação do §4º do art. 33 da Lei 11.343/06, fixação da pena no mínimo legal, regime aberto e pena substitutiva.”  \nParte da sentença: relatório  \nRaciocínio: A defesa pediu absolvição e, subsidiariamente, o § 4º e outras consequências penais, mas não pediu desclassificação para o art. 28.  \nResposta provisória: Não\n\n3. Drogas apreendidas  \nTrecho: “A) 86 (oitenta e seis) invólucros plásticos [...] identificado como cocaína, na forma de crack, com massa líquida de 22,58g [...]; B) 191 (cento e noventa e um) invólucros plásticos [...] identificado como cocaína, com massa líquida de 34,96g [...]; C) 112 (cento e doze) invólucros plásticos [...] contendo o princípio ativo Tetrahidrocannabinol (THC), droga vulgarmente conhecida como maconha, com massa líquida de 273,69g [...]; D) 32 (trinta e dois) invólucros plásticos [...] contendo o princípio ativo Tetrahidrocannabinol (THC), droga vulgarmente conhecida como ice, com massa líquida de 18,51g [...]; e E) 24 (vinte e quatro) invólucros plásticos [...] acondicionando MDA (TENANFETAMINA), com massa líquida de 20,64g.”  \nParte da sentença: relatório  \nRaciocínio: A sentença identifica cocaína, crack e maconha, além de ice e MDA, que se enquadram em “Outra”.  \nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?  \nTrecho: “droga vulgarmente conhecida como maconha, com massa líquida de 273,69g”  \nParte da sentença: relatório  \nRaciocínio: A massa líquida informada para a maconha é 273,69 gramas; ice não é somado, pois é extrato de maconha.  \nResposta provisória: 273.69\n\n5. Quantos gramas de cocaína e crack, somados?  \nTrecho: “identificado como cocaína, na forma de crack, com massa líquida de 22,58g”; “identificado como cocaína, com massa líquida de 34,96g”  \nParte da sentença: relatório  \nRaciocínio: Somando as massas líquidas de crack e cocaína: 22,58 + 34,96 = 57,54 gramas.  \nResposta provisória: 57.54\n\n6. Indícios de comércio mencionados  \nTrecho: “em local alvo de diversas reclamações acerca da prática de tráfico de entorpecentes”; “na sacola que manuseava foram localizadas mais de 400 porções de entorpecentes [...] além de aproximadamente R$ 300,80 em dinheiro.”  \nParte da sentença: fundamentação  \nRaciocínio: A fundamentação menciona porções individualizadas, dinheiro apreendido, reclamações anteriores e local associado à venda de drogas.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?  \nTrecho: “Os guardas civis municipais João Vitor Bonilha Leit e Guilherme Lima dos Passos, hoje ouvidos, disseram que [...] visualizaram dois indivíduos”; “O réu, ao ser interrogado em Juízo, negou a imputação.”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença atribui a autoria aos relatos dos guardas; não menciona confissão, testemunha não policial ou prova técnica/documental de autoria. A apreensão e os laudos são provas de materialidade, não de autoria independente.  \nResposta provisória: Sim\n\n8. Houve prisão em flagrante?  \nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante”  \nParte da sentença: relatório  \nRaciocínio: A sentença registra expressamente comunicação de prisão em flagrante entre os documentos de origem.  \nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?  \nTrecho: “observo que o acusado é primário”  \nParte da sentença: dosimetria  \nRaciocínio: A sentença afirma que o réu é primário, critério que conduz à resposta negativa segundo a orientação.  \nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?  \nTrecho: nenhum trecho encontrado  \nParte da sentença: fundamentação  \nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, os critérios de quantidade ou o julgamento do STF sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?  \nTrecho: “Preso preventivamente, merece ser mantida a custódia cautelar”; “Recomende-se o réu na prisão em que se encontra.”  \nParte da sentença: dosimetria e dispositivo  \nRaciocínio: A sentença informa que o réu estava preso preventivamente e determina sua permanência na prisão.  \nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?  \nTrecho: “Não é o caso de aplicação do parágrafo 4º, do artigo 33.”  \nParte da sentença: dosimetria  \nRaciocínio: A sentença examina expressamente o § 4º e nega sua aplicação.  \nResposta provisória: Afastado\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses  \nTrecho: “às penas de 05(cinco) anos de reclusão, no regime inicial fechado [...] como incurso no artigo 33, caput, da Lei 11.343/06.”  \nParte da sentença: dispositivo  \nRaciocínio: A pena final pelo tráfico é de cinco anos; convertida em meses, corresponde a 60 meses.  \nResposta provisória: 60\n\n14. Data da sentença  \nTrecho: “Data da Audiência: 10/11/2026 às 14:30h”  \nParte da sentença: relatório  \nRaciocínio: A sentença foi proferida em audiência; aplica-se a data da audiência.  \nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 273.69,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 57.54,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10152,
+  "tokens_saida": 3108,
+  "custo_usd": 0.00282285
+ },
+ "erro": null,
+ "segundos": 20.3
+}

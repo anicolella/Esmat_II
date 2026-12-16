@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CE00004M50000-318--124545223",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:59:39+00:00",
+ "texto_cortado": false,
+ "caracteres": 28420,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 5.0,
+  "5": 206.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-05"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: YURI SANTOS LIMA  \nFrase que abre a fundamentação: “Não há questões prejudiciais ou preliminares pendentes.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva Estatal contida na denúncia para CONDENAR YURI SANTOS LIMA...”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva Estatal contida na denúncia para CONDENAR YURI SANTOS LIMA [...] como incurso no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por sua vez, pugnou pela absolvição por insuficiência probatória ou, subsidiariamente, pela desclassificação da conduta para a figura do artigo 28 da Lei nº 11.343/06.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “foram encontradas 206 gramas de cocaína a granel [...] bem como 05 gramas de maconha”\nParte da sentença: fundamentação\nRaciocínio: O trecho identifica cocaína e maconha entre as drogas apreendidas; não há menção a crack ou outra droga.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “além da presença de THC, composto químico da planta cannabis, a maconha, preservados 05 gramas em papéis de alumínio.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 05 gramas de maconha; não há peso diferente indicado em laudo definitivo.\nResposta provisória: 5\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “o auto de constatação provisória [...] identificou resultado positivo para a presença de cocaína no material analisado, massa bruta de cerca de 206 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 206 gramas de cocaína e não menciona crack; portanto, a soma é 206 gramas.\nResposta provisória: 206\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram encontradas 206 gramas de cocaína a granel [...] bem como 05 gramas de maconha”; “grande quantidade de eppendorfs vazios (cerca de 12.000, doze mil) [...] além de uma balança de precisão”; “Em juízo disse receberam informações sobre o Yuri estar utilizando o imóvel para armazenar e distribuir drogas no bairro.”\nParte da sentença: fundamentação\nRaciocínio: As porções de maconha indicam droga fracionada; os eppendorfs e a balança são petrechos; e as informações anteriores à busca indicam investigação prévia. A sentença não afirma que o local era ponto de venda conhecido nem menciona dinheiro apreendido.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Em seu interrogatório judicial disse que estava passando por dificuldades, e estava guardando drogas para um amigo por estar devendo para ele.”; “YURI SANTOS LIMA admitiu, conscientemente, que aceitou guardar as drogas para terceiro”\nParte da sentença: fundamentação\nRaciocínio: A sentença reconhece a admissão judicial do réu de que guardava as drogas, que constitui prova independente dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “foi dada voz de prisão em flagrante ao acusado.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que o réu recebeu voz de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Na segunda fase da dosimetria, presente a agravante da reincidência específica”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece expressamente reincidência específica, o que basta para a resposta afirmativa.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Encontrando-se o réu preso no curso do processo, não se justifica sua soltura agora que condenado [...] mantenho a prisão preventiva do réu”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que o réu estava preso no curso do processo e mantém a prisão preventiva.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “de rigor o afastamento da causa especial de diminuição prevista no § 4° do artigo 33 da Lei n° 11.343/2006”; “inaplicável, no caso em exame, a causa especial de diminuição de pena prevista pelo art. 33, § 4º”\nParte da sentença: fundamentação e dosimetria\nRaciocínio: A sentença examina expressamente a causa de diminuição do § 4º e a afasta.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “CONDENAR YURI SANTOS LIMA [...] à pena privativa de liberdade de 05 (cinco) anos de reclusão”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo fixa a pena em cinco anos, equivalentes a 60 meses. Embora a dosimetria indique 5 anos e 10 meses como pena definitiva, prevalece o dispositivo conforme a regra de hierarquia da sentença.\nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “Sentença proferida em audiência [...] Leme, 05 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que foi proferida em audiência; a data indicada no fecho é 05 de novembro de 2026.\nResposta provisória: 05/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 5,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 206,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. 14. Data da sentença\": \"05/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14783,
+  "tokens_saida": 3332,
+  "custo_usd": 0.003513725
+ },
+ "erro": null,
+ "segundos": 20.3
+}

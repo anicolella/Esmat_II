@@ -1,0 +1,44 @@
+{
+ "cd_doc": "FG0001INV0000-40--60302689",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:27:21+00:00",
+ "texto_cortado": false,
+ "caracteres": 75277,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 222.74,
+  "5": 88.72,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-26"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JHONATA BARBOSA DE SOUZA  \nFrase que abre a fundamentação: “A ação penal tramitou com estrita observância das garantias constitucionais do contraditório, da ampla defesa e do devido processo legal, e as preliminares arguidas pelas Defesas não comportam acolhimento.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva estatal deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “a) CONDENAR JHONATA BARBOSA DE SOUZA, qualificado nos autos, como incurso no artigo 33, caput, e no artigo 35, caput, c.c. o artigo 40, inciso VI, ambos da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput. Conforme o critério, isso corresponde a condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Requereu o acolhimento da preliminar de nulidade e, no mérito, a absolvição por insuficiência de provas.” / “No mérito, pediu a desclassificação para o art. 28 da Lei nº 11.343/2006.” \nParte da sentença: relatório\nRaciocínio: O pedido de desclassificação para o art. 28 é atribuído à defesa de Willian, não à defesa de Jhonata. Para Jhonata, a sentença registra pedido de nulidade e absolvição, sem pedido de desclassificação.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “foram arrecadados 222,74 g de maconha (divididos em 51 porções zip-lock e 8 porções em formato de tijolo), 79,80 g de crack (duas pedras grandes), 20,64 g de haxixe (dry), 8,92 g de cocaína acondicionados em 31 microtubos do tipo eppendorf, e 1,32 g de comprimidos de tenanfetamina (MDA)”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui a Jhonata o controle das drogas guardadas no imóvel de Luis Fernando. A lista inclui maconha, cocaína, crack e outras drogas abrangidas pela opção “Outra”.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “foram arrecadados 222,74 g de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 222,74 g de maconha no imóvel em que Jhonata mantinha drogas sob guarda de terceiro. Não há peso de maconha mais específico para essa apreensão na dosimetria.\nResposta provisória: 222.74\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “79,80 g de crack (duas pedras grandes) [...] 8,92 g de cocaína acondicionados em 31 microtubos”\nParte da sentença: fundamentação\nRaciocínio: Somam-se os pesos informados de crack e cocaína: 79,80 + 8,92 = 88,72 gramas.\nResposta provisória: 88.72\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram arrecadados 222,74 g de maconha (divididos em 51 porções zip-lock e 8 porções em formato de tijolo) [...] 8,92 g de cocaína acondicionados em 31 microtubos do tipo eppendorf, e 1,32 g de comprimidos de tenanfetamina (MDA), além de balança de precisão”; “O imóvel já era indicado como local de depósito de Jhonata ao menos desde o início de junho de 2026”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas fracionadas ou embaladas, balança de precisão e investigação prévia sobre o imóvel como local de depósito. Não atribui dinheiro apreendido a Jhonata nem identifica esse imóvel como local de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “As mensagens e áudios extraídos com autorização judicial do aparelho de Bruno Pereira de Jesus revelam que Jhonata se valia de terceiros para guardar seus entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita prova documental independente dos depoimentos policiais: mensagens e áudios extraídos de aparelho celular. Pelo critério, a autoria não se resume à palavra policial.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Houve audiência de custódia (fls. 207/210), sendo convertida a prisão em flagrante de Luis Fernando, Willian e Kauan Henrique em prisão preventiva.” / “Jhonata foi localizado e preso em setembro, em Araraquara”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença identifica como presos em flagrante Luis Fernando, Willian e Kauan, mas apenas informa que Jhonata foi localizado e preso posteriormente, sem dizer se essa prisão foi em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O sentenciado não registra maus antecedentes.”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que Jhonata não registra maus antecedentes. Pelo critério, a resposta é Não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença toda\nRaciocínio: Não encontrei menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Mantenho a prisão preventiva dos acusados e nego-lhes o direito de recorrer em liberdade”\nParte da sentença: dispositivo\nRaciocínio: A sentença mantém a prisão preventiva de todos os acusados, o que indica que Jhonata estava preso quando foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Também não incide a causa de diminuição do artigo 33, § 4º, da Lei de Drogas, pois a condenação pelo crime de associação para o tráfico evidencia que o acusado se dedicava a atividades criminosas e integrava associação voltada ao tráfico”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente o § 4º e afasta a causa de diminuição para Jhonata.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Torno definitivas as penas em 05 anos e 10 meses de reclusão e 583 dias-multa para o delito de tráfico de drogas”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico, antes da soma com a associação, é de 5 anos e 10 meses. Convertida em meses: 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Americo Brasiliense, 26 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 26 de novembro de 2026; convertida para o formato solicitado, DD/MM/AAAA.\nResposta provisória: 26/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 222.74,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 88.72,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. 14. Data da sentença\": \"26/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 26803,
+  "tokens_saida": 3775,
+  "custo_usd": 0.005237725
+ },
+ "erro": null,
+ "segundos": 25.3
+}

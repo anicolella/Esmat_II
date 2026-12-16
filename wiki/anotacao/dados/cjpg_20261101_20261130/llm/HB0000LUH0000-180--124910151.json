@@ -1,0 +1,45 @@
+{
+ "cd_doc": "HB0000LUH0000-180--124910151",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:29:45+00:00",
+ "texto_cortado": false,
+ "caracteres": 36407,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Crack"
+  ],
+  "4": 0.01,
+  "5": 40.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-26"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: LUIZ FELLIPE MOREIRA MARTINS PEREIRA  \nFrase que abre a fundamentação: “A pretensão acusatória é improcedente.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia, para ABSOLVER LUIZ FELLIPE MOREIRA MARTINS PEREIRA, LAURA BIANCA MACHADO e RAYSSA RAFAELLI MOREIRA MARTINS PEREIRA de terem incorrido no art. 33, \"caput\", cc. art. 40, III, da Lei nº 11.343/06, com fundamento no art. 386, VII, do CPP.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER LUIZ FELLIPE MOREIRA MARTINS PEREIRA, LAURA BIANCA MACHADO e RAYSSA RAFAELLI MOREIRA MARTINS PEREIRA de terem incorrido no art. 33, \"caput\", cc. art. 40, III, da Lei nº 11.343/06, com fundamento no art. 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu selecionado da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa de LUIZ FELIPE fez os mesmos requerimentos, pleiteando ainda a desclassificação para a figura do art. 28 da Lei n. 11.343/06”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa do réu selecionado o pedido de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “guardavam e tinham em depósito, para fins de tráfico, 1 (uma) porção de matéria vegetal contendo a substância TETRAHIDROCANNABINOL, popularmente conhecida como maconha [...] 14 (quatorze) porções de material sólido particulado contendo a substância cocaína, droga popularmente conhecida como crack [...] e 1 (uma) porção maior de material sólido particulado contendo a substância cocaína, droga popularmente conhecida como crack”\nParte da sentença: relatório\nRaciocínio: A apreensão total atribuída em conjunto inclui maconha e crack. A sentença identifica a cocaína apreendida como crack, sem descrever cocaína em pó como uma droga distinta.\nResposta provisória: [\"Maconha\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “1 (uma) porção de matéria vegetal contendo a substância TETRAHIDROCANNABINOL, popularmente conhecida como maconha, com massa bruta de 0,01 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa massa bruta de 0,01 gramas; não apresenta massa líquida do laudo definitivo nem do laudo de constatação.\nResposta provisória: 0.01\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “14 (quatorze) porções de material sólido particulado contendo a substância cocaína, droga popularmente conhecida como crack, com massa bruta de 2,0 gramas, e 1 (uma) porção maior de material sólido particulado contendo a substância cocaína, droga popularmente conhecida como crack, com massa bruta de 38,0 gramas”\nParte da sentença: relatório\nRaciocínio: Somando as massas brutas informadas para as porções apreendidas, o total é 40 gramas. As 12 porções vendidas não têm peso informado.\nResposta provisória: 40\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “com doze pedras de crack embaladas individualmente”; “foram localizados uma porção de maconha, pedras de crack, balanças de precisão e papel-alumínio, além de dinheiro que se encontrava com LAURA e RAYSSA”; “realizaram breve observação do local”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona droga fracionada, dinheiro, balanças e papel-alumínio, além de denúncias anteriores e observação do imóvel. Não afirma que o local era ponto conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O acusado admitiu apenas a posse da pequena porção de maconha localizada no quarto, afirmando que a utilizaria para consumo próprio.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita uma admissão do próprio réu sobre a posse da maconha, que é prova independente da palavra policial conforme o critério da pergunta.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Auto de prisão em flagrante delito (fls. 1).”\nParte da sentença: relatório\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não discute reincidência nem maus antecedentes. A ausência de dosimetria não permite concluir que ele seja primário ou tenha bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura clausulado para que LUIZ FELLIPE seja colocado em liberdade se por outro motivo não estiver preso.”\nParte da sentença: dispositivo\nRaciocínio: A ordem de expedição de alvará de soltura para o réu selecionado indica que ele estava preso por este processo quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: O desfecho foi absolvição, e a regra de aplicabilidade limita esta pergunta aos casos de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: O desfecho foi absolvição, e a regra de aplicabilidade limita esta pergunta aos casos de condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Espirito Santo do Pinhal, 26 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não indica data de prolação em audiência; aplica-se a data constante no fecho.\nResposta provisória: 26/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 0.01,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 40,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"26/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 16017,
+  "tokens_saida": 3754,
+  "custo_usd": 0.0038789750000000002
+ },
+ "erro": null,
+ "segundos": 24.3
+}

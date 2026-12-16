@@ -1,0 +1,40 @@
+{
+ "cd_doc": "AP0003CC10000-562--101887339",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:44:26+00:00",
+ "texto_cortado": false,
+ "caracteres": 21722,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 9.82,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: CLAUDENEZ SILVA DEOLINDO  \nFrase que abre a fundamentação: “A pretensão punitiva deduzida é procedente em parte.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PROCEDENTE EM PARTE a pretensão punitiva deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DESCLASSIFICAR a imputação formulada contra CLAUDENEZ SILVA DEOLINDO, qualificado nos autos, e CONDENÁ-LO como incurso nas sanções do artigo 28, inciso II, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica a imputação de tráfico para o art. 28. Pela orientação, condenação pelo art. 28 após denúncia por tráfico é desclassificação.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, reiterou o pleito ministerial de desclassificação para o crime previsto no artigo 28 da Lei nº 11.343/06”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa, em alegações finais, o pedido subsidiário de desclassificação para o art. 28. Isso atende ao critério da pergunta.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Esse último exame pericial atestou, categoricamente, que o material apreendido e periciado continha a substância cocaína”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica cocaína, e não há outra droga indicada como apreendida. Assim, marco apenas essa opção.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Esse último exame pericial atestou, categoricamente, que o material apreendido e periciado continha a substância cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença não indica maconha entre as drogas apreendidas. Como a pergunta só se aplica quando há maconha, não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “continha a substância cocaína, com massa líquida de 9,82 gramas”\nParte da sentença: fundamentação\nRaciocínio: A massa líquida do laudo definitivo é 9,82 gramas. Não há crack informado para somar.\nResposta provisória: 9.82\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “localizou dinheiro e uma porção de cocaína em seu bolso”; “encontrou uma carteira de cigarros contendo 27 porções de cocaína”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona dinheiro apreendido e droga em porções individualizadas. Não marco local conhecido de venda, pois essa informação aparece apenas no relatório.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Afirmou que é usuário de drogas há longa data e que se dirigiu ao local descrito na denúncia especificamente para adquirir porção de cocaína para consumo próprio”; “Negou de forma peremptória a posse da carteira de cigarros contendo os outros 27 invólucros”\nParte da sentença: fundamentação\nRaciocínio: O juiz relata a versão do réu, que admite a posse da porção encontrada em seu bolso, embora sustente que era para consumo próprio. Essa admissão é uma confissão qualificada e constitui prova de autoria além dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “O acusado foi preso em flagrante delito em 7 de julho de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Claudenez Silva Deolindo é considerado tecnicamente primário, inexistindo circunstâncias judiciais desfavoráveis contemporâneas aptas a exasperar o sancionamento penal.”\nParte da sentença: dosimetria\nRaciocínio: O juiz o considera tecnicamente primário e não reconhece circunstâncias judiciais desfavoráveis. Pela orientação, isso corresponde a Não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença (integral)\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “foi revogada a prisão preventiva de Claudenez Silva Deolindo, com imposição de medidas cautelares diversas previstas no artigo 319 do Código de Processo Penal”; “O respectivo alvará de soltura foi cumprido em 4 de setembro de 2026”\nParte da sentença: relatório\nRaciocínio: A preventiva foi revogada e o alvará de soltura foi cumprido antes da sentença. A referência posterior ao tempo de prisão é para detração e, isoladamente, não indica que ele estivesse preso quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DESCLASSIFICAR a imputação formulada contra CLAUDENEZ SILVA DEOLINDO [...] e CONDENÁ-LO como incurso nas sanções do artigo 28, inciso II, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O desfecho foi desclassificação para o art. 28, e não condenação por tráfico. A pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “DESCLASSIFICAR a imputação formulada contra CLAUDENEZ SILVA DEOLINDO [...] e CONDENÁ-LO como incurso nas sanções do artigo 28, inciso II, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo não condena por tráfico; fixa prestação de serviços à comunidade pelo art. 28. Como a pergunta só se aplica à condenação por tráfico, não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Santos, 13 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 13 de novembro de 2026; apresento-a no formato DD/MM/AAAA.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 9.82,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13242,
+  "tokens_saida": 2963,
+  "custo_usd": 0.0031366000000000002
+ },
+ "erro": null,
+ "segundos": 19.6
+}

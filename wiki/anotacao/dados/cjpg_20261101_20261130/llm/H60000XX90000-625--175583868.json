@@ -1,0 +1,41 @@
+{
+ "cd_doc": "H60000XX90000-625--175583868",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:26:52+00:00",
+ "texto_cortado": false,
+ "caracteres": 25743,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 17.7,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-02"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Lais Stefanie dos Santos Azevedo  \nFrase que abre a fundamentação: “A ré está sendo acusada do crime de tráfico de drogas.”  \nFrase que abre o dispositivo: “Posto isso, JULGO PROCEDENTE a pretensão punitiva e condeno a ré Lais Stefanie dos Santos Azevedo à pena privativa de liberdade de 1 ano e 8 meses de reclusão, em regime inicial aberto, substituída por duas penas restritivas de direitos, consistentes em prestação pecuniária no valor de um salário mínimo, a ser paga a entidade pública ou privada com destinação social e sede nesta Cidade, e em prestação de serviços à comunidade ou a entidades públicas pelo prazo da condenação, à razão de uma hora de tarefa por dia de condenação, e à pena pecuniária de 166 dias-multa, com cálculo de seu valor unitário no mínimo legal, por incursão no art. 33, caput, c.c. o §4º, da Lei n.º 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva e condeno a ré Lais Stefanie dos Santos Azevedo [...] por incursão no art. 33, caput, c.c. o §4º, da Lei n.º 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena a ré pelo art. 33, caput, com aplicação do § 4º.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa da ré requereu a desclassificação da imputação de tráfico para o delito de posse de drogas para uso pessoal”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à Defesa pedido de desclassificação para posse para uso pessoal, correspondente ao art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Em Laudo de Constatação Provisória de Entorpecente (fls. 25/27) e Laudo de Exame Químico-Toxicológico (fls. 61/63) identificou-se que a substância se trata de cocaína, com massa líquida total de 17,7g.”\nParte da sentença: fundamentação\nRaciocínio: O laudo identifica a substância apreendida como cocaína; não há outra droga indicada.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica se maconha estiver entre as drogas da pergunta 3; a sentença identifica cocaína, não maconha.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Em Laudo de Constatação Provisória de Entorpecente (fls. 25/27) e Laudo de Exame Químico-Toxicológico (fls. 61/63) identificou-se que a substância se trata de cocaína, com massa líquida total de 17,7g.”\nParte da sentença: fundamentação\nRaciocínio: A massa líquida indicada para a cocaína é 17,7 g; não há crack mencionado. Convertida para o formato solicitado, a quantidade é 17.7 gramas.\nResposta provisória: 17.7\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “a ré estava na posse de 29 microtubos de cocaína, todos embalados da mesma forma (fotografias a fls. 27 e 32) e individualizados de modo a facilitar sua venda a terceiros”; “junto às drogas ocultadas no buraco havia dinheiro fracionado em notas de pequeno valor (R$ 60,00 em três notas de R$ 20,00)”; “houve denúncia anônima acerca da ré”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona droga individualizada em microtubos, dinheiro apreendido e denúncia anônima anterior à abordagem. Não afirma que o local era conhecido como ponto de venda nem menciona balança ou outros petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “De todo modo, a posse dos 15 pinos guardados na residência foi admitida pela ré perante a autoridade policial, após advertida do direito ao silêncio, e na audiência de custódia, assistida pela Defensoria Pública”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita a admissão da posse pela própria ré perante a autoridade policial e na audiência de custódia, prova independente dos depoimentos policiais para atribuir a droga a ela.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “a respeito da conduta delitiva foram lavrados Auto de Prisão em Flagrante Delito (fls. 01/02)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente a lavratura de Auto de Prisão em Flagrante Delito.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Portanto, a ré é primária, e não há indícios de seu envolvimento com organizações criminosas.”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que a ré é primária e também afasta os efeitos da condenação anterior para fins de antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona o Tema 656 do STF, mas não o Tema 506, o RE 635.659, o critério de 40 gramas ou seis plantas fêmeas, nem o julgamento sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Poderá a ré permanecer em liberdade, tal como se encontra, ficando revogadas as medidas cautelares que lhe foram anteriormente impostas”\nParte da sentença: dispositivo\nRaciocínio: A sentença declara que a ré se encontrava em liberdade e revoga medidas cautelares diversas da prisão.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “devendo incidir a causa especial de diminuição de pena preconizada na Lei n.º 11.343/06, art. 33, §4º, a implicar a redução das penas no patamar legal máximo de dois terços”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece a causa de diminuição do § 4º e aplica a redução de dois terços.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “a implicar a redução das penas no patamar legal máximo de dois terços, a 1 ano e 8 meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva indicada é de 1 ano e 8 meses; convertida em meses, corresponde a 20 meses.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Taubaté, 02 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença e deve ser apresentada no formato DD/MM/AAAA.\nResposta provisória: 02/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 17.7,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. Data da sentença\": \"02/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14571,
+  "tokens_saida": 2635,
+  "custo_usd": 0.003138725
+ },
+ "erro": null,
+ "segundos": 16.6
+}

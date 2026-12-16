@@ -1,0 +1,42 @@
+{
+ "cd_doc": "H90002LZD0000-220--176254382",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:27:12+00:00",
+ "texto_cortado": false,
+ "caracteres": 26647,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 1033.29,
+  "5": 48.1,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: LUIZ GUILHERME SIQUEIRA SILVA  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva estatal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENÁ-LO como incurso no artigo 33, caput, c.c. artigo 40, inciso VI, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Luiz Guilherme pelo art. 33, caput. Conforme o critério, isso configura condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa de Luiz Guilherme suscitou, preliminarmente, a nulidade da busca pessoal e do ingresso no domicílio. No mérito, pleiteou absolvição das imputações e, subsidiariamente, pena-base mínima, afastamento das majorantes, reconhecimento do tráfico privilegiado, regime aberto e substituição da privativa de liberdade”\nParte da sentença: relatório\nRaciocínio: A defesa pediu absolvição e providências subsidiárias de dosimetria, mas a sentença não registra pedido de desclassificação para o art. 28 nem tese de uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “A perícia definitiva identificou: 1 tijolo prensado de maconha, com massa líquida de 886,42 g; 79 porções de maconha, com massa líquida de 88,87 g; 35 porções de maconha, com massa líquida de 58 g; 67 microtubos contendo cocaína, com 8,27 g; 5 microtubos contendo cocaína, com 0,78 g; 44 porções de crack, com 29,91 g; 39 porções de crack, com 9,14 g.”\nParte da sentença: fundamentação\nRaciocínio: O laudo toxicológico definitivo identifica maconha, cocaína e crack, todos atribuídos à apreensão relacionada ao imóvel ocupado pelo réu selecionado.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “1 tijolo prensado de maconha, com massa líquida de 886,42 g; 79 porções de maconha, com massa líquida de 88,87 g; 35 porções de maconha, com massa líquida de 58 g”\nParte da sentença: fundamentação\nRaciocínio: Somando as massas líquidas do laudo definitivo: 886.42 + 88.87 + 58 = 1033.29 gramas.\nResposta provisória: 1033.29\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “67 microtubos contendo cocaína, com 8,27 g; 5 microtubos contendo cocaína, com 0,78 g; 44 porções de crack, com 29,91 g; 39 porções de crack, com 9,14 g.”\nParte da sentença: fundamentação\nRaciocínio: Somando as massas líquidas de cocaína e crack do laudo definitivo: 8.27 + 0.78 + 29.91 + 9.14 = 48.10 gramas.\nResposta provisória: 48.10\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A quantidade, variedade e forma de acondicionamento dos entorpecentes, associadas à balança, afastam qualquer hipótese de simples consumo próprio e demonstram a destinação mercantil.” / “havia numerosas porções individualmente acondicionadas, balança de precisão”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas fracionadas em porções e balança de precisão. O numerário aparece sem atribuição individual segura ao réu selecionado, e não há menção a local conhecido de venda, denúncia anônima ou investigação prévia anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O imóvel estava diretamente relacionado a Luiz Guilherme, inclusive por comprovante de consumo de água em nome de sua genitora, tendo o próprio acusado reconhecido que residia no local.”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz cita documento e reconhecimento do réu de que residia no imóvel onde estavam as drogas. Pelo critério de prova documental relacionada à autoria, a prova não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “O auto de prisão em flagrante foi regularmente lavrado” / “Em audiência de custódia realizada em 2 de abril de 2026, as prisões em flagrante foram convertidas em preventivas”\nParte da sentença: relatório\nRaciocínio: A sentença registra expressamente o auto de prisão em flagrante e a conversão das prisões em preventivas.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O acusado é tecnicamente primário e não há maus antecedentes a valorar”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que o réu é primário e não possui maus antecedentes, o que, conforme o critério, corresponde a resposta negativa.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “mantenho a prisão preventiva de LUIZ GUILHERME SIQUEIRA SILVA” / “MANTER SUA PRISÃO PREVENTIVA”\nParte da sentença: dosimetria e dispositivo\nRaciocínio: A sentença mantém a prisão preventiva do réu e nega o direito de recorrer em liberdade, indicando que ele estava preso ao ser sentenciada.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Concluo, portanto, pela dedicação à atividade criminosa. Inaplicável o artigo 33, § 4º, da Lei nº 11.343/2006.” / “afastar a causa de diminuição do artigo 33, § 4º”\nParte da sentença: fundamentação e dispositivo\nRaciocínio: A sentença examina expressamente o § 4º e afasta sua aplicação por concluir que o réu se dedicava à atividade criminosa.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Torno definitiva a pena de LUIZ GUILHERME SIQUEIRA SILVA em 5 anos e 10 meses de reclusão e 583 dias-multa.”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico é de 5 anos e 10 meses; convertendo para meses, 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa que os autos foram conclusos em 23 de novembro de 2026, mas não identifica essa data como a data em que a sentença foi proferida; não há data no fecho.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": 1033.29,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 48.10,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 14417,
+  "tokens_saida": 3936,
+  "custo_usd": 0.003769975
+ },
+ "erro": null,
+ "segundos": 24.8
+}

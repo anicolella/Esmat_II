@@ -1,0 +1,42 @@
+{
+ "cd_doc": "GF000034U0000-311--112252743",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:22:03+00:00",
+ "texto_cortado": false,
+ "caracteres": 22398,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 103.41,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: WENDER EDUARDO SEVERINO PEREIRA  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo parcialmente procedente a pretensão punitiva estatal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “absolver WENDER EDUARDO SEVERINO PEREIRA da imputação formulada na denúncia, com fundamento no artigo 386, inciso VII, do Código de Processo Penal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu selecionado da imputação de tráfico.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, em síntese, requereu o reconhecimento da causa de diminuição de pena em seu patamar máximo em favor de EVELYN, com a fixação do regime inicial aberto e a substituição da pena privativa de liberdade por penas restritivas de direitos; subsidiariamente, postulou o direito de a acusada responder ao processo em liberdade. Em relação a WENDER, requereu a absolvição por insuficiência de provas para a condenação.”\nParte da sentença: relatório\nRaciocínio: Para WENDER, a sentença registra pedido de absolvição, não de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “um invólucro contendo 103,41 g da droga tetrahidrocanabinol (THC), vulgarmente conhecida por maconha”\nParte da sentença: relatório\nRaciocínio: A sentença identifica a substância como maconha; como a apreensão não é separada por réu, considera-se o total.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “um invólucro contendo 103,41 g da droga tetrahidrocanabinol (THC), vulgarmente conhecida por maconha”\nParte da sentença: relatório\nRaciocínio: A sentença informa 103,41 g de maconha e não separa a apreensão por réu, então uso o total informado.\nResposta provisória: 103.41\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “um invólucro contendo 103,41 g da droga tetrahidrocanabinol (THC), vulgarmente conhecida por maconha”\nParte da sentença: relatório\nRaciocínio: A droga mencionada é maconha, sem indicação de cocaína ou crack; esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “um invólucro envolto por fita isolante e ocultado na região pélvica da acusada”\nParte da sentença: dosimetria\nRaciocínio: O trecho descreve um único invólucro contendo a droga, não porções individualizadas; a sentença não menciona os demais indícios previstos na orientação.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A única prova que o vincula diretamente à prática do tráfico é a declaração de sua companheira extrajudicialmente.”\nParte da sentença: fundamentação\nRaciocínio: A declaração extrajudicial é descrita como a única prova que vincula WENDER, e a orientação não a considera prova independente quando relatada por policiais.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “A acusada EVELYN foi presa em flagrante”\nParte da sentença: relatório\nRaciocínio: A prisão em flagrante mencionada é a de EVELYN. A sentença não informa que WENDER tenha sido preso em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A dosimetria trata de EVELYN; não há reconhecimento de reincidência ou maus antecedentes para WENDER, que foi absolvido.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura clausulado, caso esteja preso preventivamente por estes autos, sem prejuízo da custódia decorrente de outra condenação ou ordem judicial.”\nParte da sentença: dispositivo\nRaciocínio: A sentença condiciona a soltura por estes autos e ressalva eventual custódia por outra condenação ou ordem; não indica que WENDER estivesse preso por este processo.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “absolver WENDER EDUARDO SEVERINO PEREIRA da imputação formulada na denúncia”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho para WENDER é absolvição, a pergunta, aplicável apenas a condenação por tráfico, não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “absolver WENDER EDUARDO SEVERINO PEREIRA da imputação formulada na denúncia”\nParte da sentença: dispositivo\nRaciocínio: WENDER foi absolvido do tráfico, sem pena definitiva por esse crime; a pergunta é aplicável apenas a condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Junqueiropolis, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 11 de novembro de 2026.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 103.41,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13120,
+  "tokens_saida": 4446,
+  "custo_usd": 0.0038628499999999997
+ },
+ "erro": null,
+ "segundos": 29.2
+}

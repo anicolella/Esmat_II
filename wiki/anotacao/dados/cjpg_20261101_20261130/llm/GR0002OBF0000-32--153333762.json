@@ -1,0 +1,39 @@
+{
+ "cd_doc": "GR0002OBF0000-32--153333762",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:29:03+00:00",
+ "texto_cortado": false,
+ "caracteres": 2002,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: ÉMERSON DE OLIVEIRA PINTO JÚNIOR  \nFrase que abre a fundamentação: não há trecho de fundamentação identificado.  \nFrase que abre o dispositivo: “DECISÃO: Vistos.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “HOMOLOGO a transação penal ajustada entre as partes para APLICAR imediatamente ao(à) autor(a) do fato ÉMERSON DE OLIVEIRA PINTO JÚNIOR, com fundamento no artigo 28, inciso I, da Lei 11.343/06, a pena de advertência sobre os efeitos das drogas, e JULGO EXTINTA a sua punibilidade.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo homologa transação penal e extingue a punibilidade, sem declarar condenação por tráfico nem desclassificação da imputação do art. 33. Assim, aplica-se “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “por eles foi dito que aceitam a proposta feita pelo Ministério Público”\nParte da sentença: relatório\nRaciocínio: A sentença registra aceitação da proposta, mas não atribui à defesa pedido de desclassificação, uso próprio ou consumo pessoal. Aceitar a proposta não equivale a formular esse pedido.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença menciona drogas de modo genérico, sem identificar substância apreendida. Portanto, marca-se apenas “Não informado”.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: Maconha não consta entre as drogas identificadas na pergunta 3; a pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: Cocaína e crack não constam entre as drogas identificadas na pergunta 3; a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há fundamentação ou dosimetria que mencione indícios de comércio. Por isso, aplica-se “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “HOMOLOGO a transação penal ajustada entre as partes”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 não é condenação por tráfico nem desclassificação para o art. 28; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não informa prisão em flagrante, autuação ou condução presa, nem afirma que não houve prisão.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência ou maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa a situação prisional do réu antes da decisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “HOMOLOGO a transação penal ajustada entre as partes”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 não é condenação por tráfico; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “a pena de advertência sobre os efeitos das drogas”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 não é condenação por tráfico, de modo que não há pena privativa de liberdade pelo art. 33 a informar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Data:13/11/2026 11:33”\nParte da sentença: relatório\nRaciocínio: A decisão registra que foi publicada em audiência; conforme a regra, usa-se a data da audiência.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 7954,
+  "tokens_saida": 2624,
+  "custo_usd": 0.0023061
+ },
+ "erro": null,
+ "segundos": 16.7
+}

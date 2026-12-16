@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CN0000AGZ0000-564--174864662",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:10:28+00:00",
+ "texto_cortado": false,
+ "caracteres": 19991,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: ROGER BATISTA DOS SANTOS  \nFrase que abre a fundamentação: “O pedido inicial é parcialmente procedente, eis que demonstrada a autoria do crime de tráfico de drogas tão somente em relação ao acusado Roger.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo parcialmente procedente o pedido inicial para condenar ROGER BATISTA DOS SANTOS, qualificado nos autos, à pena de 05 (cinco) anos de reclusão, em regime inicial fechado, e pagamento de 500 (quinhentos) dias-multa, calculados no valor mínimo unitário legal, por incurso no artigo 33, ‘caput’, da Lei nº 11.343/06, bem como para absolver KAIQUE DOS SANTOS LOPES, qualificado nos autos, da imputação contida na denúncia, o que faço com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo parcialmente procedente o pedido inicial para condenar ROGER BATISTA DOS SANTOS [...] por incurso no artigo 33, ‘caput’, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Roger expressamente pelo art. 33, caput, da Lei nº 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Por fim, a defesa de Kaique requereu a absolvição do acusado [...] Subsidiariamente, postulou pela desclassificação da conduta para aquela prevista no artigo 28 da Lei de Drogas”\nParte da sentença: relatório\nRaciocínio: O pedido de desclassificação é atribuído à defesa de Kaique, não à defesa do réu selecionado, Roger. Considerando a unidade de análise, não há registro de pedido da defesa de Roger para desclassificar sua conduta para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “pelo laudo de exame químico-toxicológico, positivo para cocaína e maconha (fls. 111/113).”\nParte da sentença: fundamentação\nRaciocínio: O laudo toxicológico identifica cocaína e maconha, e prevalece sobre as demais descrições da denúncia ou dos depoimentos. Assim, essas são as drogas marcadas para o réu selecionado.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “10 porções de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa o número de porções, mas não apresenta peso em gramas. Pela orientação, sem peso informado, a resposta fica em branco.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “43 papelotes de substância aparentando ser cocaína; 31 papelotes de substância aparentando ser maconha; 55 papelotes de pedra aparentando ser crack”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa porções, mas não apresenta peso em gramas para cocaína ou crack. Pela orientação, sem peso informado, a resposta fica em branco.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “avistaram o acusado Roger em situação de traficância, portando uma pochete e entregando algo para um indivíduo que estava com ele”; “local, conhecido como ponto de tráfico de drogas”; “já havia efetuado quatro vendas naquele dia e arrecadado cento e setenta reais, que estava dentro da referida sacola”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas em porções individualizadas, dinheiro dentro da sacola e um local conhecido como ponto de tráfico. Não atribui a Roger a balança encontrada na residência de Kaique nem menciona denúncia anônima ou investigação prévia que se enquadre no critério.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ao ser interrogado em juízo, o acusado Roger confessou a prática do delito”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita a confissão judicial de Roger como prova independente dos depoimentos policiais. Portanto, a prova da autoria não se resume à palavra policial.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “estando o acusado Roger preso provisoriamente”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que Roger estava preso provisoriamente, mas não afirma que foi preso em flagrante, autuado em flagrante ou conduzido preso no momento da apreensão. Assim, não informa especificamente se houve prisão em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o acusado Roger não preenche os requisitos legais acima elencados [...] em que pese sua primariedade”; “com condenação confirmada em sede de apelação, não admitido recurso especial interposto, pendente a certidão de trânsito em julgado”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente a primariedade de Roger. A condenação anterior ainda estava sem trânsito em julgado, e não é reconhecida como reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Registre-se que a desclassificação para o crime do artigo 28 da Lei nº 11,343/06 é inviável, à vista do Tema 506 do Supremo Tribuna Federal.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o Tema 506 do STF.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “estando o acusado Roger preso provisoriamente”; “Recomende-se o acusado Roger na prisão em que se encontra.”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que Roger estava preso provisoriamente e determina que permaneça recomendado na prisão em que se encontra.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “não se aplicando a causa de diminuição de pena pretendida pela defesa.”\nParte da sentença: fundamentação\nRaciocínio: A sentença examina a causa de diminuição do art. 33, § 4º, e afasta sua aplicação ao réu.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Reconheço a atenuante da confissão [...] reduzo a pena ao mínimo legal, em 05 (cinco) anos de reclusão [...] pena que torno definitiva”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico foi fixada em cinco anos. Convertendo anos em meses, 5 × 12 = 60.\nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “São Bernardo do Campo, 13 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 13 de novembro de 2026; no formato solicitado, corresponde a DD/MM/AAAA.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12846,
+  "tokens_saida": 4587,
+  "custo_usd": 0.0038991
+ },
+ "erro": null,
+ "segundos": 29.9
+}

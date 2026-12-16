@@ -1,0 +1,47 @@
+{
+ "cd_doc": "AI0000U030000-248--140814834",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:19:19+00:00",
+ "texto_cortado": false,
+ "caracteres": 7357,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 7.2,
+  "5": 11.1,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-25"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: GUILHERME NYCOLAS PESSOA PEREIRA  \nFrase que abre a fundamentação: “O laudo de exame toxicológico está a fls. 93/95.”  \nFrase que abre o dispositivo: “ANTE O EXPOSTO, ABSOLVO GUILHERME NYCOLAS PESSOA PEREIRA, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ANTE O EXPOSTO, ABSOLVO GUILHERME NYCOLAS PESSOA PEREIRA, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa requereu a absolvição, nos termos do artigo 386, inciso VII, do Código de Processo Penal. Subsidiariamente, a fixação da pena-base no mínimo legal.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido de absolvição e, subsidiariamente, de pena-base mínima, sem registrar pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “1) 19 porções de cocaína, acondicionadas em invólucros plásticos, com peso líquido de 10,9g; 2) 05 porções de Cannabis sativa L, acondicionadas em invólucros plásticos, com peso líquido de 7,2g; e 3) 02 porção de cocaína em forma de crack, acondicionadas em invólucros plásticos, com peso líquido de 0,2g”\nParte da sentença: relatório\nRaciocínio: O trecho identifica cocaína, Cannabis sativa (maconha) e cocaína na forma de crack entre as drogas apreendidas.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “05 porções de Cannabis sativa L, acondicionadas em invólucros plásticos, com peso líquido de 7,2g”\nParte da sentença: relatório\nRaciocínio: Cannabis sativa é classificada como maconha, e o peso líquido informado é 7,2 g.\nResposta provisória: 7.2\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “19 porções de cocaína, acondicionadas em invólucros plásticos, com peso líquido de 10,9g” e “02 porção de cocaína em forma de crack, acondicionadas em invólucros plásticos, com peso líquido de 0,2g”\nParte da sentença: relatório\nRaciocínio: Somo os pesos líquidos informados para cocaína e crack: 10,9 g + 0,2 g = 11,1 g.\nResposta provisória: 11.1\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “No local, há um metro de distancia, foram localizados mais entorpecentes.”; “Na busca pessoal encontrou cerca de 180 reais em notas trocadas com o réu, bem como porções de entorpecentes.”; “Como o local é conhecido pelo comércio de drogas”; “Na busca pessoal foi encontrado dinheiro com o réu, 3 porções de cocaína e anotações referentes ao tráfico.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas em porções, dinheiro apreendido, anotações de contabilidade do tráfico e local conhecido pelo comércio de drogas. Não menciona denúncia anônima ou investigação prévia anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O conjunto probatório não produz a certeza necessária para um decreto condenatório. Persistem dúvidas relevantes quanto à efetiva destinação mercantil das drogas e quanto à vinculação do acusado aos entorpecentes localizados nas imediações.”\nParte da sentença: fundamentação\nRaciocínio: O desfecho foi absolvição, não condenação por tráfico nem desclassificação para o art. 28; por isso, a pergunta não se aplica conforme a regra de aplicabilidade.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante” e “iniciado por auto de prisão em flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença menciona comunicações e auto de prisão em flagrante referentes ao processo.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não há dosimetria nem reconhecimento de reincidência ou maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade indicados ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso” e “EXPEÇA-SE ALVARÁ DE SOLTURA CLAUSULADO.”\nParte da sentença: dispositivo\nRaciocínio: A sentença identifica o réu como preso e determina a expedição de alvará de soltura, indicando que estava preso antes da decisão sobre sua soltura.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ANTE O EXPOSTO, ABSOLVO GUILHERME NYCOLAS PESSOA PEREIRA”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido, e a regra limita esta pergunta aos casos de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ANTE O EXPOSTO, ABSOLVO GUILHERME NYCOLAS PESSOA PEREIRA”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido, sem pena definitiva por tráfico; a pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Indaiatuba, 25 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 25 de novembro de 2026; convertida para o formato DD/MM/AAAA.\nResposta provisória: 25/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 7.2,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 11.1,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"25/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9796,
+  "tokens_saida": 3489,
+  "custo_usd": 0.0029688500000000003
+ },
+ "erro": null,
+ "segundos": 22.7
+}

@@ -1,0 +1,43 @@
+{
+ "cd_doc": "A30003ED90000-363--125106505",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:39:43+00:00",
+ "texto_cortado": false,
+ "caracteres": 16023,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 112.0,
+  "5": 207.5,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: THIERY AUGUSTO FELIPE  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE o pedido para ABSOLVER THIERY AUGUSTO FELIPE, qualificado à fl. 8, da imputação prevista no artigo 33, caput da Lei nº 11.343/06, com fundamento no art. 386, inciso V do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE o pedido para ABSOLVER THIERY AUGUSTO FELIPE, qualificado à fl. 8, da imputação prevista no artigo 33, caput da Lei nº 11.343/06, com fundamento no art. 386, inciso V do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação do art. 33, com fundamento no art. 386, inciso V, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A seu turno, a defesa discorreu sobre matéria de fato, pugnando pela absolvição do acusado em razão de ausência de provas da autoria da traficância. Subsidiariamente, em caso de eventual condenação, a fixação da pena no mínimo legal, com o não reconhecimento dos maus antecedentes e da reincidência, sob pena de bis in idem, aplicação da reincidência no patamar de 1/6, e o direito de recorrer em liberdade.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido de absolvição e pedidos subsidiários sobre a pena, mas não pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “137 (cento e trinta e sete) porções de ‘cocaína’, com peso bruto total de 179 gramas, 05 (cinco) porções de ‘cocaína’, com peso bruto total de 5,5 gramas, 43 (quarenta e três) ‘pedras de crack’, com peso bruto total de 23 gramas, 65 (sessenta e cinco) porções de Cannabis Sativa L. (maconha), acondicionadas em zip lock, com peso bruto total de 112 gramas e 03 (três), porções de ‘maconha’ do tipo ‘haxixe’, com peso bruto total de 3,5 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína, crack e maconha, além de haxixe, que se enquadra como “Outra” segundo as opções. A apreensão é considerada no total, sem separação por réu.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “65 (sessenta e cinco) porções de Cannabis Sativa L. (maconha), acondicionadas em zip lock, com peso bruto total de 112 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa 112 gramas de maconha. O haxixe não é somado, conforme a orientação.\nResposta provisória: 112\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “137 (cento e trinta e sete) porções de ‘cocaína’, com peso bruto total de 179 gramas, 05 (cinco) porções de ‘cocaína’, com peso bruto total de 5,5 gramas, 43 (quarenta e três) ‘pedras de crack’, com peso bruto total de 23 gramas”\nParte da sentença: relatório\nRaciocínio: Somam-se os pesos brutos informados para cocaína e crack: 179 + 5,5 + 23 = 207,5 gramas.\nResposta provisória: 207.5\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Em Juízo, a testemunha TIAGO COSTA DA SILVA afirmou que realizava patrulhamento na região do Jardim Planalto, local conhecido pela mercancia de entorpecentes”; “Durante a ação, visualizou uma faca em uma das mãos do abordado e determinou que a soltasse, ocasião em que ele dispensou a faca e cinco pinos aparentando conter cocaína”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona local conhecido pela mercancia e pinos individualizados, que se enquadram como droga fracionada ou embalada. Não há menção a dinheiro apreendido, petrechos qualificáveis pela orientação ou investigação anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “JULGO IMPROCEDENTE o pedido para ABSOLVER THIERY AUGUSTO FELIPE, qualificado à fl. 8, da imputação prevista no artigo 33, caput da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho foi absolvição, a pergunta 7 não se aplica, conforme a regra de aplicabilidade.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “não sendo possível sua captura”\nParte da sentença: fundamentação\nRaciocínio: A sentença relata abordagem e fuga, mas não afirma que o réu foi preso em flagrante nem descreve outra situação de prisão.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o acusado THIERY AUGUSTO FELIPE declarou contar com 31 anos, amasiado, uma filha, trabalha como entregador, renda mensal de R$ 600,00, não faz uso de drogas e tem condenação por assalto e tráfico em cumprimento.”\nParte da sentença: fundamentação\nRaciocínio: O trecho registra uma declaração do acusado sobre condenações, mas a sentença não reconhece reincidência nem maus antecedentes; não há dosimetria por se tratar de absolvição.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade indicados ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se o réu estava preso ou respondia em liberdade antes da decisão sobre a prisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO IMPROCEDENTE o pedido para ABSOLVER THIERY AUGUSTO FELIPE”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não foi condenação por tráfico, a pergunta sobre o § 4º não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO IMPROCEDENTE o pedido para ABSOLVER THIERY AUGUSTO FELIPE”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não foi condenação por tráfico, não há pena definitiva por esse crime; a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Mogi Mirim, 13 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 13 de novembro de 2026.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 112,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 207.5,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12187,
+  "tokens_saida": 3555,
+  "custo_usd": 0.003300725
+ },
+ "erro": null,
+ "segundos": 23.7
+}

@@ -1,0 +1,43 @@
+{
+ "cd_doc": "EW000YTTV0000-477--101853820",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:13:31+00:00",
+ "texto_cortado": false,
+ "caracteres": 36936,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 39.0,
+  "5": 56.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 72.0,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: RYAN SILVA SANTANA  \nFrase que abre a fundamentação: “À fundamentação.”  \nFrase que abre o dispositivo: “Dispositivo. Ante o retro exposto e todo o mais que consta dos autos, JULGO PROCEDENTE a pretensão punitiva veiculada na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “I) CONDENAR o réu RYAN SILVA SANTANA, qualificado nos autos, por incurso no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput. Portanto, o desfecho é condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa de Ryan Silva Santana, igualmente no termo de audiência, requereu a absolvição do acusado por insuficiência probatória [...] Subsidiariamente, pediu a fixação da pena-base em seu mínimo legal, a aplicação do tráfico privilegiado em seu grau máximo, a fixação do regime inicial aberto, a detração penal [...] e a concessão dos benefícios da justiça gratuita”\nParte da sentença: relatório\nRaciocínio: O resumo dos pedidos da defesa de Ryan registra absolvição e pedidos subsidiários de dosimetria, mas não pedido de desclassificação para o art. 28 ou uso próprio. Assim, a resposta é negativa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Logo, tendo por base, especialmente, a quantidade e diversidade de drogas (07 porções de maconha, 07 porções de flor de maconha, 23 eppendorfs de cocaína, 44 porções de crack, 10 porções de dry e 03 porções de ice)”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica maconha e flor de maconha, cocaína, crack, dry e ice. Como a apreensão não é separada por réu, considera-se o total descrito.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “07 (sete) porções de maconha, pesando aproximadamente 22g; 07 (sete) porções de flor de maconha, pesando aproximadamente 17g”\nParte da sentença: relatório\nRaciocínio: A sentença informa 22g de maconha e 17g de flor de maconha. Somando as formas de maconha descritas, o total é 39g.\nResposta provisória: 39\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “23 (vinte e três) eppendorfs de cocaína, pesando aproximadamente 30g; 44 (quarenta e quatro) porções de crack, pesando aproximadamente 26g”\nParte da sentença: relatório\nRaciocínio: A sentença informa 30g de cocaína e 26g de crack. A soma das duas substâncias é 56g.\nResposta provisória: 56\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “estava em patrulhamento pela Avenida Doutor Roberto de Almeida Vinhas, em local conhecido pelo intenso comércio de entorpecentes” e “07 porções de maconha, 07 porções de flor de maconha, 23 eppendorfs de cocaína, 44 porções de crack, 10 porções de dry e 03 porções de ice”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas individualizadas em porções e eppendorfs, além de local conhecido pelo comércio de entorpecentes. Não há menção, nessa parte, a dinheiro apreendido, balança ou denúncia anônima/investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “a ré Tamires, em solo policial, declarou ter conhecimento de que as drogas apreendidas na residência consistiam em ‘pó e pedra’ pertencentes a Ryan (pág. 06).”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz cita declaração de Tamires atribuindo a Ryan a propriedade das drogas. A declaração incriminadora da corré é prova independente da palavra policial para este critério.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Os réus foram presos em flagrante (págs. 01/02)”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que os réus foram presos em flagrante. Isso inclui o réu selecionado.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o réu RYAN SILVA SANTANA ostenta condenação anterior pelo delito de tráfico de drogas” e “a circunstância pode ser reconhecida como antecedente negativo”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece a condenação anterior como maus antecedentes e a considera na fixação da pena-base. Assim, a resposta é afirmativa.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “mostram-se presentes os requisitos que impõem a manutenção da prisão preventiva do réu, para garantia da ordem pública, razão pela qual nego-lhe o direito a eventual apelo em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo determina a manutenção da prisão preventiva de Ryan. Portanto, ele estava preso quando a sentença decidiu sobre sua situação cautelar.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “inaplicável a causa de diminuição de pena prevista no artigo 33, §4º, da Lei de Drogas” e “o benefício é incabível porque o réu ostenta maus antecedentes e dedicação criminosa”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina o § 4º e nega sua aplicação a Ryan por maus antecedentes e dedicação criminosa. Portanto, o tráfico privilegiado foi afastado.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “para RYAN SILVA SANTANA uma pena privativa de liberdade final de 6 (seis) anos de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena final pelo tráfico é de 6 anos. Convertendo para meses, 6 × 12 = 72.\nResposta provisória: 72\n\n14. Data da sentença\nTrecho: “Praia Grande, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data da sentença consta no fecho. Convertida para o formato solicitado, é 11/11/2026.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 39,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 56,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 72,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 17352,
+  "tokens_saida": 3097,
+  "custo_usd": 0.00371735
+ },
+ "erro": null,
+ "segundos": 21.0
+}

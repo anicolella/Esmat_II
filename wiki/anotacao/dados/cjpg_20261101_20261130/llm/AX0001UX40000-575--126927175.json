@@ -1,0 +1,42 @@
+{
+ "cd_doc": "AX0001UX40000-575--126927175",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:50:25+00:00",
+ "texto_cortado": false,
+ "caracteres": 24887,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 42.9,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 78.0,
+  "14": "2026-11-17"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: GABRIEL DE SOUZA REIS  \nFrase que abre a fundamentação: “Inexistindo nulidades a inquinar o feito, e estando presentes os pressupostos processuais e as condições da ação, examino o mérito.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo procedente o pedido constante da exordial, resolvendo o mérito, para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR o réu GABRIEL DE SOUZA REIS, qualificado nos autos, com fulcro no art. 387 do CPP, pela prática do crime previsto no art. 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, da Lei 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A seu turno, as Defesas pediram a absolvição e, subsidiariamente, as benesses legais.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição e de benesses legais, sem atribuir à defesa pedido de desclassificação para o art. 28. A declaração do corréu de que a maconha era para uso próprio não é pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “com GABRIEL DE SOUZA REIS, foram apreendidos 150 eppendorfs contendo cocaína (peso bruto de 169,41g e líquido de 34,3g), 21 pedras de crack (peso bruto de 9,41g e líquido de 8,6g)”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui a Gabriel cocaína e crack. A maconha é atribuída a Marcos, não ao réu selecionado.\nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “com GABRIEL DE SOUZA REIS, foram apreendidos 150 eppendorfs contendo cocaína (peso bruto de 169,41g e líquido de 34,3g), 21 pedras de crack (peso bruto de 9,41g e líquido de 8,6g)”\nParte da sentença: fundamentação\nRaciocínio: A apreensão atribuída a Gabriel não inclui maconha. Como maconha não aparece entre as drogas da pergunta 3 para esse réu, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “com GABRIEL DE SOUZA REIS, foram apreendidos 150 eppendorfs contendo cocaína (peso bruto de 169,41g e líquido de 34,3g), 21 pedras de crack (peso bruto de 9,41g e líquido de 8,6g)”\nParte da sentença: fundamentação\nRaciocínio: Aplicando a preferência pela massa líquida, somam-se 34.3 g de cocaína e 8.6 g de crack.\nResposta provisória: 42.9\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “as drogas encontravam-se individualmente embaladas e fracionadas, prontas para a venda”; “com GABRIEL DE SOUZA REIS, foram apreendidos [...] um aparelho celular e R$ 30,00 em espécie”; “flagrante em conhecido ponto de tráfico (‘biqueira’)”\nParte da sentença: fundamentação e dosimetria\nRaciocínio: A sentença menciona drogas fracionadas, dinheiro apreendido e local conhecido de tráfico. Não menciona balança ou outros petrechos, nem denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Com efeito, os policiais militares responsáveis pela diligência prestaram depoimentos minuciosos e harmônicos desde a fase investigativa, relatando a dinâmica do evento.”; “os denunciados admitiram informalmente a traficância”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui a admissão informal aos relatos dos policiais, e a orientação não a considera prova independente. Não cita confissão formal do réu, testemunha não policial ou prova técnica ou documental de autoria.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “A prisão em flagrante de GABRIEL DE SOUZA REIS foi convertida em preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença declara expressamente a prisão em flagrante do réu.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Bons antecedentes.”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que o réu tem bons antecedentes, o que se enquadra como resposta negativa à existência de reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Indefiro o recurso em liberdade a GABRIEL DE SOUZA REIS e mantenho a sua prisão preventiva”; “Recomendo a manutenção de GABRIEL DE SOUZA REIS na prisão em que se encontra”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que o réu estava preso e determina a manutenção da prisão preventiva.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “É descabida a aplicação da minorante do art. 33, § 4º, da Lei 11.343/06, pois os réus se dedicam com afinco a atividades criminosas.”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente a minorante do § 4º e afasta sua aplicação por entender que os réus se dedicam a atividades criminosas.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de 6 (seis) anos e 6 (seis) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena definitiva indicada no dispositivo para Gabriel é de 6 anos e 6 meses, equivalentes a 78 meses.\nResposta provisória: 78\n\n14. Data da sentença\nTrecho: “Sao Jose do Rio Pardo, 17 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença, convertida para o formato solicitado, é 17/11/2026.\nResposta provisória: 17/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 42.9,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 78,\n  \"14. Data da sentença\": \"17/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14745,
+  "tokens_saida": 2947,
+  "custo_usd": 0.003316475
+ },
+ "erro": null,
+ "segundos": 19.3
+}

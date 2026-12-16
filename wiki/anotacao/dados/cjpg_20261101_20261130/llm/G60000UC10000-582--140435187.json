@@ -1,0 +1,44 @@
+{
+ "cd_doc": "G60000UC10000-582--140435187",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:28:18+00:00",
+ "texto_cortado": false,
+ "caracteres": 65453,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-26"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: MATEUS DOS ANJOS COSTA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva estatal para CONDENAR os réus abaixo nominados, já qualificados nos autos, nos seguintes termos:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “I MATEUS DOS ANJOS COSTA, como incurso no artigo 2º, §§ 2º, 3º e 4º, inciso I, da Lei nº 12.850/2013”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Mateus por integrar organização criminosa, não pelo art. 33. Como o desfecho não é condenação por tráfico, desclassificação para o art. 28 ou absolvição de imputação do art. 33, a resposta é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “pleiteando a absolvição e, subsidiariamente, a desclassificação para o crime do artigo 288 do Código Penal.”\nParte da sentença: relatório\nRaciocínio: A defesa pediu desclassificação para o art. 288, não para o art. 28. Portanto, não há pedido da defesa de desclassificação para uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “ocasião em que foram apreendidos em seu poder um aparelho celular Motorola (lacre nº 00006772), a quantia de R$ 615,00 e uma bicicleta.”\nParte da sentença: relatório\nRaciocínio: A sentença descreve a apreensão de celular, dinheiro e bicicleta, mas não relata apreensão de drogas atribuídas a Mateus. As referências a drogas aparecem em diálogos e na descrição da atividade criminosa, não como drogas apreendidas.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: “ocasião em que foram apreendidos em seu poder um aparelho celular Motorola (lacre nº 00006772), a quantia de R$ 615,00 e uma bicicleta.”\nParte da sentença: relatório\nRaciocínio: A sentença não informa apreensão de maconha atribuída a Mateus. Como maconha não está entre as drogas identificadas como apreendidas na pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “ocasião em que foram apreendidos em seu poder um aparelho celular Motorola (lacre nº 00006772), a quantia de R$ 615,00 e uma bicicleta.”\nParte da sentença: relatório\nRaciocínio: A sentença não informa apreensão de cocaína ou crack atribuída a Mateus. Como cocaína e crack não estão entre as drogas identificadas como apreendidas na pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “em seu poder foram encontrados um aparelho celular, dinheiro em espécie e a bicicleta”; “revelou a estrutura do tráfico nos bairros Curumim, Vila Nova e Vila Rica, em São Miguel Arcanjo”; “Mateus auxiliou na preparação e embalagem de maconha”; “a guarnição recebeu notícia de que Mateus, foragido do sistema prisional, transitava de bicicleta pelo bairro Curumim recolhendo valores obtidos com a venda de entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona dinheiro apreendido, pontos de venda, preparação e embalagem de droga, além de notícia prévia à abordagem sobre a atividade de venda. Não há menção a balança ou outros petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O dispositivo condena os réus [...] como incursos no artigo 2º, §§ 2º, 3º e 4º, inciso I, da Lei nº 12.850/2013”\nParte da sentença: dispositivo\nRaciocínio: A condenação de Mateus não é por tráfico nem por desclassificação para o art. 28. Assim, pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “A investigação teve origem na recaptura de Mateus dos Anjos Costa, em 10/09/2022, em cumprimento a mandado de recaptura expedido pelo DEECRIM da 3ª RAJ Bauru”\nParte da sentença: relatório\nRaciocínio: A sentença relata recaptura em cumprimento a mandado, não prisão em flagrante. A modalidade de prisão descrita é o cumprimento do mandado de recaptura.\nResposta provisória: Não\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Incidem a agravante da reincidência (artigo 61, inciso I, do Código Penal), em razão da condenação definitiva por tráfico de drogas nos autos nº 1500454-08.2018.8.26.0540”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência de Mateus e a considera na segunda fase da dosimetria.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas, às seis plantas fêmeas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Os acusados permaneceram presos durante toda a instrução” e “mantenho as prisões preventivas”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que os réus permaneceram presos durante a instrução e mantém as prisões preventivas de Mateus e dos demais acusados.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “I MATEUS DOS ANJOS COSTA, como incurso no artigo 2º, §§ 2º, 3º e 4º, inciso I, da Lei nº 12.850/2013”\nParte da sentença: dispositivo\nRaciocínio: Mateus foi condenado por organização criminosa, e não por tráfico. A regra de aplicabilidade limita esta pergunta aos casos de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “I MATEUS DOS ANJOS COSTA, como incurso no artigo 2º, §§ 2º, 3º e 4º, inciso I, da Lei nº 12.850/2013, à pena de 10 (dez) anos e 6 (seis) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena indicada é pela condenação por organização criminosa, não por tráfico. Como o desfecho não foi condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sao Miguel Arcanjo, 26 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 26 de novembro de 2026; convertida para o formato solicitado.\nResposta provisória: 26/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"26/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 25652,
+  "tokens_saida": 4702,
+  "custo_usd": 0.00555735
+ },
+ "erro": null,
+ "segundos": 33.3
+}

@@ -1,0 +1,40 @@
+{
+ "cd_doc": "0S0002DJ10000-28--175948642",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:30:56+00:00",
+ "texto_cortado": false,
+ "caracteres": 3110,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-12"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MATHEUS HENRIQUE MONTEIRO MARTINS  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão acusatória com fim de CONDENAR o réu MATHEUS HENRIQUE MONTEIRO MARTINS como incurso no incurso no artigo 28, caput, da Lei 11.343/06, à pena de advertência sobre os efeitos das drogas (Art. 28, inciso I, da Lei 11.343/06).”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “MATHEUS HENRIQUE MONTEIRO MARTINS foi denunciado como incurso no art. 28 da Lei nº. 11.343/2003.” / “CONDENAR o réu MATHEUS HENRIQUE MONTEIRO MARTINS como incurso no incurso no artigo 28, caput, da Lei 11.343/06”\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença registra denúncia e condenação pelo art. 28, não pelo art. 33. Como não houve imputação pelo art. 33 nem desclassificação a partir dela, o desfecho quanto ao tráfico é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Memoriais finais apresentados oralmente.”\nParte da sentença: relatório\nRaciocínio: A sentença informa que houve memoriais, mas não atribui à defesa pedido de desclassificação, uso próprio ou consumo pessoal. A confissão do réu sobre uso pessoal não equivale a pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “ele dispensou 3 porções de cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica cocaína entre as drogas atribuídas ao réu. Não menciona outras drogas.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “ele dispensou 3 porções de cocaína”\nParte da sentença: fundamentação\nRaciocínio: A maconha não está entre as drogas informadas na pergunta 3, então a pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “ele dispensou 3 porções de cocaína”\nParte da sentença: fundamentação\nRaciocínio: A cocaína está entre as drogas da pergunta 3, mas a sentença não informa o peso em gramas.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “ele dispensou 3 porções de cocaína; com ele foi localizado o importe de R$ 20,00”\nParte da sentença: fundamentação\nRaciocínio: A referência a três porções indica droga fracionada, e a sentença registra dinheiro localizado com o réu. Não menciona outros indícios da lista.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Interrogado, MATHEUS HENRIQUE MONTEIRO MARTINS tem 23 anos, solteiro, tem filha, profissão motoboy, usa cocaína, está preso por tráfico. Sobre os fatos, confessa que estava com a droga para uso pessoal.”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita confissão do réu, prova independente dos depoimentos policiais. Contudo, como a resposta à pergunta 1 não foi condenação por tráfico nem desclassificação para o art. 28, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: —\nRaciocínio: A sentença narra patrulhamento e apreensão, mas não afirma que houve prisão em flagrante, autuação ou condução presa no momento da apreensão.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “À vista da folha de antecedentes do acusado, considerando que a reincidência a que alude o art. 28, §4º da Lei de Drogas é a específica”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona a reincidência em abstrato, mas não afirma que o réu seja reincidente nem reconhece maus antecedentes. Também não o declara primário ou de bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: —\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade indicados ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Interrogado, MATHEUS HENRIQUE MONTEIRO MARTINS tem 23 anos, solteiro, tem filha, profissão motoboy, usa cocaína, está preso por tráfico.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa que o réu estava preso por tráfico, enquanto esta ação trata de posse para consumo pessoal. A referência indica prisão por outro processo, não por este.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “MATHEUS HENRIQUE MONTEIRO MARTINS foi denunciado como incurso no art. 28 da Lei nº. 11.343/2003.”\nParte da sentença: relatório\nRaciocínio: O desfecho da pergunta 1 não foi condenação por tráfico; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de advertência sobre os efeitos das drogas (Art. 28, inciso I, da Lei 11.343/06).”\nParte da sentença: dispositivo\nRaciocínio: A sentença não condena por tráfico nem fixa pena privativa de liberdade por esse crime. Como o desfecho da pergunta 1 não foi condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aparecida, 12 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não foi informada uma data específica da audiência; aplica-se, então, a data indicada no fecho da sentença.\nResposta provisória: 12/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"12/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8652,
+  "tokens_saida": 3379,
+  "custo_usd": 0.00277085
+ },
+ "erro": null,
+ "segundos": 20.4
+}

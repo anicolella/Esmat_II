@@ -1,0 +1,40 @@
+{
+ "cd_doc": "CE00005U00000-604--159555936",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:00:05+00:00",
+ "texto_cortado": false,
+ "caracteres": 32858,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 14240.0,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MILLARY BEATRIZ FIGUEIREDO DA COSTA  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, e por tudo mais que consta dos autos, JULGO PARCIALMENTE PROCEDENTE o pedido formulado na denúncia, para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “a) ABSOLVER a ré MILLARY BEATRIZ FIGUEIREDO DA COSTA, qualificada nos autos, da imputação do delito tipificado no art. 33, caput, da Lei nº 11.343/2006, com fundamento no art. 386, inciso VII, do Código de Processo Penal;”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve a ré selecionada da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “No mérito, quanto a Millary Beatriz Figueiredo da Costa, pugnou por sua absolvição ante a insuficiência de provas de autoria ou participação, forte no art. 386, VII, do Código de Processo Penal e no princípio do in dubio pro reo”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição por insuficiência de provas, não pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “os quais atestaram a natureza, a expressiva quantidade e a nocividade da droga arrecadada, consistente em 16 tijolos de maconha, perfazendo massa líquida total de 14.240g”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica a droga apreendida como maconha; não informa cocaína, crack ou outra droga.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “consistente em 16 tijolos de maconha, perfazendo massa líquida total de 14.240g”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa massa líquida total de 14.240 g. A sentença não separa a apreensão por réu, então uso o total.\nResposta provisória: 14240\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “consistente em 16 tijolos de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica somente maconha entre as drogas apreendidas, sem indicar cocaína ou crack; portanto, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “a equipe recebeu uma denúncia, por meio do telefone oficial da delegacia, acerca do armazenamento de entorpecentes em um imóvel situado em Sumaré.” / “Encontraram expressiva quantidade de drogas dentro de uma mochila, posicionada ao lado da cama, no quarto do casal.” / “A vultosa quantidade da substância entorpecente apreendida, perfazendo quase 15 quilogramas de maconha prensada em tijolos”\nParte da sentença: fundamentação\nRaciocínio: A denúncia anterior à abordagem corresponde a denúncia anônima ou informação prévia. A sentença também menciona 16 tijolos de maconha, isto é, drogas em múltiplas embalagens.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “a) ABSOLVER a ré MILLARY BEATRIZ FIGUEIREDO DA COSTA, qualificada nos autos, da imputação do delito tipificado no art. 33, caput, da Lei nº 11.343/2006, com fundamento no art. 386, inciso VII, do Código de Processo Penal;”\nParte da sentença: dispositivo\nRaciocínio: A ré selecionada foi absolvida, então a pergunta, aplicável apenas em caso de condenação por tráfico ou desclassificação para o art. 28, não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “A materialidade encontra-se comprovada nos autos por meio do auto de prisão em flagrante de fls. 01/02” / “o casal foi encaminhado ao distrito policial.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona o auto de prisão em flagrante e relata que o casal foi encaminhado ao distrito policial após a abordagem.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “a) ABSOLVER a ré MILLARY BEATRIZ FIGUEIREDO DA COSTA”\nParte da sentença: dispositivo\nRaciocínio: A sentença não reconhece reincidência nem maus antecedentes de Millary; a discussão desses fatores na dosimetria refere-se a Wanuty. Como ela foi absolvida, nada é informado sobre esses fatores em relação a ela.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação, dosimetria e dispositivo\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Revogo eventuais cautelares impostas a ré Millary.”\nParte da sentença: dispositivo\nRaciocínio: A sentença revoga eventuais medidas cautelares impostas a Millary; conforme o critério indicado, a revogação de cautelares diversas da prisão indica que ela não estava presa.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “a) ABSOLVER a ré MILLARY BEATRIZ FIGUEIREDO DA COSTA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando o desfecho é condenação por tráfico; Millary foi absolvida.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “a) ABSOLVER a ré MILLARY BEATRIZ FIGUEIREDO DA COSTA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico; Millary foi absolvida e não recebeu pena por esse crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sumaré, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa a data no fecho; convertida para o formato solicitado, é 11/11/2026.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 14240,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 16003,
+  "tokens_saida": 3318,
+  "custo_usd": 0.0036592250000000003
+ },
+ "erro": null,
+ "segundos": 20.8
+}

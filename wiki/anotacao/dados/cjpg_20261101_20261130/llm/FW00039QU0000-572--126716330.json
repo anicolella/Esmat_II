@@ -1,0 +1,43 @@
+{
+ "cd_doc": "FW00039QU0000-572--126716330",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:20:36+00:00",
+ "texto_cortado": false,
+ "caracteres": 34637,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-09"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Alexandre Pereira Pazetto  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Ante o exposto:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ACOLHO A PRELIMINAR DE LITISPENDÊNCIA e julgo extinto o processo, sem resolução de mérito, em relação aos réus Alexandre Pereira Pazetto e Flávio Henrique Silva de Souza”\nParte da sentença: dispositivo\nRaciocínio: O processo de Alexandre foi extinto sem resolução de mérito, e não houve condenação por tráfico, desclassificação para o art. 28 ou absolvição da imputação do art. 33. Esse desfecho se enquadra em “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa de Diego Rangel Romão arguiu preliminares de nulidade por invasão de domicílio e ilicitude de confissão informal e, no mérito, postulou a absolvição ou a desclassificação da conduta”\nParte da sentença: relatório\nRaciocínio: A sentença registra um pedido genérico de desclassificação por outra defesa, sem especificar o art. 28 ou uso próprio. O interrogatório de Alexandre não registra pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “os laudos químico-toxicológicos que atestaram a presença de cocaína, maconha e tetracaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica maconha e cocaína e também a tetracaína, substância distinta das duas categorias específicas e enquadrada em “Outra”. Como não separa as apreensões por réu, considera-se o conjunto informado.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona maconha, mas não informa seu peso em gramas.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona cocaína, mas não informa seu peso; também não informa peso de crack.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “presenciando sua saída em caminhonete e posterior abordagem com apoio de policiais militares”; “sendo localizadas porções de cocaína sobre a mesa, balança de precisão”; “participou das diligências investigativas a partir de denúncias prévias”; “realizou campana na área de lazer de Ronaldo”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona droga em porções, balança de precisão e investigação prévia com denúncias e campana. Não há menção a dinheiro apreendido ou a local conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “os dados telefônicos apreendidos no flagrante anterior de Alexandre em setembro de 2024”\nParte da sentença: fundamentação\nRaciocínio: A pergunta 7 só se aplica se o desfecho for condenação por tráfico ou desclassificação para o art. 28. Alexandre teve o processo extinto sem resolução de mérito.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “dos dados telefônicos apreendidos no flagrante anterior de Alexandre em setembro de 2024”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que Alexandre foi preso em flagrante anteriormente.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Ronaldo e Diego possuem maus antecedentes.”\nParte da sentença: dosimetria\nRaciocínio: A menção expressa a maus antecedentes refere-se a Ronaldo e Diego, não a Alexandre. A sentença não trata da reincidência ou dos antecedentes de Alexandre.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Concedo o direito de recorrerem em liberdade, posto que assim permaneceram durante a instrução processual.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que os réus permaneceram em liberdade durante a instrução e concede o direito de recorrer em liberdade. Isso indica que Alexandre não estava preso por este processo quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “julgo extinto o processo, sem resolução de mérito, em relação aos réus Alexandre Pereira Pazetto e Flávio Henrique Silva de Souza”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando o desfecho é condenação por tráfico. Alexandre não foi condenado por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “julgo extinto o processo, sem resolução de mérito, em relação aos réus Alexandre Pereira Pazetto e Flávio Henrique Silva de Souza”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando o desfecho é condenação por tráfico. Alexandre não recebeu pena por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Joaquim da Barra, 09 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 09 de novembro de 2026.\nResposta provisória: 09/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"09/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 16450,
+  "tokens_saida": 3748,
+  "custo_usd": 0.0039301
+ },
+ "erro": null,
+ "segundos": 23.4
+}

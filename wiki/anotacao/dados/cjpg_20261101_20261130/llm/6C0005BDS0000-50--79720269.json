@@ -1,0 +1,41 @@
+{
+ "cd_doc": "6C0005BDS0000-50--79720269",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:34:28+00:00",
+ "texto_cortado": false,
+ "caracteres": 1676,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-04"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: AMANDA CRISTINA DE SANTANA  \nFrase que abre a fundamentação: “O artigo 107, inciso I, do Código Penal estabelece que a morte do agente constitui causa de extinção da punibilidade, em observância ao princípio constitucional da pessoalidade da pena, previsto no artigo 5º, inciso XLV, da Constituição Federal.”  \nFrase que abre o dispositivo: “Ante o exposto, com fundamento no artigo 107, inciso I, do Código Penal, combinado com o artigo 62 do Código de Processo Penal, DECLARO EXTINTA A PUNIBILIDADE de AMANDA CRISTINA DE SANTANA, em razão de seu falecimento.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DECLARO EXTINTA A PUNIBILIDADE de AMANDA CRISTINA DE SANTANA, em razão de seu falecimento.”\nParte da sentença: dispositivo\nRaciocínio: A sentença extingue a punibilidade em razão do falecimento, sem julgar o mérito da imputação de tráfico. Esse desfecho se enquadra em “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença registra apenas que o Ministério Público pediu a extinção da punibilidade; não menciona pedido da defesa de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não identifica drogas apreendidas nem informa sua natureza. Conforme a orientação, “Não informado” deve ser marcado sozinho.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica se maconha estiver entre as drogas da pergunta 3, e isso não foi informado.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica se cocaína ou crack estiverem entre as drogas da pergunta 3, e isso não foi informado.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O artigo 107, inciso I, do Código Penal estabelece que a morte do agente constitui causa de extinção da punibilidade”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação não menciona indícios de comércio. Como nenhum foi mencionado, aplica-se a opção “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “DECLARO EXTINTA A PUNIBILIDADE de AMANDA CRISTINA DE SANTANA, em razão de seu falecimento.”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico nem desclassificação para o art. 28, então esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A identificação do documento de origem menciona comunicação de prisão em flagrante, o que satisfaz o critério indicado.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes; a extinção da punibilidade não permite presumir qualquer resposta.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios indicados ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa a situação prisional da ré antes da decisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DECLARO EXTINTA A PUNIBILIDADE de AMANDA CRISTINA DE SANTANA, em razão de seu falecimento.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico, que não ocorreu.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico; a sentença não fixa pena.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Paulo, 04 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de sentença proferida em audiência; aplica-se a data no fecho da sentença.\nResposta provisória: 04/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"04/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 7948,
+  "tokens_saida": 2551,
+  "custo_usd": 0.00226885
+ },
+ "erro": null,
+ "segundos": 16.4
+}

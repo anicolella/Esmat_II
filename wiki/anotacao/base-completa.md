@@ -21,7 +21,7 @@ O passo 2 usa a chave da OpenRouter da variável `OPEN_ROUTER_API_KEY` do `~/.Re
 
 ## Pastas
 
-Tudo fica em `wiki/anotacao/dados/cjpg_20261101_20261130/`, fora do git, porque os textos trazem nomes de réus e de testemunhas.
+Tudo fica em `wiki/anotacao/dados/cjpg_20261101_20261130/`. A pasta está no repositório, por decisão dos responsáveis, para que os participantes tenham acesso à base (16/12/2026). Os textos e as análises da LLM trazem nomes de réus e de testemunhas: os julgados são públicos na consulta do TJSP, mas o uso deve se limitar a fins de ensino e pesquisa, sem reprodução de nomes em trabalhos ou publicações. As demais pastas de `dados/` (material da oficina) continuam fora do git.
 
 | Caminho | Conteúdo |
 | --- | --- |

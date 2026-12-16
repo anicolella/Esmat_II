@@ -1,0 +1,42 @@
+{
+ "cd_doc": "F800076SE0000-114--159509872",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:16:12+00:00",
+ "texto_cortado": false,
+ "caracteres": 20296,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 1095.0,
+  "5": 354.5,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Leandro Fabiano Rodrigues (primeiro nomeado no dispositivo).  \nFrase que abre a fundamentação: nenhuma fundamentação foi transcrita; consta que a sentença oral foi gravada.  \nFrase que abre o dispositivo: “Posto isso, pelo mais que dos autos, consta julgo parcialmente procedente...”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “absolvo Leandro Fabiano Rodrigues da imputação contida na denúncia”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu selecionado da imputação, com fundamento no art. 386, inciso V, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em seguida, dada a palavra ao advogado do acusado, foi colhida sua manifestação pelo sistema audiovisual.”\nParte da sentença: relatório\nRaciocínio: A manifestação do advogado de Leandro não foi transcrita. O pedido de desclassificação que aparece expressamente nas alegações está atribuído à defesa de Alexandre, não à de Leandro.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Na sacola dispensada e no interior do barraco foram apreendidos: (I) 200 invólucros plásticos contendo cocaína, pesando 53,1g líquidos; (II) 1.687 microtubos contendo cocaína na forma de crack, pesando 301,4g líquidos; (III) 15 frascos de vidro contendo lança-perfume (diclorometano), com volume de 930ml; e (IV) 524 invólucros plásticos tipo \"zip\" contendo maconha, totalizando 1.095g líquidos”\nParte da sentença: relatório\nRaciocínio: A sentença não separa a apreensão por réu, então se considera o total. A lista inclui maconha, cocaína, crack e lança-perfume, classificado como outra droga.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “524 invólucros plásticos tipo \"zip\" contendo maconha, totalizando 1.095g líquidos”\nParte da sentença: relatório\nRaciocínio: A sentença informa 1.095 g líquidos de maconha; convertendo para o formato solicitado, sem separador de milhar, o valor é 1095.\nResposta provisória: 1095\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “cocaína, pesando 53,1g líquidos; (II) 1.687 microtubos contendo cocaína na forma de crack, pesando 301,4g líquidos”\nParte da sentença: relatório\nRaciocínio: Somam-se 53,1 g de cocaína e 301,4 g de crack, sem incluir outras drogas: 354,5 g.\nResposta provisória: 354.5\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação e dosimetria\nRaciocínio: As referências a drogas fracionadas, balança e local conhecido pelo tráfico aparecem nas alegações do Ministério Público, não em fundamentação ou dosimetria transcritas como manifestação do juiz. Pelo critério, nenhum indício de comércio é mencionado nas partes consideradas.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “absolvo Leandro Fabiano Rodrigues da imputação contida na denúncia”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho para o réu selecionado foi absolvição, esta pergunta só se aplica em caso de condenação por tráfico ou desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Réu Preso” e “dos réus ALEXANDRE DA CRUZ e LEANDRO FABIANO RODRIGUES, presos – respectivamente - no Centro de Detenção Provisória de Hortolândia e Centro de Detenção Provisória de Campinas”\nParte da sentença: relatório\nRaciocínio: A sentença identifica Leandro como preso e registra sua custódia no Centro de Detenção Provisória no contexto do processo.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “absolvo Leandro Fabiano Rodrigues da imputação contida na denúncia”\nParte da sentença: dispositivo\nRaciocínio: O juiz absolve Leandro e não há discussão judicial transcrita sobre reincidência ou maus antecedentes para ele. A alegação do Ministério Público, sem acolhimento expresso do juiz, não basta para marcar “Sim”.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “dos réus ALEXANDRE DA CRUZ e LEANDRO FABIANO RODRIGUES, presos – respectivamente - no Centro de Detenção Provisória de Hortolândia e Centro de Detenção Provisória de Campinas” e “No que se refere a Leandro deverá ser expedido alvará de soltura clausulado.”\nParte da sentença: relatório e dispositivo\nRaciocínio: Leandro estava preso antes da decisão, e o dispositivo determina a expedição de alvará de soltura.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “absolvo Leandro Fabiano Rodrigues da imputação contida na denúncia”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; Leandro foi absolvido da imputação.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “absolvo Leandro Fabiano Rodrigues da imputação contida na denúncia”\nParte da sentença: dispositivo\nRaciocínio: Como Leandro foi absolvido, não há pena definitiva pelo tráfico para converter em meses.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 10 de novembro de 2026” e “Data da Audiência: 10/11/2026”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida oralmente em audiência; conforme a orientação, usa-se a data da audiência.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)? [valores permitidos: Condenação por tráfico, Desclassificação para o art. 28, Absolvição, Outro]\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Maconha, Cocaína, Crack, Outra, Não informado]\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 1095,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 354.5,\n  \"6. 6. Que indícios de comércio a sentença menciona? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Droga fracionada ou embalada, Dinheiro apreendido, Balança ou outros petrechos, Local conhecido de venda, Denúncia anônima ou investigação prévia, Nenhum mencionado]\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante? [valores permitidos: Sim, Não, Não informado]\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes? [valores permitidos: Sim, Não, Não informado]\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida? [valores permitidos: Sim, Não, Não informado]\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)? [valores permitidos: Reconhecido, Afastado, Não discutido]\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13075,
+  "tokens_saida": 4534,
+  "custo_usd": 0.0039012250000000004
+ },
+ "erro": null,
+ "segundos": 30.3
+}

@@ -1,0 +1,44 @@
+{
+ "cd_doc": "CN0000BEK0000-268--136096719",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:25:26+00:00",
+ "texto_cortado": false,
+ "caracteres": 25723,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 74.0,
+  "5": 62.8,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-28"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: DIEGO GOMES  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Isto posto, JULGO PROCEDENTE a pretensão punitiva para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “a) CONDENAR o réu DIEGO GOMES, qualificado nos autos, como incurso no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei de Drogas.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa técnica de DIEGO GOMES postulou a concessão da justiça gratuita, arguiu preliminar de inépcia da denúncia e ausência de justa causa, pleiteou a absolvição sumária com base no artigo 397, inciso III, do Código de Processo Penal, pugnou pela liberdade provisória com aplicação de medidas cautelares alternativas e formulou pedido subsidiário de aplicação do redutor do artigo 33, § 4º”\nParte da sentença: relatório\nRaciocínio: Os pedidos atribuídos à defesa de Diego não incluem desclassificação para o art. 28, uso próprio ou consumo pessoal. O pedido do outro réu mencionado no relatório é de desclassificação para o art. 37, não para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “O exame pericial definitivo confirmou a apreensão de 74,00 gramas de maconha [...] 38,30 gramas de cocaína em pó [...] e 24,50 gramas de cocaína na forma de pedras de crack”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo citado pelo juiz identifica maconha, cocaína em pó e crack. A sentença não separa a apreensão por réu, então são consideradas as drogas apreendidas no total.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “O exame pericial definitivo confirmou a apreensão de 74,00 gramas de maconha”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa 74,00 gramas de maconha; expresso em gramas com ponto decimal, o valor é 74.\nResposta provisória: 74\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “38,30 gramas de cocaína em pó [...] e 24,50 gramas de cocaína na forma de pedras de crack”\nParte da sentença: fundamentação\nRaciocínio: Somando os pesos informados no laudo definitivo para cocaína em pó e crack, o total é 38.30 + 24.50 = 62.8 gramas.\nResposta provisória: 62.8\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “quase trezentas porções individuais prontas para a entrega imediata (98 de maconha, 99 de cocaína e 99 de crack), somadas à apreensão de relevante quantia em dinheiro trocado (R$ 458,00)” e “local de intensa traficância no Bairro dos Brancos”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas fracionadas, dinheiro apreendido e local conhecido por intensa traficância. Também relata monitoramento velado com drone antes da incursão, que se enquadra como investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ouvida em juízo, a testemunha presencial Reginaldo da Silva Moreira confirmou de maneira minudente que se dirigiu até o local dos fatos [...] com o exclusivo intuito de adquirir uma porção de maconha pelo valor de R$ 20,00.”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita como prova de autoria o depoimento de Reginaldo, testemunha não policial e comprador presencial. Portanto, a prova não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Deliberada a incursão, a equipe abordou DIEGO GOMES no exato momento em que vendia entorpecentes ao comprador Reginaldo da Silva Moreira, apreendendo a sacola contendo as drogas e o montante de R$ 458,00 em dinheiro trocado.”\nParte da sentença: relatório\nRaciocínio: A sentença também afirma que, após a abordagem, os policiais efetuaram a prisão de ambos. Isso registra a prisão do réu no momento da apreensão.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “inexistem circunstâncias atenuantes ou agravantes a serem sopesadas, porquanto o réu exerceu o direito ao silêncio e é tecnicamente primário”\nParte da sentença: dosimetria\nRaciocínio: A dosimetria afirma expressamente que Diego é tecnicamente primário, sem reconhecer reincidência ou maus antecedentes para ele.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Quanto a DIEGO GOMES, revogo a prisão preventiva e expedir alvará de soltura, se por outro motivo não estiver preso”\nParte da sentença: dispositivo\nRaciocínio: A revogação da prisão preventiva e a determinação de expedição de alvará indicam que Diego estava preso por este processo antes da decisão sobre sua custódia.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Reconheço, contudo, a causa de diminuição prevista no artigo 33, § 4º, da Lei nº 11.343/2006” e “aplico a redução máxima de 2/3 (dois terços)”\nParte da sentença: dosimetria\nRaciocínio: Embora a fundamentação anterior afaste o redutor para Diego, a dosimetria expressamente o reconhece e aplica a redução máxima. Pela ordem de prevalência indicada, a dosimetria prevalece sobre a fundamentação.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Fixo a pena definitiva de DIEGO GOMES em 1 (um) ano e 8 (oito) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 1 ano e 8 meses. Convertida em meses, corresponde a 12 + 8 = 20 meses.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Itapecerica da Serra, 28 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 28 de novembro de 2026; no formato solicitado, DD/MM/AAAA.\nResposta provisória: 28/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 74,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 62.8,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. 14. Data da sentença\": \"28/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14705,
+  "tokens_saida": 3502,
+  "custo_usd": 0.003588975
+ },
+ "erro": null,
+ "segundos": 22.5
+}

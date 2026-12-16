@@ -1,0 +1,40 @@
+{
+ "cd_doc": "CG0000CVQ0000-224--135566270",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:03:38+00:00",
+ "texto_cortado": false,
+ "caracteres": 16898,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 3735.1,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 66.0,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Danilo Ramirez de Oliveira  \nFrase que abre a fundamentação: “D E C I D O.”  \nFrase que abre o dispositivo: “Isto posto, julgo procedente esta ação penal e, em consequência:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “condeno o acusado Danilo Ramirez de Oliveira [...] por infração ao art. 33, caput, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Danilo expressamente pelo art. 33, caput.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa sustentou preliminares, pugnou pela absolvição e apresentou teses subsidiárias.”\nParte da sentença: relatório\nRaciocínio: A sentença não atribui à defesa pedido de desclassificação para o art. 28, nem registra que o juiz tenha respondido a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “confirmando a presença de Tetrahidrocanabinol”; “posse direta de quase quatro quilos de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica a droga como maconha; não menciona cocaína, crack ou outra droga.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “o laudo de constatação inicial apontou massa líquida de 3.735,1 gramas”\nParte da sentença: fundamentação\nRaciocínio: O trecho informa a massa líquida do laudo de constatação, que corresponde a 3735.1 gramas.\nResposta provisória: 3735.1\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “confirmando a presença de Tetrahidrocanabinol”\nParte da sentença: fundamentação\nRaciocínio: A sentença não identifica cocaína nem crack entre as drogas; como a pergunta só se aplica se uma delas estiver entre as drogas da pergunta 3, não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “visualizaram no interior quatro tijolos compactados e um saco com maconha”; “nas imediações há pontos de tráfico, tratando-se de uma região conhecida da polícia.”\nParte da sentença: fundamentação\nRaciocínio: Os vários tijolos indicam droga dividida em embalagens, e a sentença menciona pontos de tráfico nas imediações. Não menciona dinheiro apreendido, petrechos ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O veículo Toyota Corolla, placas GCR-6B40, foi locado por Danilo perante a locadora Loccar em Ourinhos no dia 17 de agosto de 2026 (fls. 17/23, do apenso nº 0000989-15.2026.8.26.0448).”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz menciona registro documental de que Danilo locou o veículo em cujo porta-malas estava a droga, como elemento para atribuir-lhe a posse.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Houve prisão em flagrante.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que houve prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “No tocante a Danilo, presente a atenuante da menoridade relativa, pois contava com menos de 21 anos na data do fato”\nParte da sentença: dosimetria\nRaciocínio: A sentença não reconhece reincidência nem maus antecedentes de Danilo; as referências a maus antecedentes e reincidência são relativas a Jonatha.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Os réus responderam presos ao processo”\nParte da sentença: dispositivo\nRaciocínio: A sentença declara que os réus permaneceram presos durante o processo.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Inaplicável o redutor do art. 33, § 4º, da Lei 11.343/2006.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente o redutor do § 4º e o afasta.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “condeno o acusado Danilo Ramirez de Oliveira [...] à pena de 5 anos, 6 meses e 20 dias de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena definitiva corresponde a 5 anos e 6 meses; desconsiderando os dias, são 66 meses.\nResposta provisória: 66\n\n14. Data da sentença\nTrecho: “Guarulhos, 10 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 10 de novembro de 2026.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 3735.1,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 66,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11792,
+  "tokens_saida": 3944,
+  "custo_usd": 0.0034458500000000003
+ },
+ "erro": null,
+ "segundos": 25.8
+}

@@ -1,0 +1,41 @@
+{
+ "cd_doc": "AI0000NXZ0000-602--140572992",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:40:43+00:00",
+ "texto_cortado": false,
+ "caracteres": 99871,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 2375.73,
+  "5": 999.0,
+  "6": [
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-23"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MATHEUS FEITOSA VIEIRA DE CAMARGO  \nFrase que abre a fundamentação: “FUNDAMENTO. DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, e por tudo mais que dos autos consta, JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR o réu MATHEUS FEITOSA VIEIRA DE CAMARGO [...] como incurso no artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 35, não pelo art. 33. Como a orientação classifica condenação apenas pelo art. 35 como “Outro”, essa é a resposta.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “No mérito, pediu a absolvição, por se tratar de fonte única, sem corroboração externa, ser a liderança mera leitura policial de recortes de conversas e não haver prova de associação estável e permanente.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, mas não pedido de desclassificação para o art. 28, uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Quando de sua prisão em flagrante, em 28 de maio de 2025, trazia consigo 999 g de cocaína e 2.375,73 g de maconha, além de balança e R$ 6.728,00 em dinheiro”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui ao réu apreensão de cocaína e maconha. A substância adicional de resultado inconclusivo não é identificada como droga.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “trazia consigo 999 g de cocaína e 2.375,73 g de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 2.375,73 g de maconha, que corresponde a 2375.73 gramas.\nResposta provisória: 2375.73\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “trazia consigo 999 g de cocaína e 2.375,73 g de maconha, além de 954 g de substância semelhante à cocaína, de resultado pericial inconclusivo”\nParte da sentença: dosimetria\nRaciocínio: A sentença informa 999 g de cocaína. Os 954 g adicionais tiveram resultado pericial inconclusivo e, portanto, não são somados como cocaína ou crack identificados.\nResposta provisória: 999\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “trazia consigo 999 g de cocaína e 2.375,73 g de maconha, além de balança e R$ 6.728,00 em dinheiro”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona dinheiro apreendido com o réu e uma balança. Não há, nesse trecho, indicação de droga fracionada ou embalada.\nResposta provisória: [\"Dinheiro apreendido\", \"Balança ou outros petrechos\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “CONDENAR o réu MATHEUS FEITOSA VIEIRA DE CAMARGO [...] como incurso no artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 é condenação apenas pelo art. 35, não por tráfico nem desclassificação para o art. 28. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “as investigações se originaram da prisão em flagrante de Matheus Feitosa, efetuada pela Polícia Militar em 28 de maio de 2025”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “os réus Matheus Xavier, Rafael, Jenifer e Matheus Feitosa são primários e não ostentam maus antecedentes”\nParte da sentença: dosimetria\nRaciocínio: O juiz afirma expressamente que o réu selecionado é primário e não tem maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhuma\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “verifico que os réus Matheus Feitosa Vieira de Camargo, Igor Mazuelas de Camargo e Jenifer Adalia de Oliveira encontram-se atualmente segregados cautelarmente” / “Mantenho, pois, as prisões preventivas dos três réus”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que Matheus Feitosa estava preso cautelarmente e mantém sua prisão preventiva.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “CONDENAR o réu MATHEUS FEITOSA VIEIRA DE CAMARGO [...] como incurso no artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O réu foi condenado pelo art. 35, não por tráfico. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “CONDENAR o réu MATHEUS FEITOSA VIEIRA DE CAMARGO [...] como incurso no artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A pena imposta é pelo art. 35, não pelo tráfico. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sorocaba, 23 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 23 de novembro de 2026.\nResposta provisória: 23/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)? [valores permitidos: Condenação por tráfico, Desclassificação para o art. 28, Absolvição, Outro]\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Maconha, Cocaína, Crack, Outra, Não informado]\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 2375.73,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 999,\n  \"6. 6. Que indícios de comércio a sentença menciona? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Droga fracionada ou embalada, Dinheiro apreendido, Balança ou outros petrechos, Local conhecido de venda, Denúncia anônima ou investigação prévia, Nenhum mencionado]\": [\"Dinheiro apreendido\", \"Balança ou outros petrechos\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante? [valores permitidos: Sim, Não, Não informado]\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes? [valores permitidos: Sim, Não, Não informado]\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida? [valores permitidos: Sim, Não, Não informado]\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)? [valores permitidos: Reconhecido, Afastado, Não discutido]\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"23/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 34362,
+  "tokens_saida": 3568,
+  "custo_usd": 0.0060791
+ },
+ "erro": null,
+ "segundos": 23.8
+}

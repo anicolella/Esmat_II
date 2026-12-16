@@ -1,0 +1,40 @@
+{
+ "cd_doc": "HC000BO1Z0000-624--140729053",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:27:58+00:00",
+ "texto_cortado": false,
+ "caracteres": 6643,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: BRENO FURQUIM PENA (nome no dispositivo).\nFrase que abre a fundamentação: “Fundamento e DECIDO.”\nFrase que abre o dispositivo: “Por tudo quanto exposto e pelo que mais dos autos consta, JULGO PROCEDENTE o pedido para condenar BRENO FURQUIM PENA, qualificado nos autos, à pena de advertência sobre os efeitos da droga, por incurso nas penas do artigo 28, da Lei nº 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE o pedido para condenar BRENO FURQUIM PENA, qualificado nos autos, à pena de advertência sobre os efeitos da droga, por incurso nas penas do artigo 28, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena pelo art. 28, mas não informa condenação pelo art. 33 nem que houve denúncia por tráfico ou desclassificação. Como a sentença não registra desfecho quanto ao art. 33, o valor é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não atribui à defesa pedido de desclassificação para o art. 28. A declaração do réu de que a droga era para consumo pessoal não equivale a pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “24 porções de cocaína foram apreendidas com o acusado. Nas proximidades, outras 33 porções de cocaína foram localizadas.” / “apenas as porções de cocaína, sob a forma de crack, eram de sua propriedade”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona cocaína e identifica porções de cocaína sob a forma de crack. Como não separa integralmente as porções por réu, considera-se a apreensão descrita.\nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “24 porções de cocaína foram apreendidas com o acusado.”\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona maconha; pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “24 porções de cocaína foram apreendidas com o acusado.” / “apenas as porções de cocaína, sob a forma de crack, eram de sua propriedade”\nParte da sentença: fundamentação\nRaciocínio: Cocaína e crack foram mencionados, então a pergunta é aplicável. A sentença não informa o peso em gramas.\nResposta provisória: \n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Em abordagem, 24 porções de cocaína foram apreendidas com o acusado. Nas proximidades, outras 33 porções de cocaína foram localizadas.”\nParte da sentença: fundamentação\nRaciocínio: O depoimento transcrito menciona porções individualizadas, que contam como droga fracionada. Não há menção, nesse trecho, aos demais indícios listados.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Breno, em Juízo, sob o crivo do contraditório e da ampla defesa, confessou a prática dos fatos, afirmando que apenas as porções de cocaína, sob a forma de crack, eram de sua propriedade, sendo destinadas ao consumo pessoal.”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita confissão do réu em juízo, prova independente dos depoimentos policiais. Contudo, como o desfecho da pergunta 1 foi “Outro”, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Em abordagem, 24 porções de cocaína foram apreendidas com o acusado.”\nParte da sentença: fundamentação\nRaciocínio: A sentença relata abordagem e apreensão, mas não afirma que o réu foi preso em flagrante, autuado ou conduzido preso.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não reconhece reincidência nem maus antecedentes. A referência a o réu estar detido em cumprimento de pena privativa de liberdade não é, por si só, esse reconhecimento.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Atento à personalidade de Breno, que se encontra detido, em cumprimento de pena privativa da liberdade” / “concedo o direito de apelar em liberdade por conta deste processo, o que não prejudica eventual prisão cautelar decretada em outro processo”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa que ele estava detido em cumprimento de pena e ressalva prisão em outro processo. Para este processo, concedeu o direito de apelar em liberdade.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “à pena de advertência sobre os efeitos da droga, por incurso nas penas do artigo 28, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho da pergunta 1 não foi condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de advertência sobre os efeitos da droga, por incurso nas penas do artigo 28, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho da pergunta 1 não foi condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Tatui, 10 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 10 de novembro de 2026.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9411,
+  "tokens_saida": 4318,
+  "custo_usd": 0.003335225
+ },
+ "erro": null,
+ "segundos": 28.3
+}

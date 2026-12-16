@@ -1,0 +1,49 @@
+{
+ "cd_doc": "H50006WRR0000-577--174285788",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:29:36+00:00",
+ "texto_cortado": false,
+ "caracteres": 23960,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 290.0,
+  "5": 270.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {
+  "14": "data inválida: Não informado"
+ },
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: Luís Fernando Pereira Siqueira  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER os réus LUÍS FERNANDO PEREIRA SIQUEIRA e ERIK RODRIGUES GUEDES da imputação relativa ao artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente Luís Fernando da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa técnica de Luís Fernando pleiteou a absolvição por fragilidade probatória quanto à autoria [...] Subsidiariamente, requereu o afastamento da reincidência pelo transcurso do prazo depurador, privilégio do artigo 33, § 4º, regime inicial aberto e substituição da pena de privativa de liberdade”\nParte da sentença: relatório\nRaciocínio: Para Luís Fernando, a sentença registra pedido de absolvição e pedidos subsidiários, mas não de desclassificação para o art. 28 ou para uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “O laudo definitivo atestou resultado positivo para a presença de substâncias ilícitas de uso proscrito em território nacional, enquadradas nas listas da Portaria SVS/MS nº 344/1998: cocaína, tetrahidrocannabinol - THC (maconha, haxixe e skunk), tricloroetileno (lança-perfume) e tenanfetamina - MDA (drogas sintéticas em comprimidos)”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica cocaína, THC — incluindo maconha —, lança-perfume e drogas sintéticas. Como prevalece o laudo, não marco crack, que não é identificado nele.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “fixo a pena-base acima do mínimo, em 05 anos e 10 meses de reclusão e 583 dias-multa”; “(215g de maconha [...] 75g de skunk)”\nParte da sentença: dosimetria\nRaciocínio: A sentença informa 215 g de maconha e 75 g de skunk; somo as formas de maconha indicadas, totalizando 290 g.\nResposta provisória: 290\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “(215g de maconha, 175g de cocaína, 95g de crack, 75g de skunk, 820g de lança-perfume e comprimidos de drogas sintéticas fracionados para difusão)”\nParte da sentença: dosimetria\nRaciocínio: A sentença informa 175 g de cocaína e 95 g de crack. Somados, totalizam 270 g.\nResposta provisória: 270\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A operação policial foi deflagrada a partir de informações prévias sobre tráfico de entorpecentes defronte ao bloco 7 do conjunto habitacional CDHU do Cajuru, ponto amplamente conhecido pela traficância, ensejando monitoramento prévio pelo setor de inteligência com o auxílio de drone institucional”; “uma mochila carregada com expressiva variedade de entorpecentes fracionados”; “No local de onde eles correram, encontraram uma sacola com as drogas e o dinheiro.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas fracionadas, dinheiro apreendido, local conhecido pela traficância e informação e monitoramento prévios.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Os registros em vídeo do drone e das câmeras corporais demonstram que Luís Fernando se dirigiu diretamente ao seu veículo ao perceber a aproximação das viaturas”; “o corréu confesso Micael asseverou expressamente em juízo que sequer conhecia Luís Fernando”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita imagens e depoimento judicial do corréu, mas os utiliza para afastar a participação de Luís Fernando, não para atribuir a ele a droga. Não cita prova não policial que o vincule à droga.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Foi lavrado auto de prisão em flagrante.”; “O investigado Luís Fernando foi liberado pela autoridade policial sem indiciamento originário”\nParte da sentença: relatório\nRaciocínio: A sentença menciona a lavratura de auto de prisão em flagrante no contexto do caso, embora registre que Luís Fernando foi liberado pela autoridade policial.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “A defesa técnica de Luís Fernando pleiteou a absolvição por fragilidade probatória quanto à autoria”; “ABSOLVER os réus LUÍS FERNANDO PEREIRA SIQUEIRA e ERIK RODRIGUES GUEDES”\nParte da sentença: relatório e dispositivo\nRaciocínio: Embora a defesa tenha pedido o afastamento da reincidência e o réu tenha mencionado condenação anterior, a sentença não reconhece reincidência nem maus antecedentes para ele; ele foi absolvido.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Cesse-se qualquer medida cautelar remanescente em face de Luís Fernando e Erik.”\nParte da sentença: dispositivo\nRaciocínio: A sentença determina a cessação das medidas cautelares remanescentes de Luís Fernando e não indica que ele estivesse preso.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: Luís Fernando foi absolvido da imputação de tráfico; a pergunta só se aplica a réu condenado por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER os réus LUÍS FERNANDO PEREIRA SIQUEIRA e ERIK RODRIGUES GUEDES da imputação relativa ao artigo 33, caput”\nParte da sentença: dispositivo\nRaciocínio: Luís Fernando foi absolvido da imputação de tráfico; a pergunta só se aplica a réu condenado por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São José dos Campos, data da assinatura eletrônica.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta, e a sentença não registra a data da audiência como data de prolação.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 290,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 270,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"Não informado\"\n}",
+ "uso": {
+  "tokens_entrada": 13930,
+  "tokens_saida": 5149,
+  "custo_usd": 0.004315599999999999
+ },
+ "erro": null,
+ "segundos": 31.1
+}

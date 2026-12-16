@@ -1,0 +1,41 @@
+{
+ "cd_doc": "CN00003DH0000-68--198760390",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:09:43+00:00",
+ "texto_cortado": false,
+ "caracteres": 7839,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Crack"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MATHEUS SOUZA SILVA  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Diante do exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “condenar o(a) ré(u) MATHEUS SOUZA SILVA como incurso(a) no artigo 33, § 4o, da Lei n. 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, ainda que com a causa de diminuição do § 4º.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “As partes apresentaram alegações finais por escrito”\nParte da sentença: relatório\nRaciocínio: A sentença registra a apresentação das alegações, mas não atribui à defesa pedido de desclassificação para o art. 28 nem informa que o juiz respondeu a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “havia uma sacola de cor preta, aberta, contendo em seu interior: 210 pedras de crack, 13 tabletes de maconha”\nParte da sentença: fundamentação\nRaciocínio: O trecho identifica expressamente crack e maconha, sem mencionar outras drogas.\nResposta provisória: [\"Maconha\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença informa o número de tabletes, mas não informa o peso da maconha em gramas.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença informa o número de pedras de crack, mas não informa o peso em gramas de crack ou cocaína.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “210 pedras de crack, 13 tabletes de maconha e a quantia de R$ 5.505,00 em dinheiro.”\nParte da sentença: fundamentação\nRaciocínio: As pedras individualizadas indicam droga fracionada ou embalada, e o trecho também registra dinheiro apreendido.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O réu admitiu em juízo que transportava as drogas a pedido de um ‘menino’ por R$ 150,00”\nParte da sentença: fundamentação\nRaciocínio: A confissão judicial é prova independente dos depoimentos policiais para atribuir a droga ao réu.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Em 12 de maio de 2026 ela foi rejeitada, a denúncia foi recebida, designada audiência de instrução e concedida liberdade provisória ao réu”\nParte da sentença: relatório\nRaciocínio: A sentença menciona liberdade provisória e posterior soltura, mas não afirma prisão em flagrante, auto de prisão em flagrante ou outro marcador previsto na orientação.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “uma vez que o réu é primário, não tem maus antecedentes”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que o réu é primário e não tem maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios indicados ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O réu foi posto em liberdade”\nParte da sentença: relatório\nRaciocínio: A sentença registra que o réu foi posto em liberdade antes do julgamento.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “entendo por bem proceder à redução em 2/3”\nParte da sentença: dosimetria\nRaciocínio: A sentença aplica expressamente a causa de diminuição do art. 33, § 4º, reduzindo a pena em dois terços.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de 1 (um) ano e 8 (oito) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: Um ano e oito meses correspondem a 20 meses.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Barueri, 3 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 3 de novembro de 2026.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9561,
+  "tokens_saida": 2997,
+  "custo_usd": 0.002693475
+ },
+ "erro": null,
+ "segundos": 17.3
+}

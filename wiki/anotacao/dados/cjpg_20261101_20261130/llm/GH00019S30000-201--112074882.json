@@ -1,0 +1,43 @@
+{
+ "cd_doc": "GH00019S30000-201--112074882",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:22:38+00:00",
+ "texto_cortado": false,
+ "caracteres": 35369,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 15.2,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 81.0,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: DENER SPARAPAN DA SILVA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “DISPOSITIVO Ante o exposto, JULGO PROCEDENTE a pretensão punitiva”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)  \nTrecho: “JULGO PROCEDENTE a pretensão punitiva para CONDENAR DENER SPARAPAN DA SILVA, qualificado nos autos, como incurso no artigo 33, caput da Lei n.º 11.343/06”  \nParte da sentença: dispositivo  \nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, da Lei 11.343/06.  \nResposta provisória: Condenação por tráfico\n\n2. Pedido da defesa de desclassificação para o art. 28  \nTrecho: “No mérito, alegou divergência na dinâmica da abordagem quanto à entrega de drogas a Mauro, condições deficientes de visualização noturna, contradições na revista domiciliar e na indicação dos porta-óculos, inadmissibilidade da suposta confissão informal, divergência nas massas líquidas descritas nos laudos periciais e insuficiência probatória, pleiteando a absolvição com base no artigo 386, inciso VII, do CPP.”  \nParte da sentença: relatório  \nRaciocínio: O relatório atribui à defesa pedido de absolvição e pedidos subsidiários, mas não registra pedido de desclassificação para o art. 28 ou uso pessoal.  \nResposta provisória: Não\n\n3. Drogas apreendidas  \nTrecho: “o exame químico-toxicológico atestou de forma conclusiva a presença da substância entorpecente cocaína, tanto em sua forma particulada (pó) quanto na apresentação petrificada conhecida popularmente como crack”  \nParte da sentença: fundamentação  \nRaciocínio: O laudo definitivo identifica cocaína e crack; não há maconha nem outra droga indicada como apreendida.  \nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?  \nTrecho: “o exame químico-toxicológico atestou de forma conclusiva a presença da substância entorpecente cocaína, tanto em sua forma particulada (pó) quanto na apresentação petrificada conhecida popularmente como crack”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença identifica cocaína e crack, mas não maconha. Como a pergunta só se aplica quando maconha consta entre as drogas, não se aplica.  \nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?  \nTrecho: “o laudo toxicológico definitivo especificou expressamente que as amostras analisadas foram extraídas da massa líquida total de 9,32 gramas de cocaína particulada e 5,88 gramas de crack”  \nParte da sentença: fundamentação  \nRaciocínio: Uso as massas líquidas do laudo definitivo e somo 9,32 g de cocaína a 5,88 g de crack: 15,2 g.  \nResposta provisória: 15.2\n\n6. Indícios de comércio mencionados  \nTrecho: “a apreensão de 05 porções de crack e 03 porções de cocaína em suas vestes, além de dinheiro trocado”; “em região amplamente conhecida pela traficância, motivada por denúncias pretéritas e reiteradas”; “localizaram numa caixa de papelão uma grande quantia em dinheiro trocado, pedras de crack e porções de cocaína, dentro de dois porta-óculos”  \nParte da sentença: fundamentação  \nRaciocínio: A fundamentação menciona drogas em porções, dinheiro apreendido, local conhecido pela traficância e denúncias prévias. Não menciona balança ou outros petrechos entre os indícios de comércio.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?  \nTrecho: “Informalmente, o réu admitiu a traficância, alegando que ‘tinha perdido’.”  \nParte da sentença: fundamentação  \nRaciocínio: A única confissão mencionada é informal e relatada por policial, que não conta segundo o critério da pergunta. A sentença não cita confissão em juízo ou na delegacia, testemunha não policial que incrimine o réu, nem prova técnica ou documental de autoria.  \nResposta provisória: Sim\n\n8. Houve prisão em flagrante?  \nTrecho: “O MINISTÉRIO PÚBLICO DO ESTADO DE SÃO PAULO ofereceu denúncia em face de DENER SPARAPAN DA SILVA”; “Documento de Origem: Comunicação de Prisão em Flagrante”  \nParte da sentença: relatório  \nRaciocínio: A sentença identifica a comunicação de prisão em flagrante entre os documentos de origem, o que indica prisão em flagrante.  \nResposta provisória: Sim\n\n9. Reincidência ou maus antecedentes  \nTrecho: “Presente a agravante da reincidência (Processo nº 1501105-53.2019.8.26.0201), motivo pelo qual exaspero a pena em 1/6”  \nParte da sentença: dosimetria  \nRaciocínio: O juiz reconhece expressamente a agravante da reincidência e a utiliza para aumentar a pena.  \nResposta provisória: Sim\n\n10. Menção ao Tema 506 do STF ou ao RE 635.659  \nTrecho: nenhum trecho encontrado  \nParte da sentença: fundamentação  \nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?  \nTrecho: “mantenho a prisão preventiva de Dener Sparapan da Silva”; “tendo permanecido preso durante todo o curso processual”  \nParte da sentença: dispositivo  \nRaciocínio: O dispositivo mantém a prisão preventiva e afirma que o réu permaneceu preso durante o processo.  \nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)  \nTrecho: “Na terceira fase, inviável a aplicação do privilégio ao caso em tela, porquanto, restou evidenciado que o acusado se dedica a atividades criminosas, considerada a sua reincidência, acima mencionada.”  \nParte da sentença: dosimetria  \nRaciocínio: O juiz examina o privilégio e afasta sua aplicação por dedicação a atividades criminosas e reincidência.  \nResposta provisória: Afastado\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses  \nTrecho: “Torno a pena definitiva em 06 anos, 09 meses e 20 dias de reclusão”  \nParte da sentença: dosimetria  \nRaciocínio: Considero a pena definitiva ao fim da terceira fase: 6 anos e 9 meses correspondem a 81 meses; os dias são desconsiderados.  \nResposta provisória: 81\n\n14. Data da sentença  \nTrecho: “Garça, 03 de novembro de 2026.”  \nParte da sentença: dispositivo  \nRaciocínio: Uso a data indicada no fecho da sentença.  \nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 15.2,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 81,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 17416,
+  "tokens_saida": 3230,
+  "custo_usd": 0.00379185
+ },
+ "erro": null,
+ "segundos": 20.0
+}

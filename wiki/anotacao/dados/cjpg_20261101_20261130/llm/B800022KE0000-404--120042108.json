@@ -1,0 +1,44 @@
+{
+ "cd_doc": "B800022KE0000-404--120042108",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:53:47+00:00",
+ "texto_cortado": false,
+ "caracteres": 13568,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha"
+  ],
+  "4": 2.35,
+  "5": null,
+  "6": [
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: IGOR DA COSTA ROLDÃO  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER o acusado IGOR DA COSTA ROLDÃO, com qualificação completa nos autos, como incurso nos artigos 33, ‘caput’ e 35, ‘caput’, ambos da Lei nº 11.343/06, em concurso material, na forma do art. 69, ‘caput’ do Código Penal, o que faço com fundamento no artigo 386, VII, do CPP.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER o acusado IGOR DA COSTA ROLDÃO [...] como incurso nos artigos 33, ‘caput’ e 35, ‘caput’, ambos da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente Igor da imputação do art. 33.  \nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa de IGOR postulou, em síntese, por sua absolvição. Subsidiariamente, pugnou pela desclassificação para o delito de posse de drogas para consumo pessoal”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido subsidiário de desclassificação para posse para consumo pessoal, correspondente ao art. 28.  \nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “foram surpreendidos por policiais civis guardando e mantendo em depósito, para fins de tráfico, 1 (uma) porção de maconha”\nParte da sentença: relatório\nRaciocínio: A droga expressamente identificada na sentença é maconha; não há outra droga indicada como apreendida.  \nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “1 (uma) porção de maconha, totalizando peso líquido de 2,350g (dois gramas, trezentos e cinquenta miligramas)”\nParte da sentença: relatório\nRaciocínio: A sentença informa peso líquido de 2,350 gramas, que, com ponto decimal, corresponde a 2.35 gramas.  \nResposta provisória: 2.35\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “1 (uma) porção de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença identifica apenas maconha entre as drogas apreendidas; como cocaína e crack não estão entre elas, a pergunta não se aplica.  \nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “auto de exibição e apreensão da droga, petrechos usados para fracionamento e embalo do entorpecente”; “receberam várias denúncias de que no local havia um ponto de tráfico de drogas”; “Fizeram monitoramento velado”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona petrechos, descreve o local como ponto de tráfico e relata denúncias e monitoramento anteriores. Não marco dinheiro apreendido porque o juiz afirma que a quantia não estava com Igor, nem droga fracionada ou embalada porque só se menciona uma porção, sem descrição de fracionamento.  \nResposta provisória: [\"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “o cadastro da máquina de cartão em nome do acudado constitui indício relevante”; “Todavia, o cadastro demonstra, no máximo, a titularidade formal do equipamento.”\nParte da sentença: fundamentação\nRaciocínio: O juiz também considera o registro da máquina em nome de Igor, elemento documental independente dos depoimentos policiais, embora conclua que ele não prova quem a operava nem vincula Igor à traficância.  \nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “o acusado encontra-se preso neste momento por decisão proferida em outro processo.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa prisão por outro processo, mas não diz que Igor foi preso em flagrante neste caso. A mera presença no imóvel durante a busca não basta para presumir flagrante.  \nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Quanto aos antecedentes e à reputação do acusado Igor, as referências feitas pelos policiais são genéricas, e o próprio acusado afirmou que seus antecedentes são por roubo. Ainda que existam registros, eles não podem suprir a ausência de prova do fato imputado.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona antecedentes, mas não reconhece reincidência nem maus antecedentes para fins de dosimetria.  \nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “o acusado encontra-se preso neste momento por decisão proferida em outro processo.”\nParte da sentença: dispositivo\nRaciocínio: A sentença esclarece que Igor estava preso, mas por decisão de outro processo; pela orientação, essa situação corresponde a Não quanto à prisão por este processo.  \nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER o acusado IGOR DA COSTA ROLDÃO”\nParte da sentença: dispositivo\nRaciocínio: A absolvição não é condenação por tráfico; portanto, a pergunta não se aplica.  \nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER o acusado IGOR DA COSTA ROLDÃO”\nParte da sentença: dispositivo\nRaciocínio: Como Igor foi absolvido da imputação de tráfico, não há pena definitiva por esse crime.  \nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Orlandia, 03 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença; convertida para o formato DD/MM/AAAA.  \nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 2.35,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11203,
+  "tokens_saida": 5615,
+  "custo_usd": 0.004207725
+ },
+ "erro": null,
+ "segundos": 40.3
+}

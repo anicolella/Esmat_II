@@ -1,0 +1,43 @@
+{
+ "cd_doc": "FT0001ARR0000-526--139974706",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:19:53+00:00",
+ "texto_cortado": false,
+ "caracteres": 16722,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Não",
+  "3": [
+   "Crack"
+  ],
+  "4": null,
+  "5": 0.12,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: PABLO DOS SANTOS  \nFrase que abre a fundamentação: “Trata-se de ação penal que se destina a apurar a responsabilidade do réu pela prática de conduta configurativa do crime de tráfico de drogas (art. 33, “caput” da Lei 11.343/06).”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva estatal para, com fundamento no art. 383 e 387 do Código de Processo Penal, DESCLASSIFICAR a imputação formulada contra o réu e condenar PABLO DOS SANTOS, qualificado nos autos, pela prática da conduta prevista no art. 28, caput, da Lei nº 11.343/2006 à pena de prestação de serviços à comunidade pelo prazo de 5 (cinco) meses, com fulcro no art. 28, inciso II, e § 3º, da Lei nº 11.343/2006.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DESCLASSIFICAR a imputação formulada contra o réu e condenar PABLO DOS SANTOS, qualificado nos autos, pela prática da conduta prevista no art. 28, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica expressamente a imputação de tráfico para o art. 28.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, em alegações finais, requereu a absolvição.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, mas não pedido defensivo de desclassificação para o art. 28. A desclassificação foi determinada pelo juiz.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Os dez pinos de cocaína foram encontrados posteriormente enterrados no solo da praça”; “Na espécie, quanto à quantidade e natureza da substância efetivamente vinculada ao réu, apreendeu-se em sua posse direta exclusivamente uma pedra de crack de 0,12 grama”\nParte da sentença: fundamentação\nRaciocínio: A sentença conclui que a substância efetivamente vinculada ao réu era a pedra de crack; a propriedade dos pinos de cocaína encontrados no solo ficou em dúvida.\nResposta provisória: [\"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “apreendeu-se em sua posse direta exclusivamente uma pedra de crack de 0,12 grama”\nParte da sentença: fundamentação\nRaciocínio: A maconha não está entre as drogas identificadas na resposta à pergunta 3, portanto a pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “apreendeu-se em sua posse direta exclusivamente uma pedra de crack de 0,12 grama”\nParte da sentença: fundamentação\nRaciocínio: Considerando as drogas atribuídas ao réu na pergunta 3, soma-se apenas o crack, cuja massa informada é 0,12 grama.\nResposta provisória: 0.12\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram encontrados R$ 70,00 em notas trocadas e um maço de cigarros contendo uma pequena pedra de crack”; “foram encontrados aproximadamente dez eppendorfs contendo substância análoga à cocaína”; “local já conhecido como ponto de tráfico de drogas”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona dinheiro apreendido, drogas em porções individualizadas e local conhecido por tráfico. Não menciona denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Segundo sua versão, o dinheiro encontrado em sua posse era proveniente da venda de balas, e o fragmento de crack localizado no maço de cigarros destinava-se ao seu próprio consumo.”\nParte da sentença: fundamentação\nRaciocínio: A sentença registra a versão do próprio réu de que o crack era seu e destinado ao consumo, o que constitui admissão qualificada de posse. Assim, a prova da autoria não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Auto de prisão em flagrante à fl. 01/02. Em audiência de custódia (fls. 36/37 e mídia), foi deferida a liberdade provisória.”\nParte da sentença: relatório\nRaciocínio: A sentença menciona auto de prisão em flagrante e liberdade provisória concedida em audiência de custódia.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “a reincidência específica decorrente dos autos nº 1501943-88.2019.8.26.0526”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência específica do réu.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Confirmo a liberdade provisória concedida ao acusado na audiência de custódia (fls. 36-37).”\nParte da sentença: dispositivo\nRaciocínio: A sentença confirma que o réu estava em liberdade provisória, o que indica que respondeu ao processo em liberdade.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DESCLASSIFICAR a imputação formulada contra o réu e condenar PABLO DOS SANTOS, qualificado nos autos, pela prática da conduta prevista no art. 28, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho foi desclassificação para o art. 28, não condenação por tráfico; a pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de prestação de serviços à comunidade pelo prazo de 5 (cinco) meses”\nParte da sentença: dispositivo\nRaciocínio: A sentença desclassificou a imputação para o art. 28 e aplicou prestação de serviços à comunidade, não pena privativa de liberdade por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Salto, data da assinatura digital.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa a data concreta da sentença, apenas registra “data da assinatura digital”.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 0.12,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 11974,
+  "tokens_saida": 3408,
+  "custo_usd": 0.0032006
+ },
+ "erro": null,
+ "segundos": 20.9
+}

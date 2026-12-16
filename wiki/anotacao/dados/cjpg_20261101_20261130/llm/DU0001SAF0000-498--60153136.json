@@ -1,0 +1,43 @@
+{
+ "cd_doc": "DU0001SAF0000-498--60153136",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:11:28+00:00",
+ "texto_cortado": false,
+ "caracteres": 19838,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Crack"
+  ],
+  "4": 231.35,
+  "5": 43.79,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 36.0,
+  "14": "2026-11-12"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Maicom Henrique Nogueira  \nFrase que abre a fundamentação: “Fundamento e Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo procedente a pretensão punitiva estatal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “condenar o réu Maicom Henrique Nogueira, qualificado nos autos, como incurso no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput. Portanto, o desfecho é condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em relação ao réu Bruno, pugnou pela absolvição, alegando que a droga não lhe pertencia. Subsidiariamente, requereu a desclassificação apra o crime previsto no artigo 28 da Lei de Drogas”\nParte da sentença: relatório\nRaciocínio: O pedido de desclassificação para o art. 28 é atribuído à defesa de Bruno, não à defesa de Maicom, o réu selecionado. Para Maicom, a sentença registra pedidos relativos à pena, à confissão, à menoridade e ao tráfico privilegiado.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “47 (quarenta e sete) porções de maconha (contendo THC), com peso líquido total de 231,35g, 145 (cento e quarenta e cinco) porções de cocaína em forma de ‘crack’, com peso líquido total de 43,79g”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha e cocaína em forma de crack. Como não há indicação de cocaína em pó separada do crack, aplicam-se as opções Maconha e Crack.\nResposta provisória: [\"Maconha\",\"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “47 (quarenta e sete) porções de maconha (contendo THC), com peso líquido total de 231,35g”\nParte da sentença: relatório\nRaciocínio: A sentença informa a massa líquida total da maconha em gramas; não é necessário converter unidades.\nResposta provisória: 231.35\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “145 (cento e quarenta e cinco) porções de cocaína em forma de ‘crack’, com peso líquido total de 43,79g”\nParte da sentença: relatório\nRaciocínio: A sentença informa 43,79 g de crack e não informa cocaína em pó separada. Assim, o total de cocaína e crack informado é 43,79 g.\nResposta provisória: 43.79\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Parte da droga apreendida encontrava-se dividida em diversas porções individualizadas”; “Com Maicom foram apreendidos quarenta reais”; “foram localizados tesoura e balança de precisão”; “embalagens plásticas”; “realizava patrulhamento no local, em razão de denúncias de tráfico de drogas envolvendo os dois acusados”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona droga em porções individualizadas, dinheiro apreendido com Maicom, balança e outros petrechos, além de denúncias anteriores à abordagem. Não menciona que o local era conhecido como ponto de venda.\nResposta provisória: [\"Droga fracionada ou embalada\",\"Dinheiro apreendido\",\"Balança ou outros petrechos\",\"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O réu Maicom Henrique Nogueira confessou os crimes descritos na denúncia. [...] Confirmou a existência das drogas apreendidas, alegando que estava guardando para uma pessoa cujo nome não quis indicar.”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita a confissão do réu sobre as drogas, prova independente dos depoimentos policiais. Portanto, a prova da autoria não se resume à palavra dos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Os réus foram presos em flagrante e na audiência de custódia a prisão foi convertida em preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “verifico que o réu é primário e não possui circunstâncias judiciais desfavoráveis”\nParte da sentença: dosimetria\nRaciocínio: A dosimetria afirma que Maicom é primário e não possui circunstâncias judiciais desfavoráveis. A resposta, portanto, é Não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Posteriormente, por ordem de habeas Corpus, os réus foram colocados em liberdade.”\nParte da sentença: relatório\nRaciocínio: A sentença registra que Maicom foi colocado em liberdade após a prisão em flagrante e não registra que tenha voltado a ser preso por este processo antes da sentença. A prisão atual mencionada na fundamentação refere-se a Bruno.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Verifico ser o acusado primário e não haver prova suficiente de dedicação a atividades criminosas nem de integração em organização criminosa, razão pela qual faz jus ao benefício previsto no artigo 33, § 4º, da Lei nº 11.343/06. [...] reduzo a pena em 2/5”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece o benefício do § 4º e aplica a redução de 2/5 à pena.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Assim, reduzo a pena em 2/5, totalizando 3 anos de reclusão e pagamento de 300 dias-multa, pena esta que torno definitiva.”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva do tráfico para Maicom é de 3 anos, antes da soma com a pena pelo outro crime. Convertendo anos em meses, 3 × 12 = 36.\nResposta provisória: 36\n\n14. Data da sentença\nTrecho: “Ribeirao Bonito, 12 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença e deve ser apresentada no formato DD/MM/AAAA.\nResposta provisória: 12/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 231.35,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 43.79,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 36,\n  \"14. 14. Data da sentença\": \"12/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12634,
+  "tokens_saida": 3664,
+  "custo_usd": 0.0034111
+ },
+ "erro": null,
+ "segundos": 21.8
+}

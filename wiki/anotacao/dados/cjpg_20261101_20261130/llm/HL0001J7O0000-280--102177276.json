@@ -1,0 +1,44 @@
+{
+ "cd_doc": "HL0001J7O0000-280--102177276",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:30:09+00:00",
+ "texto_cortado": false,
+ "caracteres": 17276,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 2.6,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Sim",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-26"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: CARLOS VINICIUS OLIVEIRA MACEDO PROTÁSIO  \nFrase que abre a fundamentação: “Fundamento e DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a denúncia e o faço para DESCLASSIFICAR a imputação contida para condenar CARLOS VINICIUS OLIVEIRA MACEDO PROTÁSIO, qualificado nos autos, à pena de prestação de serviços à comunidade por 5 meses, dando-o como incurso no artigo 28, caput, da Lei n.º 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PARCIALMENTE PROCEDENTE a denúncia e o faço para DESCLASSIFICAR a imputação contida para condenar CARLOS VINICIUS OLIVEIRA MACEDO PROTÁSIO, qualificado nos autos, à pena de prestação de serviços à comunidade por 5 meses, dando-o como incurso no artigo 28, caput, da Lei n.º 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica a imputação de tráfico e condena o réu pelo art. 28. Esse é o critério para desclassificação para o art. 28.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por sua vez, requereu a absolvição com fundamento no artigo 386, inciso VII, do Código de Processo Penal, por fragilidade probatória, e, subsidiariamente, a desclassificação para o delito do artigo 28 da Lei nº 11.343/2006.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à Defesa pedido subsidiário de desclassificação para o art. 28. Esse é o critério previsto na orientação.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Resultado: A análise do material descrito fez o uso de teste colorimétrico e Cromatografia em Camada Delgada (CCD), foi DETECTADA presença da substância COCAÍNA”\nParte da sentença: fundamentação\nRaciocínio: O laudo toxicológico definitivo identifica cocaína; a orientação determina que ele prevaleça sobre a denúncia e os depoimentos.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “foi DETECTADA presença da substância COCAÍNA”\nParte da sentença: fundamentação\nRaciocínio: A droga identificada é cocaína, não maconha. Como maconha não está entre as drogas da pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Massa Líquida: 2.6 grama(s) - dois gramas e seis decigramas.”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa 2.6 gramas de massa líquida de cocaína. Não há crack informado para somar.\nResposta provisória: 2.6\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “recebeu denúncia anônima de que Carlos, conhecido como ‘Carlão’, estaria praticando o tráfico na rua da ‘Biquinha’, local onde já seria reconhecido pela traficância”; “foram encontradas sete porções de cocaína e dezessete reais”; “Os 17 reais encontrados, em notas variadas”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona droga dividida em porções, dinheiro apreendido, local conhecido pela traficância e denúncia anônima anterior à abordagem. Esses são os critérios correspondentes às opções selecionadas.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A autoria da posse da droga é incontroversa, pois o próprio acusado admitiu que trazia consigo os 7 microtubos de cocaína”; “A testemunha Emerson dos Santos Lara, negou em juízo ter adquirido ou tentado adquirir droga do réu.”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita a admissão do réu quanto à posse e o depoimento de uma testemunha que não é policial. Basta uma dessas provas independentes da palavra policial para responder “Não”.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “pelo auto de prisão em flagrante (fls. 1)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante. Esse registro atende ao critério para “Sim”.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O réu possui condenações específicas anteriores e é reincidente”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência na dosimetria. O critério determina resposta “Sim” diante desse reconhecimento.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Ressalto que o julgamento do Supremo Tribunal Federal no Tema 506 da Repercussão Geral restringiu-se à posse de cannabis sativa para consumo pessoal”\nParte da sentença: fundamentação\nRaciocínio: Há menção expressa ao Tema 506 do STF. Esse é o critério para responder “Sim”.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A ordem de expedição de alvará de soltura indica que o réu estava preso antes da decisão sobre a prisão. Esse é um dos sinais previstos para “Sim”.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “dando-o como incurso no artigo 28, caput, da Lei n.º 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O desfecho é condenação pelo art. 28, não por tráfico. Como a pergunta se aplica apenas à condenação por tráfico, não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “dando-o como incurso no artigo 28, caput, da Lei n.º 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O réu foi condenado pelo art. 28, e não por tráfico. Como a pergunta se aplica apenas à condenação por tráfico, não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sentença publicada em audiência, saindo as partes intimadas.”; “Itariri, 26 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que foi publicada em audiência; pela orientação, usa-se a data da audiência, que o relatório informa ter ocorrido em 26 de novembro de 2026.\nResposta provisória: 26/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 2.6,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"26/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12299,
+  "tokens_saida": 3212,
+  "custo_usd": 0.003143225
+ },
+ "erro": null,
+ "segundos": 21.4
+}

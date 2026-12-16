@@ -1,0 +1,44 @@
+{
+ "cd_doc": "CM0001B840000-50--79137432",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:08:19+00:00",
+ "texto_cortado": false,
+ "caracteres": 5722,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 67.75,
+  "5": 112.5,
+  "6": [
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-04"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: WILLIAM MATHEUS LORENA LOURENÇO  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Diante do exposto e por tudo mais que dos autos consta, julgo IMPROCEDENTE a ação penal e ABSOLVO WILLIAM MATHEUS LORENA LOURENÇO das penas do artigo 33, caput da Lei nº 11.343/2006, o que faço por falta de provas, nos termos do artigo 386, VII do CPP.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo IMPROCEDENTE a ação penal e ABSOLVO WILLIAM MATHEUS LORENA LOURENÇO das penas do artigo 33, caput da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não atribui à defesa pedido de desclassificação para o art. 28 nem registra resposta judicial a essa tese. A versão do réu sobre ser usuário não equivale a pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “335 (trezentas e trinta e cinco) porções de cocaína na forma de crack, com massa líquida de 20,2 g, 220 (duzentas e vinte) porções de cocaína em pó, com massa líquida de 92,3 g, e 88 (oitenta e oito) porções de maconha contendo tetraidrocanabinol, THC, com massa líquida de 67,75 g”\nParte da sentença: relatório\nRaciocínio: O trecho identifica crack, cocaína em pó e maconha entre as substâncias apreendidas.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “88 (oitenta e oito) porções de maconha contendo tetraidrocanabinol, THC, com massa líquida de 67,75 g”\nParte da sentença: relatório\nRaciocínio: A sentença informa massa líquida de 67,75 g de maconha.\nResposta provisória: 67.75\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “335 (trezentas e trinta e cinco) porções de cocaína na forma de crack, com massa líquida de 20,2 g, 220 (duzentas e vinte) porções de cocaína em pó, com massa líquida de 92,3 g”\nParte da sentença: relatório\nRaciocínio: Somo as massas líquidas informadas para crack e cocaína em pó: 20,2 g + 92,3 g = 112,5 g.\nResposta provisória: 112.5\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “estava em patrulhamento em local conhecido pela prática de tráfico e uso de entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: O depoimento policial transcrito na fundamentação caracteriza o local como conhecido pela prática de tráfico, o que corresponde a local conhecido de venda. Não são mencionados nessa parte dinheiro apreendido, petrechos ou investigação prévia.\nResposta provisória: [\"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “não conseguem dizer que o réu carregava a tal mochila com drogas”\nParte da sentença: fundamentação\nRaciocínio: Não se aplica, pois o desfecho foi absolvição, e não condenação por tráfico nem desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Réu Preso” e “Expeça-se alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A indicação de que o réu estava preso e a expedição de alvará de soltura sustentam que houve prisão relacionada ao processo.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve e não trata de reincidência ou maus antecedentes na dosimetria. A referência do réu a ter saído da cadeia não constitui reconhecimento judicial desses fatores.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso” e “Expeça-se alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A sentença indica que o réu estava preso e determina a expedição de alvará de soltura.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVO WILLIAM MATHEUS LORENA LOURENÇO das penas do artigo 33, caput da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não se aplica, pois o desfecho não foi condenação por tráfico; a sentença não chega a discutir o § 4º.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVO WILLIAM MATHEUS LORENA LOURENÇO das penas do artigo 33, caput da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não se aplica, pois houve absolvição e não foi fixada pena pelo tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Paulo, 04 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 04 de novembro de 2026.\nResposta provisória: 04/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 67.75,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 112.5,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"04/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9228,
+  "tokens_saida": 3575,
+  "custo_usd": 0.00294085
+ },
+ "erro": null,
+ "segundos": 25.7
+}

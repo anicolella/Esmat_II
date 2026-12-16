@@ -1,0 +1,40 @@
+{
+ "cd_doc": "2V0002LOL0000-103--159735631",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:32:41+00:00",
+ "texto_cortado": false,
+ "caracteres": 13849,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 0.6,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-17"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: LUCIANO APARECIDO MATOS  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo procedente o pedido constante da exordial, resolvendo o mérito, para, com fulcro no art. 387 do CPP CONDENAR o réu LUCIANO APARECIDO MATOS, qualificado nos autos, pela prática do crime previsto no art. 28 da Lei 11.343/06, às penas de prestação de serviços à comunidade e medida educativa de comparecimento à programa ou curso educativo, pelo prazo de 6 (seis) meses, nos moldes a serem definidos em execução.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Pugnou, assim, pela condenação às sanções do art. 28, caput, da Lei n. 11.346/06.” / “CONDENAR o réu LUCIANO APARECIDO MATOS, qualificado nos autos, pela prática do crime previsto no art. 28 da Lei 11.343/06”\nParte da sentença: relatório e dispositivo\nRaciocínio: A denúncia já pediu condenação pelo art. 28, e o dispositivo condenou pelo art. 28. Como não houve imputação pelo art. 33 nem desclassificação de tráfico para o art. 28, o desfecho quanto ao art. 33 é outro.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A seu turno, a Defesa pugnou pela absolvição e, subsidiariamente, pelas benesses legais.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido de absolvição e, subsidiariamente, de benefícios legais, sem registrar pedido de desclassificação para o art. 28 ou uso pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “três pinos plásticos contendo uma substância em pó, semelhante à droga conhecida como cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica expressamente a substância como cocaína. Não há menção a outras drogas apreendidas.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “três pinos plásticos contendo uma substância em pó, semelhante à droga conhecida como cocaína”\nParte da sentença: fundamentação\nRaciocínio: A maconha não está entre as drogas identificadas na pergunta 3, portanto esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “3 (três) porções de cocaína, com massa líquida de 0,6 grama e massa bruta de 9,6 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa massa líquida de 0,6 grama e massa bruta de 9,6 gramas. Aplicando a prioridade da massa líquida, a quantidade é 0.6 grama.\nResposta provisória: 0.6\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “o endereço fica nas proximidades de local conhecido nos meios policiais pelas frequentes ocorrências envolvendo tráfico de drogas”; “o denunciado dispensou ao chão três pinos plásticos”\nParte da sentença: fundamentação\nRaciocínio: O relato transcrito pelo juiz menciona pinos individualizados, que configuram droga fracionada ou embalada, e um local conhecido nos meios policiais por ocorrências de tráfico.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “CONDENAR o réu LUCIANO APARECIDO MATOS, qualificado nos autos, pela prática do crime previsto no art. 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica quando o desfecho da pergunta 1 é condenação por tráfico ou desclassificação para o art. 28. O dispositivo condena pelo art. 28, cuja imputação original também era pelo art. 28, sem desclassificação de tráfico.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “LUCIANO foi abordado e submetido à busca pessoal”\nParte da sentença: fundamentação\nRaciocínio: A sentença relata abordagem e busca, mas não afirma que houve prisão em flagrante, voz de prisão ou autuação em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Maus antecedentes (condenação transitada em julgado em 2026, pelo crime previsto no art. 33 da Lei 11.343/06, praticado em 04/07/2025”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente maus antecedentes e aponta condenação transitada em julgado.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “o que reconhece o Supremo Tribunal Federal (RE 430.105 QO/RJ c/c Tema 506).”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o Tema 506 do STF.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Defiro o recurso em liberdade, ao passo que incabível a segregação cautelar”\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se o réu estava preso antes da decisão sobre a prisão; a concessão de recurso em liberdade, sem informação de custódia ou expedição de alvará, não basta para determinar essa situação.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “CONDENAR o réu LUCIANO APARECIDO MATOS, qualificado nos autos, pela prática do crime previsto no art. 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica quando o desfecho é condenação por tráfico. O dispositivo condena pelo art. 28, e não pelo art. 33.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “CONDENAR o réu LUCIANO APARECIDO MATOS, qualificado nos autos, pela prática do crime previsto no art. 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica quando há condenação por tráfico. O dispositivo condena pelo art. 28 e fixa medidas pelo prazo de seis meses, não pena privativa de liberdade por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 17 de novembro de 2026, às 15:15h”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; portanto, aplica-se a data da audiência.\nResposta provisória: 17/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 0.6,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"17/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11505,
+  "tokens_saida": 3729,
+  "custo_usd": 0.003302475
+ },
+ "erro": null,
+ "segundos": 24.2
+}

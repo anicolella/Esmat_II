@@ -1,0 +1,44 @@
+{
+ "cd_doc": "AP00036930000-590--101383461",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:43:30+00:00",
+ "texto_cortado": false,
+ "caracteres": 16111,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 90.0,
+  "5": 217.0,
+  "6": [
+   "Dinheiro apreendido"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-03"
+ },
+ "problemas": {
+  "7": "valor inválido: Não informado"
+ },
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: EDSON DOS SANTOS VIEIRA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER o acusado EDSON DOS SANTOS VIEIRA da imputação referente ao crime previsto no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER o acusado EDSON DOS SANTOS VIEIRA da imputação referente ao crime previsto no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu selecionado da imputação do art. 33.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defensoria Pública, por sua vez, postulou a absolvição de Edson pelo crime de tráfico de entorpecentes, com fulcro no artigo 386, inciso VII, do Código de Processo Penal, ante a ausência de provas de autoria sob o crivo do contraditório judicial.”\nParte da sentença: relatório\nRaciocínio: A defesa pediu absolvição por insuficiência de provas, sem pedir desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “traziam consigo, transportavam e guardavam 145 (cento e quarenta e cinco) porções de cocaína com peso bruto de 194g (cento e noventa e quatro gramas); 27 (vinte e sete) pedras de crack com peso bruto de 23g (vinte e três gramas); 41 (quarenta e uma) porções de maconha com peso bruto de 69g (sessenta e nova gramas); 5 (cinco) porções de ‘flor’ de maconha com peso bruto de 21g (vinte e um gramas); 4 (quatro) porções de ‘ice’ com peso bruto de 0.01g (um centigrama)”\nParte da sentença: relatório\nRaciocínio: A apreensão descrita inclui cocaína, crack, maconha e ice, que se enquadra como outra droga na lista de opções. O laudo confirma resultado positivo para cocaína e THC, sem afastar expressamente a referência ao ice.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “41 (quarenta e uma) porções de maconha com peso bruto de 69g (sessenta e nova gramas); 5 (cinco) porções de ‘flor’ de maconha com peso bruto de 21g (vinte e um gramas)”\nParte da sentença: relatório\nRaciocínio: Não há peso líquido informado; somam-se os pesos brutos de maconha e flor de maconha: 69 + 21 = 90 gramas.\nResposta provisória: 90\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “145 (cento e quarenta e cinco) porções de cocaína com peso bruto de 194g (cento e noventa e quatro gramas); 27 (vinte e sete) pedras de crack com peso bruto de 23g (vinte e três gramas)”\nParte da sentença: relatório\nRaciocínio: Não há peso líquido informado; somam-se os pesos brutos de cocaína e crack: 194 + 23 = 217 gramas.\nResposta provisória: 217\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “localizaram em seu poder tão somente um aparelho de telefonia celular e a importância pecuniária de R$ 170,00.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona dinheiro apreendido com o réu. Não menciona, nessa parte, droga fracionada ou embalada, petrechos, local conhecido de venda ou investigação prévia.\nResposta provisória: [\"Dinheiro apreendido\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Dessa forma, inexistindo prova cabal de que o denunciado tenha concorrido conscientemente para o armazenamento, transporte ou guarda das drogas apreendidas com o falecido comparsa, a imperatividade do princípio do in dubio pro reo impõe a sua absolvição do delito do artigo 33 da Lei Antitóxicos”\nParte da sentença: fundamentação\nRaciocínio: O desfecho quanto ao tráfico foi absolvição, portanto esta pergunta não se aplica conforme a regra de aplicabilidade.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Os réus foram presos em flagrante, decretando-se a preventiva de EDSON e concedendo-se liberdade provisória a JOSE CARLOS”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que os réus foram presos em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O acusado ostenta maus antecedentes, evidenciados por condenação definitiva anterior pelo crime de roubo majorado nos autos nº 0002443-27.2005.8.26.0590”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente maus antecedentes; também reconhece reincidência específica na dosimetria.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério de 40 gramas ou seis plantas fêmeas, nem o julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Verifica-se que o acusado permaneceu segregado preventivamente ao longo da instrução processual exclusivamente por força da imputação do crime de tráfico de drogas.”\nParte da sentença: dosimetria\nRaciocínio: A sentença informa que o réu permaneceu em prisão preventiva durante a instrução e determina a revogação da prisão e a expedição de alvará de soltura.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o acusado EDSON DOS SANTOS VIEIRA da imputação referente ao crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido do tráfico; as perguntas sobre o § 4º aplicam-se somente em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o acusado EDSON DOS SANTOS VIEIRA da imputação referente ao crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Como o réu foi absolvido do tráfico, não há pena privativa de liberdade por esse crime a informar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Vicente, 03 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 03 de novembro de 2026.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 90,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 217,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Dinheiro apreendido\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não informado\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12128,
+  "tokens_saida": 4252,
+  "custo_usd": 0.00364185
+ },
+ "erro": null,
+ "segundos": 26.4
+}

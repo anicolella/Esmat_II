@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CA0000HTI0000-309--125094483",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:58:38+00:00",
+ "texto_cortado": false,
+ "caracteres": 12797,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: RAMON VITAL DE MELO  \nFrase que abre a fundamentação: “RELATADO. DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PROCEDENTE a denúncia e o faço para CONDENAR o réu RAMON VITAL DE MELO, qualificado nos autos, como incurso no artigo 33, caput, da Lei nº 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo PROCEDENTE a denúncia e o faço para CONDENAR o réu RAMON VITAL DE MELO, qualificado nos autos, como incurso no artigo 33, caput, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei de Drogas.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa buscou a absolvição, sob o fundamento de insuficiência probatória para a condenação. Em caso de entendimento diverso, postulou a fixação da pena-base no mínimo legal, reconhecimento da confissão informal e sua compensação com a agravante da reincidência, imposição de regime diverso do fechado, detração e o direito do réu de apelar em liberdade.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedidos de absolvição e de providências subsidiárias sobre a pena e a prisão, mas não registra pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “trazia consigo 123 porções de cocaína, 28 porções de maconha e 32 porções de crack para fins de tráfico e entrega ao consumo de terceiros”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína, maconha e crack entre as drogas atribuídas ao réu. A fundamentação não apresenta identificação conflitante no laudo.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa o número de porções de maconha, mas não informa peso em gramas.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa o número de porções de cocaína e crack, mas não informa o peso em gramas.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “As testemunhas Luís Henrique Zarantonello e Gustavo Fialho Costa Dias, guardas municipais que tomaram parte nas diligências, narraram como se deu a prisão do acusado e a apreensão das drogas e do rádio comunicador em poder dele, em local conhecido como ponto de tráfico.” “Note-se, agora, que as substâncias tóxicas foram apreendidas divididas e acondicionadas em porções, para a venda no varejo”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas divididas em porções, rádio comunicador e local conhecido como ponto de tráfico. Não menciona dinheiro apreendido nem denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “As testemunhas Luís Henrique Zarantonello e Gustavo Fialho Costa Dias, guardas municipais que tomaram parte nas diligências, narraram como se deu a prisão do acusado e a apreensão das drogas e do rádio comunicador em poder dele, em local conhecido como ponto de tráfico.” “O acusado também portava uma segunda sacola contendo entorpecente e admitiu a traficância.”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui a admissão de traficância ao relato dos guardas municipais; não menciona confissão independente, testemunha não policial ou prova técnica ou documental de autoria. Pela orientação, a confissão informal relatada apenas por policiais não afasta a resposta Sim.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Assim, pela quantidade, variedade, forma de acondicionamento das substâncias entorpecentes e circunstâncias das apreensões, os acusados foram presos em flagrante.”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que houve prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Presente a agravante da reincidência, majoro a sanção de 1/6 (um sexto)”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência e a utiliza para agravar a pena.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O acusado não poderá apelar em liberdade, posto que permanecem inalterados os requisitos autorizadores de sua custódia cautelar” e “Recomende-se o réu no presídio em que se encontra.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que o réu permanece sob custódia e determina sua recomendação no presídio em que se encontra.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Não é caso de aplicação da causa especial de diminuição, prevista no § 4º do artigo 33 da Lei de Drogas, considerando se tratar de réu reincidente”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e nega sua aplicação.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “A pena se torna definitiva ante a ausência de outras causas modificadoras.” “Assim, fica o réu RAMON VITAL DE MELO condenado à pena de 5 (cinco) anos e 10 (dez) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 5 anos e 10 meses. Convertendo para meses: (5 × 12) + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Jundiaí, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 16 de novembro de 2026.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11060,
+  "tokens_saida": 3116,
+  "custo_usd": 0.0029403499999999996
+ },
+ "erro": null,
+ "segundos": 19.6
+}

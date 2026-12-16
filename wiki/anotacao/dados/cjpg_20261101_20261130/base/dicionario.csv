@@ -1,0 +1,44 @@
+variavel,origem,descricao
+cd_doc,CJPG,Código do documento no e-SAJ (processo-foro-alias-documento); chave da base
+processo,CJPG,Número CNJ do processo
+classe,CJPG,Classe processual informada na busca
+assunto,CJPG,Assunto informado na busca
+magistrado,CJPG,Magistrado que assinou o julgado
+comarca,CJPG,Comarca
+foro,CJPG,Foro
+vara,CJPG,Vara
+disponibilizacao,CJPG,Data de disponibilização do julgado na consulta
+origem_texto,coleta,De onde veio o texto: busca (exibido na listagem) ou pdf (inteiro teor)
+situacao_teor,coleta,"Resultado do download do inteiro teor, para os julgados listados sem texto"
+caracteres,coleta,"Tamanho do texto, em caracteres"
+tipo_documento,triagem,"Sentença, certidão, texto curto, outro ou sem texto (triagem por expressões; não é o desfecho)"
+classe_penal,triagem,Classe de ação penal em que o livro de códigos se aplica
+vai_para_llm,triagem,Julgado enviado à LLM (classe penal e tipo sentença)
+situacao_llm,LLM,"anotado, erro, pendente ou fora da LLM"
+julgados_no_processo,coleta,Quantos julgados do mesmo processo estão na base
+llm_modelo,LLM,Modelo usado (OpenRouter)
+llm_prompt,LLM,Versão do prompt (v2.1 = livro de códigos 2.1)
+llm_data,LLM,Data e hora da anotação
+llm_custo_usd,LLM,"Custo das duas chamadas, em dólares"
+llm_texto_cortado,LLM,"Texto acima de 250 mil caracteres, enviado sem o trecho do meio"
+llm_problemas,LLM,Número de respostas fora do formato (ficaram em branco)
+llm_problemas_txt,LLM,Quais perguntas e qual problema
+desfecho,pergunta 1,Desfecho quanto ao art. 33
+pedido_desclassificacao,pergunta 2,A defesa pediu desclassificação para o art. 28
+drogas,pergunta 3,Drogas apreendidas (lista; só no .rds)
+"droga_maconha, droga_cocaina, droga_crack, droga_outra, droga_nao_informada",pergunta 3,Uma coluna por opção da pergunta 3
+gramas_maconha,pergunta 4,Gramas de maconha (só se maconha apreendida)
+gramas_cocaina_crack,pergunta 5,"Gramas de cocaína e crack, somados (só se apreendidos)"
+indicios,pergunta 6,Indícios de comércio na fundamentação (lista; só no .rds)
+"indicio_fracionada, indicio_dinheiro, indicio_petrechos, indicio_local, indicio_denuncia",pergunta 6,Uma coluna por indício
+n_indicios,derivada,Número de indícios de comércio mencionados (0 a 5)
+autoria_so_policiais,pergunta 7,A prova da autoria se resume aos depoimentos de policiais (só condenação ou desclassificação)
+flagrante,pergunta 8,Houve prisão em flagrante
+reincidencia_antecedentes,pergunta 9,A sentença reconhece reincidência ou maus antecedentes
+tema_506,pergunta 10,A sentença menciona o Tema 506 ou o RE 635.659
+preso_na_sentenca,pergunta 11,O réu estava preso quando a sentença foi proferida
+trafico_privilegiado,pergunta 12,"§ 4º reconhecido, afastado ou não discutido (só condenação)"
+pena_meses,pergunta 13,"Pena privativa de liberdade definitiva pelo tráfico, em meses (só condenação)"
+data_sentenca,pergunta 14,Data da sentença
+so_maconha,derivada,Só maconha entre as drogas apreendidas
+maconha_ate_40g,derivada,Só maconha e até 40 g (presunção de uso do Tema 506)

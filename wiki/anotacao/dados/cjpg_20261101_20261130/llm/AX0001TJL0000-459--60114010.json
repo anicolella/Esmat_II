@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AX0001TJL0000-459--60114010",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:50:10+00:00",
+ "texto_cortado": false,
+ "caracteres": 11664,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": null,
+  "5": 3.22,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: DONIZETE APARECIDO DA SILVA JÚNIOR  \nFrase que abre a fundamentação: “Não há preliminares.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PARCIALMENTE PROCEDENTE a pretensão punitiva estatal formulada pelo MINISTÉRIO PÚBLICO DO ESTADO DE SÃO PAULO, e desclassifico o delito imputado ao acusado DONIZETE APARECIDO DA SILVA JÚNIOR, qual seja, o do artigo 33, caput, da Lei nº 11.343/2006, para o artigo 28 do mesmo diploma, e o condeno à pena de advertência sobre os efeitos das drogas.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “desclassifico o delito imputado ao acusado DONIZETE APARECIDO DA SILVA JÚNIOR, qual seja, o do artigo 33, caput, da Lei nº 11.343/2006, para o artigo 28 do mesmo diploma”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica expressamente o crime do art. 33 para o art. 28.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, por sua vez, pleiteou a desclassificação da imputação para porte de drogas para consumo pessoal”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido de desclassificação para porte destinado ao consumo pessoal, correspondente ao art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “quatro eppendorfs contendo cocaína, com massa liquida de 2,89g; três papelotes contendo crack, com massa liquida de 0,33g; e sete porções da substância MDMB-4EN-PINACA (k3), com massa líquida de 1,41g”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína, crack e MDMB-4EN-PINACA (K3), uma droga sintética abrangida pela opção “Outra”. Não identifica maconha entre as drogas descritas.\nResposta provisória: [\"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “quatro eppendorfs contendo cocaína, com massa liquida de 2,89g; três papelotes contendo crack, com massa liquida de 0,33g; e sete porções da substância MDMB-4EN-PINACA (k3), com massa líquida de 1,41g”\nParte da sentença: relatório\nRaciocínio: A pergunta só se aplica quando maconha estiver entre as drogas da pergunta 3; a sentença identifica cocaína, crack e K3, mas não maconha.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “quatro eppendorfs contendo cocaína, com massa liquida de 2,89g; três papelotes contendo crack, com massa liquida de 0,33g”\nParte da sentença: relatório\nRaciocínio: Somam-se as massas líquidas informadas para cocaína e crack: 2.89 + 0.33 = 3.22 gramas.\nResposta provisória: 3.22\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “locais conhecidos como pontos de comércio, compra, venda e consume de drogas”; “localizamos no bolso do autor 04 eppendorfs [...] 03 invólucros transparentes [...] 08 tubos”; “além da quantia de RS 309,00”\nParte da sentença: fundamentação\nRaciocínio: O depoimento policial transcrito na fundamentação menciona drogas fracionadas, dinheiro apreendido e local conhecido como ponto de comércio de drogas. Não menciona petrechos ou investigação prévia anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Interrogado na delegacia (fl. 12), o réu DONIZETE APARECIDO DA SILVA JUNIOR disse que ‘as drogas eram de sua propriedade, porém destinadas ao seu consumo pessoal.’”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita declaração do próprio réu admitindo que as drogas eram suas, embora destinadas ao consumo pessoal. Essa confissão qualificada é prova independente dos depoimentos policiais para a atribuição da posse.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Diante dos fatos, realizaram a apreensão dos entorpecentes e do dinheiro, no total de RS 309,00, e conduziram o autor inicialmente à Santa Casa de Pitangueiras e, posteriormente, a este Plantão Policial.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona abordagem, apreensão e condução, mas não afirma que houve prisão em flagrante, voz de prisão ou autuação.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “que nunca respondeu anteriormente por tráfico de drogas”\nParte da sentença: fundamentação\nRaciocínio: A frase registra uma declaração do réu, não um reconhecimento judicial de primariedade ou de antecedentes. A sentença não trata de reincidência nem de maus antecedentes na dosimetria.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: O dispositivo não informa se o réu estava preso ou respondia ao processo em liberdade, nem determina soltura ou prisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “desclassifico o delito imputado ao acusado DONIZETE APARECIDO DA SILVA JÚNIOR, qual seja, o do artigo 33, caput, da Lei nº 11.343/2006, para o artigo 28 do mesmo diploma”\nParte da sentença: dispositivo\nRaciocínio: A sentença desclassifica o tráfico para o art. 28; portanto, a pergunta, aplicável apenas em caso de condenação por tráfico, não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “desclassifico o delito imputado ao acusado DONIZETE APARECIDO DA SILVA JÚNIOR, qual seja, o do artigo 33, caput, da Lei nº 11.343/2006, para o artigo 28 do mesmo diploma, e o condeno à pena de advertência sobre os efeitos das drogas”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico, mas desclassificação para o art. 28 e aplicação de advertência; assim, não há pena privativa de liberdade pelo tráfico a informar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Pitangueiras, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa data de audiência; aplica-se a data indicada no fecho.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 3.22,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10930,
+  "tokens_saida": 3837,
+  "custo_usd": 0.0032846000000000004
+ },
+ "erro": null,
+ "segundos": 26.4
+}

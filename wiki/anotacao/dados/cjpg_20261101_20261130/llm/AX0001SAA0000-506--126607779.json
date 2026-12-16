@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AX0001SAA0000-506--126607779",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:49:56+00:00",
+ "texto_cortado": false,
+ "caracteres": 8242,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 55.3,
+  "5": 46.06,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: Eudes Vieira Menezes  \nFrase que abre a fundamentação: “É improcedente a pretensão punitiva Estatal.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo improcedente o pedido da Justiça Pública para absolver Eudes Vieira Menezes da imputação de ter violado o disposto no artigo 33, caput, da Lei nº 11.343/06, com fundamento no inciso VII do art. 386 do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo improcedente o pedido da Justiça Pública para absolver Eudes Vieira Menezes da imputação de ter violado o disposto no artigo 33, caput, da Lei nº 11.343/06, com fundamento no inciso VII do art. 386 do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Nas alegações finais, as partes requereram a absolvição por falta de provas.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, mas não de desclassificação para o art. 28, uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “46,06 g de cocaína, acondicionadas em 270 microtubos plásticos estilo eppendorf, 3,1 g de maconha, acondicionadas em 7 invólucros, e 52,2 g de maconha, acondicionadas em 41 invólucros plásticos.”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína e maconha entre as drogas apreendidas. A apreensão não é separada por réu.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “3,1 g de maconha, acondicionadas em 7 invólucros, e 52,2 g de maconha, acondicionadas em 41 invólucros plásticos.”\nParte da sentença: relatório\nRaciocínio: Somo as duas quantidades de maconha indicadas: 3.1 + 52.2 = 55.3 gramas.\nResposta provisória: 55.3\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “46,06 g de cocaína, acondicionadas em 270 microtubos plásticos estilo eppendorf”\nParte da sentença: relatório\nRaciocínio: A sentença informa 46,06 g de cocaína e não informa crack; em gramas, a quantidade é 46.06.\nResposta provisória: 46.06\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A guarnição do depoente abordou o adolescente, que usava uma pochete com porções semelhantes à cocaína, além de outras drogas.” “Com o acusado foi encontrada a quantia de cerca de R$ 500,00.” “O local é conhecido como ponto de venda de drogas.” “Havia um radiotransmissor com o adolescente.”\nParte da sentença: fundamentação\nRaciocínio: Os depoimentos transcritos na fundamentação mencionam drogas em porções, dinheiro apreendido com o acusado, local conhecido como ponto de venda e radiotransmissor, que se enquadra como petrecho. Não há menção a denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “julgo improcedente o pedido da Justiça Pública para absolver Eudes Vieira Menezes da imputação de ter violado o disposto no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: A sentença absolve o réu da imputação de tráfico; essa pergunta só se aplica em caso de condenação por tráfico ou desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “A viatura de apoio, que chegou logo em seguida, abordou os outros dois indivíduos um pouco adiante.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona a abordagem, mas não afirma que o réu foi preso em flagrante, autuado ou conduzido preso.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não trata de reincidência nem de maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se o réu estava preso ou respondia ao processo em liberdade quando foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “julgo improcedente o pedido da Justiça Pública para absolver Eudes Vieira Menezes da imputação de ter violado o disposto no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido, e esta pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “julgo improcedente o pedido da Justiça Pública para absolver Eudes Vieira Menezes da imputação de ter violado o disposto no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido da imputação de tráfico, então não há pena definitiva pelo art. 33 a informar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Ribeirão Preto, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 16 de novembro de 2026.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 55.3,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 46.06,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9823,
+  "tokens_saida": 3665,
+  "custo_usd": 0.003060225
+ },
+ "erro": null,
+ "segundos": 22.8
+}

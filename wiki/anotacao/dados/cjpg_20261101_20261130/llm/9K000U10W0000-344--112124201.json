@@ -1,0 +1,39 @@
+{
+ "cd_doc": "9K000U10W0000-344--112124201",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:39:26+00:00",
+ "texto_cortado": false,
+ "caracteres": 3544,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 3.93,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: WILLIAM BUDIN ANDRE  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Diante do exposto, e ressalvado o entendimento contrário desta magistrada, julgo extinta a punibilidade de WILLIAM BUDIN ANDRE, quanto ao objeto destes autos, com fundamento no art. 386, III, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo extinta a punibilidade de WILLIAM BUDIN ANDRE, quanto ao objeto destes autos, com fundamento no art. 386, III, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo extingue a punibilidade e não condena por tráfico nem desclassifica a imputação para o art. 28. Pela orientação, extinção da punibilidade sem mérito corresponde a “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não atribui à defesa pedido de desclassificação, uso próprio ou consumo pessoal, nem registra resposta do juiz a uma tese defensiva desse tipo.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “guardava, para consumo pessoal, sem autorização legal e regulamentar, 3,93 gramas de Cannabis sativa L (maconha)”\nParte da sentença: relatório\nRaciocínio: A sentença identifica Cannabis sativa (maconha) e não menciona outras drogas apreendidas.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “3,93 gramas de Cannabis sativa L (maconha)”\nParte da sentença: relatório\nRaciocínio: A sentença informa 3,93 gramas de maconha; esse é o peso a registrar.\nResposta provisória: 3.93\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A pergunta só se aplica se cocaína ou crack estiverem entre as drogas da pergunta 3; a sentença menciona apenas maconha.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação, não são mencionados fracionamento ou embalagem, dinheiro, petrechos, local conhecido de venda, denúncia anônima ou investigação prévia. Portanto, aplica-se “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “julgo extinta a punibilidade de WILLIAM BUDIN ANDRE”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica se o desfecho for condenação por tráfico ou desclassificação para o art. 28. O dispositivo extingue a punibilidade e não registra nenhum desses desfechos.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não afirma que houve prisão em flagrante, voz de prisão ou auto de prisão em flagrante. A menção a ter sido “autuado pela prática do delito” não basta, por si só, para concluir que houve flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência, maus antecedentes, primariedade ou bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “no julgamento do Recurso Extraordinário nº 635.659, com repercussão geral (Tema 506)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente tanto o RE 635.659 quanto o Tema 506.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se o réu estava preso, respondia em liberdade ou se houve decisão sobre prisão cautelar.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “julgo extinta a punibilidade de WILLIAM BUDIN ANDRE”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico; o dispositivo extingue a punibilidade e não condena pelo art. 33.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “julgo extinta a punibilidade de WILLIAM BUDIN ANDRE”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico; a sentença não impõe pena privativa de liberdade por esse crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Marília, data da assinatura digital.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta, e a sentença não traz data de audiência nem data da assinatura digital.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 3.93,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 8420,
+  "tokens_saida": 2745,
+  "custo_usd": 0.00242485
+ },
+ "erro": null,
+ "segundos": 16.9
+}

@@ -1,0 +1,41 @@
+{
+ "cd_doc": "FV00001CT0000-582--140956022",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:20:16+00:00",
+ "texto_cortado": false,
+ "caracteres": 6320,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {
+  "14": "data inválida: Não informado"
+ },
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Adriano Guedes Barbosa  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Assim, acolho o pedido ministerial e, com fundamento no Art. 66, Inc. II, da Lei de 7.210/84, DECLARO EXTINTA PUNIBILIDADE do(a) sentenciado(a) Adriano Guedes Barbosa, EXCLUSIVAMENTE em relação à PENA DE MULTA imposta nos autos, diante do reconhecimento de sua hipossuficiência econômica.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DECLARO EXTINTA PUNIBILIDADE do(a) sentenciado(a) Adriano Guedes Barbosa, EXCLUSIVAMENTE em relação à PENA DE MULTA imposta nos autos”\nParte da sentença: dispositivo\nRaciocínio: A decisão extingue a punibilidade exclusivamente quanto à multa e não decide o mérito da imputação de tráfico. Pela orientação, extinção da punibilidade sem mérito corresponde a “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Na manifestação apresentada, o Ministério Público requereu o reconhecimento da extinção da punibilidade, quanto à pena de multa”\nParte da sentença: relatório\nRaciocínio: A sentença registra um pedido do Ministério Público sobre a pena de multa, mas não atribui à defesa pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: A sentença não identifica substâncias apreendidas; o assunto da decisão é a extinção da punibilidade quanto à multa. Como não informa a droga, aplica-se apenas “Não informado”.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: A pergunta só se aplica se maconha estiver entre as drogas da pergunta 3, mas nenhuma droga foi informada.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: A pergunta só se aplica se cocaína ou crack estiverem entre as drogas da pergunta 3, mas nenhuma droga foi informada.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação, a sentença trata da hipossuficiência e da cobrança da multa, sem mencionar indícios de comércio de drogas. Assim, entre as opções, aplica-se “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: A pergunta só se aplica se o desfecho for condenação por tráfico ou desclassificação para o art. 28; o desfecho desta decisão foi outro.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: A sentença não informa se Adriano foi preso em flagrante, autuado ou conduzido preso no momento da apreensão.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: A decisão não informa se o réu estava preso ou respondia ao processo em liberdade quando foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DECLARO EXTINTA PUNIBILIDADE do(a) sentenciado(a) Adriano Guedes Barbosa, EXCLUSIVAMENTE em relação à PENA DE MULTA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico, o que não é o desfecho desta decisão.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “DECLARO EXTINTA PUNIBILIDADE do(a) sentenciado(a) Adriano Guedes Barbosa, EXCLUSIVAMENTE em relação à PENA DE MULTA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; esta decisão não fixa pena privativa de liberdade pelo crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sao Miguel Arcanjo, data da liberação nos autos digitais.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta, apenas indica que a data corresponde à liberação nos autos digitais.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"Não informado\"\n}",
+ "uso": {
+  "tokens_entrada": 9133,
+  "tokens_saida": 3106,
+  "custo_usd": 0.002694475
+ },
+ "erro": null,
+ "segundos": 20.4
+}

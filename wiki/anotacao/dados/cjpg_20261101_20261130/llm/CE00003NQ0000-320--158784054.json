@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CE00003NQ0000-320--158784054",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:59:25+00:00",
+ "texto_cortado": false,
+ "caracteres": 41807,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-24"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MARCELO NUNES DE OLIVEIRA  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a ação para CONDENAR:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “o réu MARCELO NUNES DE OLIVEIRA, vulgo ‘Rajada’ ou ‘Arcanjo’, qualificado nos autos, como incurso nas sanções do artigo 35, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Marcelo pelo art. 35, mas não pelo art. 33. Como a orientação inclui condenação apenas pelo art. 35 em “Outro”, essa é a resposta.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa técnica de MARCELO NUNES DE OLIVEIRA pugnou pela sua absolvição da imputação do crime do artigo 35 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: O pedido registrado para Marcelo foi de absolvição quanto ao art. 35. A sentença não atribui à defesa pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Na diligência envolvendo Rosemary foram apreendidas duas pedras de crack.” / “No imóvel foi presa Michelli, que mantinha relacionamento com ele, e localizadas mais de duas mil porções de cocaína.” / “a balança eletrônica digital e de uma das tesouras metálicas apreendidas apresentavam meros resquícios impregnados de Tetrahidrocannabinol (THC)”\nParte da sentença: fundamentação\nRaciocínio: Aplicando a regra de usar a apreensão total quando não está separada por réu, a sentença menciona crack, cocaína e resquícios de THC, que correspondem a maconha. Não há menção a apreensão de outra droga.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “apresentavam meros resquícios impregnados de Tetrahidrocannabinol (THC), com massa líquida inferior a 0,1 g”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa apenas que a massa dos resquícios era inferior a 0,1 g, sem indicar o peso exato. Conforme a orientação, deixo em branco quando o peso não é informado de forma determinada.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “foram apreendidas duas pedras de crack.” / “localizadas mais de duas mil porções de cocaína.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a quantidade de pedras e porções, mas não informa o peso em gramas da cocaína ou do crack. Por isso, deixo em branco.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “arrecadaram a balança digital de precisão em pleno funcionamento, duas tesouras, dois rolos de filme plástico PVC, bobina plástica picotada e centenas de embalagens plásticas transparentes tipo ziplock.” / “WESLEY solicitou oito quilos de maconha prensada, afirmando textualmente: ‘eu tô soltando aqui na biqueira do Negão, no Novo Horizonte, entendeu? Lá pegar já, porque lá sai bem’.” / “A partir dessa identificação, foram requeridos mandados de busca e apreensão e de prisão temporária”\nParte da sentença: fundamentação\nRaciocínio: A balança e os materiais de embalagem se enquadram como balança ou outros petrechos; a biqueira é local conhecido de venda; e a investigação e os mandados anteriores à busca configuram investigação prévia. Não há menção a dinheiro apreendido ou droga fracionada apreendida.\nResposta provisória: [\"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Esta pergunta não se aplica porque o desfecho quanto ao art. 33 não foi condenação por tráfico nem desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “foi cumprido mandado de busca e apreensão e mandado de prisão temporária contra Marcelo”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona cumprimento de mandado de prisão temporária, mas não afirma que Marcelo foi preso em flagrante. Como também não afirma expressamente que não houve flagrante, a resposta é “Não informado”.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Na primeira fase, por ostentar maus antecedentes (procs. 0002222-78.2005.8.26.0320- fl. 491, 0012236-87.2006.8.26.0320- fls. 493/494, 0012650-80.2009.8.26.0320- fls. 494/495)” / “verifico que MARCELO é, também, reincidente”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente maus antecedentes na primeira fase e reincidência na segunda fase.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Recomende-se o réu MARCELO NUNES DE OLIVEIRA no estabelecimento prisional em que se encontra recolhido.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que Marcelo se encontrava recolhido em estabelecimento prisional e nega aos sentenciados o direito de recorrer em liberdade. Isso indica que estava preso quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: Esta pergunta não se aplica porque Marcelo não foi condenado por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta não se aplica porque Marcelo não foi condenado por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Limeira, 24 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 24 de novembro de 2026; convertida para o formato DD/MM/AAAA, corresponde a 24/11/2026.\nResposta provisória: 24/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"24/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 18532,
+  "tokens_saida": 4121,
+  "custo_usd": 0.00437685
+ },
+ "erro": null,
+ "segundos": 25.4
+}

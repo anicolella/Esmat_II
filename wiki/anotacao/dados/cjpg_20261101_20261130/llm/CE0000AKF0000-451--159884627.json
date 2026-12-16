@@ -1,0 +1,45 @@
+{
+ "cd_doc": "CE0000AKF0000-451--159884627",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:01:34+00:00",
+ "texto_cortado": false,
+ "caracteres": 16867,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 212.4,
+  "5": 25.8,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-22"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: LUCAS GABRIEL RODRIGUES MERCHES  \nFrase que abre a fundamentação: “Fundamento e Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal e ABSOLVO LUCAS GABRIEL RODRIGUES MERCHES da imputação do artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva estatal e ABSOLVO LUCAS GABRIEL RODRIGUES MERCHES da imputação do artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação do art. 33, com fundamento no art. 386, inciso VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “subsidiariamente, a desclassificação para o art. 28 da Lei 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à Defesa, em memoriais escritos, pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “25 porções de maconha, conhecida como \"ICE\"”; “167 porções de maconha”; “54 porções de maconha”; “130 porções de cocaína”; “o laudo de constatação, que identificou substâncias com THC nos três primeiros itens examinados e cocaína no quarto.”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença identifica maconha e cocaína, e também menciona “ICE”, incluída na orientação entre os extratos classificados como Outra. O laudo confirma THC nos três primeiros itens e cocaína no quarto.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “167 porções de maconha em invólucros plásticos do tipo ‘filme’, com peso líquido de 195,6g; e 54 porções de maconha em invólucros plásticos, com peso líquido total de 16,8g”\nParte da sentença: relatório\nRaciocínio: Somam-se as porções identificadas como maconha: 195,6 + 16,8 = 212,4 g. Exclui-se 1,9 g de “ICE”, classificada como Outra pela orientação.\nResposta provisória: 212.4\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “130 porções de cocaína em invólucros plásticos fechados por fita adesiva, com peso líquido total de 25,8g”\nParte da sentença: relatório\nRaciocínio: A sentença informa 25,8 g de cocaína e não menciona crack; portanto, esse é o total aplicável.\nResposta provisória: 25.8\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A quantidade, a variedade e o acondicionamento individual das porções são compatíveis com a destinação comercial descrita na denúncia.”; “foram procurados por um transeunte que, por medo, não quis se identificar, informando que, no local dos fatos, havia um indivíduo [...] que estaria comercializando entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: O juiz menciona porções com acondicionamento individual e uma informação prévia de transeunte não identificado, anterior à abordagem. Não há menção a dinheiro apreendido ou petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O depoimento de Jucilene Aparecida Rodrigues de Jesus, mãe do acusado, embora deva ser analisado com a reserva própria do vínculo familiar, acrescenta elementos que ampliam a dúvida quanto à posse da droga pelo réu”\nParte da sentença: fundamentação\nRaciocínio: A testemunha não policial é mencionada como elemento que amplia a dúvida, não como prova independente que vincule o réu à droga. A alegada confissão informal é relatada pelos policiais e, conforme a orientação, não conta como prova independente.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “O réu foi preso em flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não trata de reincidência ou maus antecedentes na dosimetria. As referências a prisões anteriores não são reconhecidas como reincidência ou maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “revogo a prisão preventiva decretada nestes autos e determino a expedição de alvará de soltura em favor do réu”\nParte da sentença: dispositivo\nRaciocínio: A revogação da prisão preventiva e a determinação de expedição de alvará indicam que o réu estava preso antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVO LUCAS GABRIEL RODRIGUES MERCHES da imputação do artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A sentença absolve o réu, e esta pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVO LUCAS GABRIEL RODRIGUES MERCHES da imputação do artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não há pena pelo tráfico porque o réu foi absolvido; esta pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Piracicaba, 22 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa que foi proferida em audiência; aplica-se a data indicada no fecho.\nResposta provisória: 22/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 212.4,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 25.8,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"22/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11904,
+  "tokens_saida": 3862,
+  "custo_usd": 0.0034188499999999998
+ },
+ "erro": null,
+ "segundos": 25.4
+}

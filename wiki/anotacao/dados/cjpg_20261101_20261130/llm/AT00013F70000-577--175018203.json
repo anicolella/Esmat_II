@@ -1,0 +1,44 @@
+{
+ "cd_doc": "AT00013F70000-577--175018203",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:46:13+00:00",
+ "texto_cortado": false,
+ "caracteres": 25661,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 22.62,
+  "5": 65.95,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2025-11-05"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: HEBERT SINCERRÉ  \nFrase que abre a fundamentação: “Trata-se de ação penal pública incondicionada que se destina a apurar a responsabilidade do réu pela prática de conduta que, em tese, estaria a configurar o delito de tráfico de drogas.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal e ABSOLVO o réu HEBERT SINCERRÉ, qualificado às fls. 17, da imputação da prática do crime previsto no art. 33, caput, da Lei 11.343/2006, com fundamento no art. 386, VII, do Código de Processo Penal, ante o reconhecimento da ilicitude das provas obtidas mediante violação de domicílio, nos termos da fundamentação supra.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva estatal e ABSOLVO o réu HEBERT SINCERRÉ [...] da imputação da prática do crime previsto no art. 33, caput, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, almejou a absolvição do réu, em razão da fragilidade de provas, nos termos do artigo 386, inciso VII, do CPP.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedidos de absolvição e de redução de pena, mas não pedido de desclassificação para o art. 28 ou para uso pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “22,62 g (vinte e dois gramas e sessenta e dois centigramas) de tetrahidrocanabinol, vulgarmente conhecido como maconha e 65,95 g (sessenta e cinco gramas e noventa e cinco centigramas) de cocaína, conforme laudo de constatação às fls. 57/59”\nParte da sentença: relatório\nRaciocínio: O trecho identifica maconha e cocaína conforme o laudo de constatação. Não há identificação pericial de crack ou de outra droga no trecho que descreve as substâncias.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “22,62 g (vinte e dois gramas e sessenta e dois centigramas) de tetrahidrocanabinol, vulgarmente conhecido como maconha”\nParte da sentença: relatório\nRaciocínio: A sentença informa 22,62 g de maconha; convertendo a vírgula decimal para o formato pedido, o valor é 22.62.\nResposta provisória: 22.62\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “65,95 g (sessenta e cinco gramas e noventa e cinco centigramas) de cocaína”\nParte da sentença: relatório\nRaciocínio: O peso informado para cocaína é 65,95 g, e não há crack indicado. A soma aplicável é, portanto, 65.95 g.\nResposta provisória: 65.95\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A informação que motivou a diligência veio de morador não identificado”; “variedade de drogas, já embaladas para fins de venda”; “também foram apreendidas uma balança e anotações relacionadas à atividade de tráfico de entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas embaladas para venda, balança, anotações e informação prévia de morador não identificado. Não menciona dinheiro apreendido nem local conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: O desfecho foi absolvição, não condenação por tráfico nem desclassificação para o art. 28, portanto esta pergunta não se aplica conforme a orientação.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “O apartamento estava vazio no momento da diligência”; “Na ocasião, encontraram o acusado, que acabou sendo preso em cumprimento ao mandado de prisão em aberto.”\nParte da sentença: fundamentação\nRaciocínio: O réu não estava no apartamento durante a apreensão e a prisão narrada ocorreu depois, em cumprimento a mandado. A sentença não relata prisão em flagrante por este caso.\nResposta provisória: Não\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “É primário.”\nParte da sentença: fundamentação\nRaciocínio: A referência a que o réu é primário aparece na narrativa de seu interrogatório, mas a sentença não faz reconhecimento judicial de primariedade, reincidência ou maus antecedentes na dosimetria.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona o Tema 280 da Repercussão Geral e a inviolabilidade de domicílio, mas não o Tema 506, o RE 635.659 ou o critério de 40 gramas/seis plantas.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Na ocasião, encontraram o acusado, que acabou sendo preso em cumprimento ao mandado de prisão em aberto.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa uma prisão anterior por mandado, mas não informa se o réu permanecia preso quando ela foi proferida nem indica sua situação prisional nesse momento.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVO o réu HEBERT SINCERRÉ [...] da imputação da prática do crime previsto no art. 33, caput, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Como houve absolvição, e não condenação por tráfico, a pergunta sobre o reconhecimento ou afastamento do § 4º não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVO o réu HEBERT SINCERRÉ [...] da imputação da prática do crime previsto no art. 33, caput, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico nem fixação de pena privativa de liberdade por esse crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São José dos Campos, 5 de novembro de 2025.”\nParte da sentença: dispositivo\nRaciocínio: Não consta data de sentença em audiência; aplica-se a data indicada no fecho da sentença.\nResposta provisória: 05/11/2025",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 22.62,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 65.95,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"05/11/2025\"\n}",
+ "uso": {
+  "tokens_entrada": 13839,
+  "tokens_saida": 4233,
+  "custo_usd": 0.003846225
+ },
+ "erro": null,
+ "segundos": 28.6
+}

@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CG0000ALP0000-224--135111538",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:03:12+00:00",
+ "texto_cortado": false,
+ "caracteres": 21647,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 98.9,
+  "5": 51.2,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-17"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: WELLINGTON NUNES DA SILVA  \nFrase que abre a fundamentação: “A ação penal é procedente.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a ação penal para o fim de CONDENAR WELLINGTON NUNES DA SILVA, qualificado nos autos, como incurso no artigo 33, caput, da Lei n.º 11.343/06, à pena de 5 (CINCO) ANOS DE RECLUSÃO, em regime inicial SEMIABERTO, 500 (QUINHENTOS) DIAS-MULTA, fixados no mínimo legal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a ação penal para o fim de CONDENAR WELLINGTON NUNES DA SILVA, qualificado nos autos, como incurso no artigo 33, caput, da Lei n.º 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, da Lei de Drogas.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Ao final, as partes se manifestaram em alegações finais.”\nParte da sentença: relatório\nRaciocínio: A sentença informa que houve alegações finais, mas não registra pedido da defesa de desclassificação para o art. 28, uso próprio ou consumo pessoal, nem identifica essa tese como uma das teses defensivas enfrentadas.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “51,2g de cocaína acondicionados em 229 invólucros, 98,9g de maconha acondicionados em 84 invólucros”; “as substâncias apreendidas tratavam-se de Tetrahidrocannabinol (THC) e Cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica cocaína e maconha entre as drogas apreendidas; não menciona crack nem outra droga atribuída ao réu.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “98,9g de maconha acondicionados em 84 invólucros”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 98,9 gramas de maconha; convertendo para o formato solicitado, a resposta é 98.9.\nResposta provisória: 98.9\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “51,2g de cocaína acondicionados em 229 invólucros”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 51,2 gramas de cocaína e não informa apreensão de crack. Convertendo a vírgula decimal, o total é 51.2 gramas.\nResposta provisória: 51.2\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “51,2g de cocaína acondicionados em 229 invólucros, 98,9g de maconha acondicionados em 84 invólucros”; “já conhecida como ponto de tráfico de drogas”; “em fuga aos policiais e com apreensão de certa quantia em dinheiro”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas em invólucros, local conhecido como ponto de tráfico e apreensão de dinheiro. Não menciona balança, petrechos, denúncia anônima ou investigação prévia anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Em juízo, confessou os fatos.”\nParte da sentença: fundamentação\nRaciocínio: O juiz registra confissão judicial do réu, que é prova independente dos depoimentos policiais segundo o critério da pergunta.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “auto de prisão em flagrante (fls. 9/10)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante relativo ao réu.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “verifica-se que o acusado ostenta condenação por outro delito de tráfico de drogas, praticado anteriormente aos fatos ora examinados, sem recurso pelas partes. Referida condenação, embora não configure reincidência, demonstra que sua atuação no comércio ilícito de entorpecentes não se revestia de caráter meramente eventual”\nParte da sentença: dosimetria\nRaciocínio: A sentença afasta expressamente a reincidência, mas considera a condenação anterior para negar o § 4º por dedicação à atividade criminosa. Pelo critério de reconhecimento de condenação anterior considerada na dosimetria, a resposta é Sim.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “o acusado respondeu preso à presente ação penal”; “razão pela qual mantendo sua prisão preventiva”\nParte da sentença: dosimetria\nRaciocínio: A sentença informa que o réu respondeu preso por este processo e determina a manutenção da prisão preventiva.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Não há qeu se falar na aplicada da causa especial de diminuição prevista no artigo 33, § 4º, da Lei nº 11.343/2006”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e a afasta.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Na terceira fase, ausentes causas de aumento e de diminuição de pena, razão pela qual torno as penas definitivas em 5 (cinco) anos de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico é de cinco anos de reclusão; convertendo anos em meses, são 60 meses.\nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “Guarulhos, 17 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não indica data de prolação em audiência; aplicando a ordem prevista, usa-se a data constante do fecho.\nResposta provisória: 17/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 98.9,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 51.2,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. 14. Data da sentença\": \"17/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13605,
+  "tokens_saida": 4776,
+  "custo_usd": 0.004088474999999999
+ },
+ "erro": null,
+ "segundos": 33.0
+}

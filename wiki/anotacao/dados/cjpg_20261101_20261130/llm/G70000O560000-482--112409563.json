@@ -1,0 +1,43 @@
+{
+ "cd_doc": "G70000O560000-482--112409563",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:21:32+00:00",
+ "texto_cortado": false,
+ "caracteres": 15975,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 26.59,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-17"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Carlos Henrique da Silva Pires  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Diante do exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na denúncia para condenar CARLOS HENRIQUE DA SILVA PIRES”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “para condenar CARLOS HENRIQUE DA SILVA PIRES [...] pela prática do crime previsto no artigo 33, § 4º, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu por crime previsto no art. 33, com aplicação do § 4º. Isso corresponde a condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, requereu [...] a desclassificação da conduta para a prevista no artigo 28 da Lei nº 11.343/06”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à Defensoria Pública o pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “O laudo toxicológico definitivo (fls. 72/74) confirmou a natureza entorpecente da substância apreendida, que contém cocaína em sua composição”; “foram localizadas duas pedras grandes de crack”\nParte da sentença: fundamentação\nRaciocínio: O laudo identifica cocaína, e a fundamentação também descreve a substância apreendida como pedras de crack. As duas categorias estão mencionadas para a droga apreendida.\nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “O laudo toxicológico definitivo (fls. 72/74) confirmou a natureza entorpecente da substância apreendida, que contém cocaína em sua composição, bem como a sua quantidade (26,59g).”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica cocaína, sem mencionar maconha entre as drogas apreendidas. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “O laudo toxicológico definitivo (fls. 72/74) confirmou a natureza entorpecente da substância apreendida, que contém cocaína em sua composição, bem como a sua quantidade (26,59g).”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa a quantidade de 26,59 g. Como cocaína está entre as drogas identificadas, a pergunta se aplica.\nResposta provisória: 26.59\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram localizadas duas pedras grandes de crack”; “um indivíduo de nome Carlos permanecia sentado comercializando entorpecentes para usuários”; “A informação indicava que, na Rua Maraci, em frente a um imóvel específico”; “a posse, pelo réu, de faca contendo resquícios da mesma substância”\nParte da sentença: fundamentação\nRaciocínio: As pedras individualizadas indicam droga fracionada; a informação prévia descreve comércio no local; e a faca com resquícios é petrecho mencionado pelo juiz. A sentença não menciona dinheiro apreendido.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A testemunha Marcelo Jacometo (fls. 199/201), policial militar”; “A testemunha Wederson Marcel de Santana Lima (fls. 199/201), policial militar, reprisou as declarações de Marcelo”; “O acusado, ausente e revel, não foi interrogado em juízo”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica como testemunhas ouvidas em juízo apenas dois policiais e registra que o réu não foi interrogado. O relato da genitora é mencionado como informação transmitida durante a diligência, não como testemunho independente ouvido em juízo.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Ao ser analisada a regularidade da prisão em flagrante delito (fls. 48/54), concedeu-se ao autuado a liberdade provisória”\nParte da sentença: relatório\nRaciocínio: A sentença menciona expressamente a prisão em flagrante e a concessão de liberdade provisória.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “como o réu é primário”; “Considerando o total da pena aplicada e a primariedade do réu”\nParte da sentença: fundamentação e dosimetria\nRaciocínio: A sentença afirma expressamente que o réu é primário e não reconhece reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Tampouco socorre a defesa o entendimento firmado pelo Supremo Tribunal Federal no RE nº 635.659 (Tema 506).”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente tanto o RE 635.659 quanto o Tema 506.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “concedeu-se ao autuado a liberdade provisória”; “faculto ao condenado recorrer em liberdade, ressalvadas outras ordens de prisão”\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença registra que foi concedida liberdade provisória e permite ao condenado recorrer em liberdade neste processo.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “aplica-se a diminuição de pena prevista no § 4º do artigo 33 da Lei de Drogas”; “presente a causa de diminuição prevista no artigo 33, § 4º, da Lei nº 11.343/06”\nParte da sentença: fundamentação e dosimetria\nRaciocínio: A sentença reconhece a causa de diminuição e aplica a redução de dois terços.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “tornando-as definitivas em 1 (um) ano e 8 (oito) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 1 ano e 8 meses, o que corresponde a 20 meses.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Presidente Prudente, 17 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 17 de novembro de 2026.\nResposta provisória: 17/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 26.59,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. 14. Data da sentença\": \"17/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11963,
+  "tokens_saida": 4510,
+  "custo_usd": 0.0037502250000000003
+ },
+ "erro": null,
+ "segundos": 29.0
+}

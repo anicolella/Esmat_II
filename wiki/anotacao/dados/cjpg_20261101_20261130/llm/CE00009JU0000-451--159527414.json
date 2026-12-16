@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CE00009JU0000-451--159527414",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:01:05+00:00",
+ "texto_cortado": false,
+ "caracteres": 44793,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 127.4,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 112.0,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: LUAN GABRIEL MATIAS SANTOS.  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto JULGO PROCEDENTE a ação e CONDENO o réu LUAN GABRIEL MATIAS SANTOS”.\n\n1. Desfecho quanto ao crime de tráfico (art. 33)  \nTrecho: “JULGO PROCEDENTE a ação e CONDENO o réu LUAN GABRIEL MATIAS SANTOS [...] como incurso no artigo 33, caput, c.c. o artigo 40, inciso VI, ambos da Lei 11.343/06.”  \nParte da sentença: dispositivo  \nRaciocínio: O dispositivo condena expressamente o réu pelo art. 33, caput, com a causa de aumento do art. 40, VI.  \nResposta provisória: Condenação por tráfico\n\n2. Pedido da defesa de desclassificação para o art. 28  \nTrecho: “A destinação comercial dos entorpecentes é igualmente inequívoca. [...] afastam qualquer possibilidade de destinação ao consumo próprio, que, aliás, sequer foi alegada pelo acusado.”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença não registra pedido da defesa de desclassificação para o art. 28 nem resposta judicial a essa tese; afirma, ao contrário, que o consumo próprio sequer foi alegado pelo acusado.  \nResposta provisória: Não\n\n3. Drogas apreendidas  \nTrecho: “A responsabilidade do acusado abrange não apenas as 424 porções encontradas no apartamento, mas também as porções de cocaína e crack apreendidas, no mesmo dia, em poder dos adolescentes José Ryvanio e Alberto.”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença atribui ao réu cocaína e crack. A maconha localizada no barraco não é atribuída a ele, pois o juiz esclarece que aquele material não integra a imputação.  \nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?  \nTrecho: “Esclareço, por fim, que os entorpecentes encontrados no barraco abandonado não integram a imputação e são mencionados apenas como elemento de contexto”.  \nParte da sentença: fundamentação  \nRaciocínio: A maconha mencionada foi encontrada no barraco e o juiz exclui esses entorpecentes da imputação ao réu; além disso, maconha não consta entre as drogas atribuídas a ele na pergunta 3.  \nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?  \nTrecho: “63,4g de cocaína [...] 22,0g de cocaína [...] 20,5g de cocaína na forma de pedra [...] e 21,5g de cocaína”; “838 porções de cocaína, inclusive na forma de crack, totalizando cerca de 127 gramas”.  \nParte da sentença: relatório; fundamentação  \nRaciocínio: Somando as quantidades individualizadas no relatório — 63,4 + 22,0 + 20,5 + 21,5 — obtém-se 127,4 gramas de cocaína e crack. A fundamentação confirma que o total era de cerca de 127 gramas.  \nResposta provisória: 127.4\n\n6. Indícios de comércio mencionados  \nTrecho: “424 porções de cocaína, acondicionadas em embalagens idênticas”; “A investigação teve início a partir de notícia acerca de um canal mantido na plataforma YouTube”; “ponto de venda de drogas conhecido como ‘Trio’”; “Somam-se a isso o numerário apreendido, em notas fracionadas e desgastadas”.  \nParte da sentença: fundamentação  \nRaciocínio: A sentença menciona drogas fracionadas e embaladas, dinheiro apreendido, ponto de venda de drogas e investigação prévia. Não menciona balança ou outros petrechos.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?  \nTrecho: “constam dos autos imagens do momento da apreensão das drogas, nas quais se verifica a presença do acusado no interior do apartamento, diante do material apreendido”; “O relatório que embasou a representação pela prisão temporária e pelos mandados de busca [...] descreve que [...] nos monitoramentos velados [...] constatou-se que o acusado era o responsável por [...] abastecer os vendedores”.  \nParte da sentença: fundamentação  \nRaciocínio: Além dos depoimentos policiais, o juiz cita imagens e relatório de investigação como provas documentais relacionadas à autoria.  \nResposta provisória: Não\n\n8. Houve prisão em flagrante?  \nTrecho: “O acusado foi então preso em flagrante e conduzido à unidade policial juntamente com os adolescentes.”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.  \nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?  \nTrecho: “Na segunda fase, verifica-se ser o réu reincidente específico”; “Inviável o reconhecimento da causa de diminuição prevista no § 4º do art. 33 da Lei 11.343/06, pois o acusado é reincidente específico”.  \nParte da sentença: dosimetria  \nRaciocínio: O juiz reconhece expressamente a reincidência específica e a utiliza na dosimetria.  \nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?  \nTrecho: nenhum trecho encontrado  \nParte da sentença: fundamentação  \nRaciocínio: A sentença menciona o Tema 280 do STF, mas não o Tema 506, o RE 635.659, o critério de 40 gramas ou o julgamento sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?  \nTrecho: “Respondeu ao processo preso”; “recomendação do acusado no presídio em que se encontra recolhido”.  \nParte da sentença: dosimetria; dispositivo  \nRaciocínio: A sentença registra que o réu respondeu preso e que se encontra recolhido no presídio.  \nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?  \nTrecho: “Inviável o reconhecimento da causa de diminuição prevista no § 4º do art. 33 da Lei 11.343/06, pois o acusado é reincidente específico e a prova demonstrou sua dedicação a atividades criminosas”.  \nParte da sentença: dosimetria  \nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e a nega.  \nResposta provisória: Afastado\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses  \nTrecho: “atingindo o patamar definitivo de nove anos e quatro meses de reclusão”.  \nParte da sentença: dosimetria  \nRaciocínio: A pena definitiva é de nove anos e quatro meses; convertendo para meses, 9 × 12 + 4 = 112.  \nResposta provisória: 112\n\n14. Data da sentença  \nTrecho: “Piracicaba, 11 de novembro de 2026.”  \nParte da sentença: dispositivo  \nRaciocínio: A data no fecho da sentença é 11 de novembro de 2026.  \nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 127.4,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 112,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 18264,
+  "tokens_saida": 3725,
+  "custo_usd": 0.00414535
+ },
+ "erro": null,
+ "segundos": 28.7
+}

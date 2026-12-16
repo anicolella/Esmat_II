@@ -1,0 +1,41 @@
+{
+ "cd_doc": "CM00018SP0000-50--80054536",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:07:34+00:00",
+ "texto_cortado": false,
+ "caracteres": 4719,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-19"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: WENDELL MILITÃO DE OLIVEIRA  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “ASSIM SENDO, JULGO IMPROCEDENTE a pretensão acusatória”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a pretensão acusatória para o fim de ABSOLVER WENDELL MILITÃO DE OLIVEIRA das imputações contidas na denúncia, o que faço com fundamento no disposto no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu das imputações da denúncia, que o identifica como acusado de tráfico pelo art. 33.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Encerrada a colheita da prova, o Ministério Público requereu a absolvição do acusado ao argumento de insuficiência probatória, com subsequente manifestação da defesa.”\nParte da sentença: relatório\nRaciocínio: A sentença registra manifestação da defesa, mas não atribui a ela pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Autorizo, em definitivo, a destruição da droga”\nParte da sentença: dispositivo\nRaciocínio: A sentença menciona droga sem identificar qual substância foi apreendida; portanto, não é possível selecionar uma droga específica.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhum\nRaciocínio: A pergunta não se aplica porque a maconha não foi identificada entre as drogas da pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhum\nRaciocínio: A pergunta não se aplica porque cocaína ou crack não foram identificados entre as drogas da pergunta 3.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação não são mencionados indícios de comércio das categorias listadas. Assim, aplica-se a opção de nenhum indício mencionado.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “JULGO IMPROCEDENTE a pretensão acusatória para o fim de ABSOLVER WENDELL MILITÃO DE OLIVEIRA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico ou desclassificação para o art. 28; o réu foi absolvido.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença identifica como documento de origem a comunicação de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhum\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes; não se deve inferir esses dados.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhum\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Acusado: WENDELL MILITÃO DE OLIVEIRA, que se encontra preso no Centro de Detenção Provisória I de Belém.” / “Expeça-se alvará de soltura.”\nParte da sentença: relatório / dispositivo\nRaciocínio: A sentença informa que o réu estava preso e determina a expedição de alvará de soltura.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhum\nRaciocínio: A pergunta só se aplica se houver condenação por tráfico; o réu foi absolvido.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER WENDELL MILITÃO DE OLIVEIRA das imputações contidas na denúncia”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico; não houve condenação nem pena imposta.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “A audiência de instrução, interrogatório, debates e julgamento foi realizada em 19 de novembro de 2026” / “Após, o MM. juiz proferiu sentença”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; aplica-se a data da audiência.\nResposta provisória: 19/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"19/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8716,
+  "tokens_saida": 2996,
+  "custo_usd": 0.00258735
+ },
+ "erro": null,
+ "segundos": 23.9
+}

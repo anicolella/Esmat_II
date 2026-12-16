@@ -1,0 +1,42 @@
+{
+ "cd_doc": "AT0001DIR0000-642--125421563",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:20:44+00:00",
+ "texto_cortado": false,
+ "caracteres": 21769,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 4590.06,
+  "5": 196.62,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-24"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: ALEX JUNIOR DE SOUZA FERNANDES  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante todo o exposto, julgo procedente o pedido para condenar, com fundamento no artigo 387 do Código de Processo Penal:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ALEX JUNIOR DE SOUZA FERNANDES à pena 05 (cinco) anos de reclusão, no regime inicial FECHADO, e ao pagamento de 500 (quinhentos) dias-multa, pela prática do crime previsto no art. 33, caput, da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado expressamente pela prática do crime previsto no art. 33, caput.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa dos réus, em suas alegações finais, requereu a aplicação da atenuante da confissão ao réu ALEX, com a fixação da pena no mínimo legal; e a absolvição da ré ESTEFANI, por insuficiência probatória, negando a autoria delitiva”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de atenuante e fixação da pena mínima para Alex, mas não pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “05 tijolos de maconha, de 3.890 gramas, 38 porções de maconha, de 700,06 gramas, e 164 microtubos contendo cocaína, de 196,62 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui ao réu maconha e cocaína. Não menciona crack nem outra droga.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “05 tijolos de maconha, de 3.890 gramas, 38 porções de maconha, de 700,06 gramas”\nParte da sentença: fundamentação\nRaciocínio: Somam-se as duas quantidades de maconha informadas: 3890 + 700.06 gramas.\nResposta provisória: 4590.06\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “164 microtubos contendo cocaína, de 196,62 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 196,62 gramas de cocaína e não menciona crack; portanto, o total é 196.62 gramas.\nResposta provisória: 196.62\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram encontradas porções de cocaína já fracionadas para venda”; “Na residência, foram ainda encontradas mais porções de cocaína e a quantia de aproximadamente R$ 1.000,00 em dinheiro”; “uma balança de precisão”\nParte da sentença: fundamentação\nRaciocínio: Os depoimentos transcritos mencionam droga em porções, dinheiro apreendido e balança de precisão. Não há menção a local conhecido de venda ou denúncia/investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “estava servindo alguns amigos de drogas”; “estava fornecendo essas drogas a amigos fazia pouco tempo”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz transcreve a declaração judicial do próprio réu admitindo que fornecia drogas a amigos. A confissão é prova independente da palavra policial para este critério.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “quando o réu estava sendo conduzindo para a delegacia”; “presentes os pressupostos de manutenção da prisão cautelar”; “Recomende-se ao local em que se encontra recolhido.”\nParte da sentença: fundamentação e dispositivo\nRaciocínio: A sentença relata que o réu foi conduzido à delegacia preso e, no dispositivo, determina que seja recomendado ao local onde está recolhido.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “quanto ao corréu ALEX inexiste fundamento para aplicação da causa de diminuição prevista no art. 33, §4º, da Lei nº 11.343/2006, considerando que, apesar de primário”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que Alex é primário e não reconhece reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: Não informado\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério dos 40 gramas, as seis plantas fêmeas ou o julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Por outro lado, quanto ao réu ALEX JUNIOR DE SOUZA FERNANDES, presentes os pressupostos de manutenção da prisão cautelar”; “Recomende-se ao local em que se encontra recolhido.”\nParte da sentença: dispositivo\nRaciocínio: A sentença determina a manutenção da prisão cautelar e informa que o réu se encontra recolhido.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “quanto ao corréu ALEX inexiste fundamento para aplicação da causa de diminuição prevista no art. 33, §4º”\nParte da sentença: fundamentação\nRaciocínio: A sentença examina a causa de diminuição do § 4º e a afasta para Alex.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “permanecendo a pena definitiva em 05 (cinco) anos de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de cinco anos; convertendo anos em meses, 5 × 12 = 60.\nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “Ubatuba, 24 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença, antes da assinatura digital, é 24 de novembro de 2026.\nResposta provisória: 24/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 4590.06,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 196.62,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. 14. Data da sentença\": \"24/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13266,
+  "tokens_saida": 3295,
+  "custo_usd": 0.0033056
+ },
+ "erro": null,
+ "segundos": 22.1
+}

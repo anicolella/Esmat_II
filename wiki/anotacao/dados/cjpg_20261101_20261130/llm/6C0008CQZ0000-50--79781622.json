@@ -1,0 +1,43 @@
+{
+ "cd_doc": "6C0008CQZ0000-50--79781622",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:36:08+00:00",
+ "texto_cortado": false,
+ "caracteres": 42055,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 1895.26,
+  "5": 75.36,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Afastado",
+  "13": 72.0,
+  "14": "2026-11-06"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: ARLETE TAMIRES DA SILVA FERREIRA  \nFrase que abre a fundamentação: “Fundamento e DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PARCIALMENTE PROCEDENTE a pretensão punitiva do Estado para CONDENAR os réus:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ARLETE TAMIRES DA SILVA FERREIRA ao cumprimento de pena privativa de liberdade de 6 anos de reclusão, em regime inicial FECHADO, além do pagamento de 600 dias-multa, pela prática do crime previsto no art. 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena a ré expressamente pela prática do art. 33, caput. Portanto, o desfecho é condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, postulou a absolvição quanto ao crime de associação para o tráfico por ausência de prova de vínculo estável e permanente entre os réus e, em última hipótese, a aplicação da causa de diminuição prevista no artigo 33, § 4º, da Lei de Drogas.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedidos de absolvição da associação e de aplicação do § 4º, mas não registra pedido de desclassificação para o art. 28 ou para uso pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “365 porções de maconha (1895,26g); 238 porções de cocaína (67,57g); invólucros plásticos contendo cocaína (7,79g) e porções de 5F-ADB e MDMB-INACA (16,05g)” e “265 frascos de lança-perfume (2002ml)”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à apreensão maconha e cocaína, além de lança-perfume e drogas sintéticas, que se enquadram em “Outra”.\nResposta provisória: [\"Maconha\",\"Cocaína\",\"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “365 porções de maconha (1895,26g)”\nParte da sentença: relatório\nRaciocínio: A sentença informa o peso da maconha em gramas; não há outro peso de maconha a somar.\nResposta provisória: 1895.26\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “238 porções de cocaína (67,57g); invólucros plásticos contendo cocaína (7,79g)”\nParte da sentença: relatório\nRaciocínio: Somam-se os dois pesos informados de cocaína: 67,57 g + 7,79 g. A sentença não informa apreensão de crack.\nResposta provisória: 75.36\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A apreensão de quatro balanças de precisão, diversos aparelhos celulares, rádio comunicador e cerca de R$ 5.000,00 em notas trocadas” e “havia maconha pronta para venda, tijolos de maconha, cocaína, lança perfume”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas em porções e prontas para venda, dinheiro apreendido e balanças e rádio comunicador, que são petrechos. Não menciona local conhecido de venda nem denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\",\"Dinheiro apreendido\",\"Balança ou outros petrechos\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “o teor do diálogo registrado em vídeo na bodycam dos policiais, no qual a ré admitiu realizar retiradas de entorpecentes em uma denominada ‘casa bomba’, transportando-os para abastecimento da ‘loja’”\nParte da sentença: fundamentação\nRaciocínio: Não se resume aos depoimentos policiais, pois o juiz menciona vídeo gravado pela bodycam com declarações da ré sobre a atividade relacionada ao tráfico. Vídeo é prova documental de autoria segundo o critério da pergunta.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “A prisão em flagrante delito de AGNALDO foi convertida em preventiva, enquanto ARLETE foi beneficiada com liberdade provisória” e “Alvará de soltura de Arlete cumprido em 12 de agosto de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença registra que Arlete foi beneficiada com liberdade provisória e que houve cumprimento de alvará de soltura, indicando prisão em flagrante seguida de soltura.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “ARLETE: embora primária e portadora de bons antecedentes”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma expressamente que a ré é primária e tem bons antecedentes. Pelo critério, a resposta é não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério dos 40 gramas ou das seis plantas fêmeas, nem julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “malgrado tenha respondido ao processo em liberdade” e “Assim, a ré não poderá recorrer em liberdade. Expeça-se mandado de prisão.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que Arlete respondeu ao processo em liberdade e determina a expedição de mandado de prisão na sentença. Portanto, antes dessa decisão sobre a prisão, não estava presa por este processo.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Apesar da primariedade, deixo de aplicar a causa de diminuição prevista no art. 33, §4º, da Lei nº 11.343/2006”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente o § 4º e nega sua aplicação, por entender que as circunstâncias evidenciam dedicação à atividade criminosa.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ARLETE TAMIRES DA SILVA FERREIRA ao cumprimento de pena privativa de liberdade de 6 anos de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena definitiva pelo tráfico é de 6 anos de reclusão. Convertendo anos em meses, 6 × 12 = 72.\nResposta provisória: 72\n\n14. Data da sentença\nTrecho: “São Paulo, 06 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 6 de novembro de 2026.\nResposta provisória: 06/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 1895.26,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 75.36,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 72,\n  \"14. Data da sentença\": \"06/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 18670,
+  "tokens_saida": 3098,
+  "custo_usd": 0.0038826
+ },
+ "erro": null,
+ "segundos": 19.8
+}

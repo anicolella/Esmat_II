@@ -1,0 +1,39 @@
+{
+ "cd_doc": "G70000RKA0000-480--112028107",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:21:38+00:00",
+ "texto_cortado": false,
+ "caracteres": 18524,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 96.81,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-10-30"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: BIANCA MARCELY ARCHILA MARTINS SILVA  \nFrase que abre a fundamentação: “O processo está em ordem, inexiste irregularidade ou nulidade a sanar e presentes as condições da ação penal e os pressupostos processuais.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva estatal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENO a ré BIANCA MARCELY ARCHILA MARTINS SILVA como incursa nas sanções do artigo 33, caput, c.c. artigo 40, inciso III, ambos da Lei n° 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena a ré selecionada pelo art. 33, caput. Pelo critério, isso corresponde a condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa da ré BIANCA postulou pelo reconhecimento da figura de tráfico privilegiado (art. 33, § 4º, da Lei nº 11.343/2006) e fixação da pena-base no mínimo legal, reconhecimento da atenuante da confissão”\nParte da sentença: relatório\nRaciocínio: Para a ré selecionada, a sentença registra pedido de reconhecimento do tráfico privilegiado e da atenuante, não de desclassificação para o art. 28. O pedido de desclassificação mencionado no relatório é atribuído à defesa de EDUARDA.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “respectivamente, com 19 (dezenove) porções de cocaína, pesando aproximadamente 96,81g, e com 01 (uma) porção de maconha, pesando aproximadamente 40,99g”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à ré selecionada, BIANCA, as porções de cocaína; a maconha é atribuída a EDUARDA. Portanto, marco apenas a droga apreendida com BIANCA.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “respectivamente, com 19 (dezenove) porções de cocaína, pesando aproximadamente 96,81g, e com 01 (uma) porção de maconha, pesando aproximadamente 40,99g”\nParte da sentença: relatório\nRaciocínio: A maconha é atribuída a EDUARDA, não à ré selecionada, BIANCA. Como maconha não consta entre as drogas apreendidas com BIANCA na pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “respectivamente, com 19 (dezenove) porções de cocaína, pesando aproximadamente 96,81g”\nParte da sentença: relatório\nRaciocínio: A sentença informa aproximadamente 96,81 g de cocaína atribuída a BIANCA e não informa crack. Assim, o total de cocaína e crack é 96.81 g.\nResposta provisória: 96.81\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “encontraram um plástico contendo dezenove saquinhos com uma substância branca, aparentemente cocaína.”\nParte da sentença: fundamentação\nRaciocínio: Os dezenove saquinhos individualizados atendem ao critério de droga fracionada ou embalada. Não há menção, na fundamentação ou na dosimetria, aos demais indícios listados.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Os relatos das testemunhas foram confirmados pela ré BIANCA, que admitiu a prática delituosa”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita a admissão da prática delituosa pela própria ré, além dos depoimentos policiais. A confissão é prova independente da palavra policial conforme o critério.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “A materialidade e autoria do delito imputado na incoativa foram demonstradas pelo auto de prisão em flagrante”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante, o que satisfaz o critério para resposta afirmativa.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Embora a ré seja primária e portadora de bons antecedentes”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que BIANCA é primária e tem bons antecedentes. Pelo critério, a resposta é Não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Em audiência de custódia, foi concedida às rés liberdade provisória sem fiança e com imposição de medidas cautelares”\nParte da sentença: relatório\nRaciocínio: A sentença registra que BIANCA recebeu liberdade provisória e permaneceu em liberdade durante a instrução; o dispositivo também lhe concede o direito de apelar em liberdade. Pelo critério, a resposta é Não.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “A aplicação do redutor descrito no artigo 33, § 4º, da Lei de Drogas é inadmissível.”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente o redutor do § 4º e o nega à ré. Portanto, o tráfico privilegiado foi afastado.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “para que cumpra pena privativa de liberdade de 05 (cinco) anos e 10 (dez) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena definitiva imposta a BIANCA é de cinco anos e dez meses. Convertendo para meses: 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Presidente Bernardes-SP, 30 de outubro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 30 de outubro de 2026, convertida para o formato DD/MM/AAAA.\nResposta provisória: 30/10/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 96.81,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. Data da sentença\": \"30/10/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12633,
+  "tokens_saida": 3094,
+  "custo_usd": 0.003125975
+ },
+ "erro": null,
+ "segundos": 18.6
+}

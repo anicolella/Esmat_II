@@ -1,0 +1,41 @@
+{
+ "cd_doc": "AW0000QF70000-165--153806957",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:21:06+00:00",
+ "texto_cortado": false,
+ "caracteres": 28574,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 28.68,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 93.0,
+  "14": "2026-11-27"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: William Rafael Mendes Simeone  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Diante do exposto e pelo que dos autos consta, JULGO PROCEDENTE a ação penal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR o réu William Rafael Mendes Simeone pela prática dos crimes previstos nos artigos 33, caput e 35, caput, ambos da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena William expressamente pelo art. 33, caput. Isso corresponde a condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença registra que houve alegações finais, mas não atribui à defesa pedido de desclassificação para o art. 28 ou de reconhecimento de uso pessoal. A versão do réu sobre consumo próprio, por si só, não equivale a pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “B. Uma porção de maconha, pesando 15,08g; e uma porção de maconha, pesando 13,6g; localizadas na residência em que se encontrava William Rafael”\nParte da sentença: relatório\nRaciocínio: A sentença discrimina as drogas encontradas na residência de William e identifica apenas maconha. As drogas indicadas como apreendidas na outra residência não são atribuídas a ele neste trecho.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Uma porção de maconha, pesando 15,08g; e uma porção de maconha, pesando 13,6g”\nParte da sentença: relatório\nRaciocínio: Somam-se as duas porções de maconha atribuídas a William: 15.08 + 13.6 = 28.68 gramas. A sentença não informa pesos de maconha em laudo definitivo ou de constatação.\nResposta provisória: 28.68\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “B. Uma porção de maconha, pesando 15,08g; e uma porção de maconha, pesando 13,6g; localizadas na residência em que se encontrava William Rafael”\nParte da sentença: relatório\nRaciocínio: A sentença discrimina para William apenas porções de maconha, sem atribuir cocaína ou crack a sua residência. Como essas drogas não estão entre as drogas atribuídas ao réu na pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “parte acondicionada em 724 eppendorfs prontos para repasse, a presença de duas balanças de precisão, diversos sacos plásticos e peneira grande”\nParte da sentença: fundamentação\nRaciocínio: Eppendorfs prontos para repasse indicam droga fracionada ou embalada; balanças, sacos plásticos e peneira são petrechos. A fundamentação também relata investigações e campana anteriores, além de informações que levaram ao pedido de busca, o que indica investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “os acusados WILLIAM e THAIZ já eram alvos das investigações, sendo que JOÃO confessou, juntamente de WILLIAM extrajudicialmente, que eram os proprietários das drogas.”\nParte da sentença: fundamentação\nRaciocínio: O juiz menciona confissão extrajudicial de William sobre a propriedade das drogas, além dos depoimentos policiais. Portanto, a prova da autoria não se resume à palavra dos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “William Rafael Mendes Simeone, Thaiz Fernanda Mendes Simeone e João Vítor Pelegrino, qualificados nos autos, foram denunciados”\nParte da sentença: relatório\nRaciocínio: A sentença identifica comunicação de prisão em flagrante e auto de prisão em flagrante entre os documentos de origem do processo. Isso permite marcar que houve prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Nesta primeira fase, a pena deve ser aumentada em 1/6, tendo em vista os maus antecedentes (fls. 77/81).” / “Em segunda fase, o réu é reincidente”\nParte da sentença: dosimetria\nRaciocínio: Para William, a dosimetria reconhece expressamente maus antecedentes e reincidência.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação e dosimetria\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério de 40 gramas ou seis plantas fêmeas, nem julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O réu WILLIAM respondeu ao processo preso, e agora condenado a pena privativa de liberdade no regime inicial mais rigoroso, o que justifica sua manutenção no cárcere”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que William respondeu preso e determina sua manutenção no cárcere. Portanto, estava preso quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Deixo de proceder à redução prevista no artigo 33, § 4º, da Lei 11.343/06, ante a reincidência do réu.”\nParte da sentença: dosimetria\nRaciocínio: A dosimetria examina expressamente o § 4º e nega a redução por reincidência. Assim, o tráfico privilegiado foi afastado.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Em segunda fase, o réu é reincidente, de modo que majoro sua pena em 1/3, resultando em 07 anos, 09 meses e 10 dias de reclusão” e “Deixo de proceder à redução prevista no artigo 33, § 4º, da Lei 11.343/06”\nParte da sentença: dosimetria\nRaciocínio: A pena do tráfico após a segunda fase é de 7 anos e 9 meses e não sofre redução na terceira fase. Convertendo anos e meses, e desconsiderando os dias conforme a orientação, são 93 meses; a pena total com a associação não é usada porque a pena do tráfico está identificada na dosimetria.\nResposta provisória: 93\n\n14. Data da sentença\nTrecho: “Dois Corregos, 27 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 27 de novembro de 2026.\nResposta provisória: 27/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 28.68,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 93,\n  \"14. 14. Data da sentença\": \"27/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15094,
+  "tokens_saida": 3940,
+  "custo_usd": 0.0038566
+ },
+ "erro": null,
+ "segundos": 25.4
+}

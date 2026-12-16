@@ -1,0 +1,46 @@
+{
+ "cd_doc": "CM00018G80000-50--79906874",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:07:24+00:00",
+ "texto_cortado": false,
+ "caracteres": 7179,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 42.51,
+  "5": 143.76,
+  "6": [
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-12"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: MARCOS RAFAEL DOS SANTOS  \nFrase que abre a fundamentação: “Não há preliminares a serem dirimidas.”  \nFrase que abre o dispositivo: “Ante o exposto e pelo mais que dos autos consta, JULGO IMPROCEDENTE a presente ação penal que a Justiça Pública move contra MARCOS RAFAEL DOS SANTOS, qualificado nos autos, e assim o faço para o fim de ABSOLVÊ-LO do delito descrito na denúncia, com fulcro no artigo 386, VII, do CPP.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a presente ação penal que a Justiça Pública move contra MARCOS RAFAEL DOS SANTOS, qualificado nos autos, e assim o faço para o fim de ABSOLVÊ-LO do delito descrito na denúncia, com fulcro no artigo 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação descrita na denúncia, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em memorial, o Ministério Público requereu a improcedência da ação penal, o que foi seguido pela defesa.”\nParte da sentença: relatório\nRaciocínio: A sentença registra que a defesa acompanhou o pedido de improcedência do Ministério Público, mas não atribui à defesa pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “56 porções contendo um total bruto de 88,04 gramas de cocaína, 53 porções contendo um total bruto de 55,72 gramas de cocaína, na forma de crack, 11 porções contendo um total bruto de 42,51 gramas de maconha(Tetrahidrocanabinol THC) e 01 recipiente contendo um total bruto de 35,89 ml de lança-perfume”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína, crack, maconha e lança-perfume. Cocaína, crack e maconha correspondem às categorias específicas; lança-perfume entra em “Outra”.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “11 porções contendo um total bruto de 42,51 gramas de maconha(Tetrahidrocanabinol THC)”\nParte da sentença: relatório\nRaciocínio: A sentença informa o peso bruto de 42,51 gramas; não apresenta peso líquido do laudo definitivo ou do laudo de constatação.\nResposta provisória: 42.51\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “56 porções contendo um total bruto de 88,04 gramas de cocaína, 53 porções contendo um total bruto de 55,72 gramas de cocaína, na forma de crack”\nParte da sentença: relatório\nRaciocínio: Somando os pesos brutos informados para cocaína e crack, 88,04 + 55,72 = 143,76 gramas. A sentença não informa pesos líquidos dos laudos.\nResposta provisória: 143.76\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Esse rapaz foi prontamente abordado. Seu parceiro adentrou na viela e deparou-se com o réu. Depois, retornaram e pegaram uma sacola contendo drogas. Com o réu havia dinheiro em notas trocadas.” / “quando avistou um rapaz defronte à viela, ponto conhecido de drogas.”\nParte da sentença: fundamentação\nRaciocínio: Os depoimentos transcritos pelo juiz mencionam dinheiro apreendido com o réu e local conhecido como ponto de drogas. Não há, na fundamentação ou dosimetria, menção a porções individualizadas ou petrechos.\nResposta provisória: [\"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “os policiais não foram uníssonos ao apontar quais teriam sido os atos de traficância observados”\nParte da sentença: fundamentação\nRaciocínio: Na análise da autoria, a sentença cita depoimentos policiais, mas não cita confissão, testemunha não policial ou prova técnica/documental de autoria. A testemunha Eduardo é mencionada no relatório, não na análise da autoria feita na fundamentação.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “A materialidade do crime imputado ao acusado na denúncia é comprovada pelo auto de prisão em flagrante (fls. 01/04)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não apresenta dosimetria nem trata de reincidência ou maus antecedentes. A absolvição não permite inferir a situação do réu.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A determinação de expedição de alvará de soltura indica que o réu estava preso antes da decisão sobre sua prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVÊ-LO do delito descrito na denúncia, com fulcro no artigo 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: A sentença absolve o réu, e a pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVÊ-LO do delito descrito na denúncia, com fulcro no artigo 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: Não há pena definitiva pelo tráfico; a pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Paulo, 12 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 12 de novembro de 2026.\nResposta provisória: 12/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 42.51,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 143.76,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"12/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9777,
+  "tokens_saida": 3053,
+  "custo_usd": 0.002748475
+ },
+ "erro": null,
+ "segundos": 21.0
+}

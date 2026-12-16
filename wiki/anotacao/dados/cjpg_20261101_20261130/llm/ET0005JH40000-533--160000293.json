@@ -1,0 +1,42 @@
+{
+ "cd_doc": "ET0005JH40000-533--160000293",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:25:58+00:00",
+ "texto_cortado": false,
+ "caracteres": 6221,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 0.6,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-25"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: Carlos Eduardo Rodrigues  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Posto isto, julgo procedente a presente ação.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Condeno o réu Carlos Eduardo Rodrigues, já qualificado nos autos, como incurso no art. 28, caput, da Lei Federal nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 28, não pelo art. 33. Conforme a orientação, condenação pelo art. 28 diante da imputação de tráfico corresponde à desclassificação.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “a defesa requereu a aplicação das penas previstas nos incisos I, II e III do art. 28 da Lei nº 11.343/06, reconhecendo a posse da substância para uso próprio.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido de aplicação das medidas do art. 28 e registra o reconhecimento de posse para uso próprio. Isso se enquadra no pedido de desclassificação para o art. 28 ou uso próprio, conforme a orientação.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “foram localizados no bolso esquerdo frontal de sua calça 3 eppendorfs contendo pó branco (cocaína)” e “a toxicidade da substância apreendida está comprovada no laudo pericial definitivo nº 313.120/2026”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica a substância apreendida como cocaína. Não há indicação de outra droga atribuída ao réu.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “3 invólucros plásticos do tipo eppendorf contendo cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína, mas não maconha. Como maconha não está entre as drogas da pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “3 invólucros plásticos do tipo eppendorf contendo cocaína, apresentando massa bruta de 10,3 gramas e massa líquida de 0,6 gramas.”\nParte da sentença: relatório\nRaciocínio: A sentença informa 0,6 gramas de massa líquida de cocaína. Aplica-se a massa líquida, conforme a ordem de preferência indicada.\nResposta provisória: 0.6\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “local conhecido pelo intenso tráfico de drogas” e “localizando-se no bolso de Carlos Eduardo Rodrigues 3 eppendorfs contendo substância análoga à cocaína”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona que o local era conhecido pelo intenso tráfico e descreve três eppendorfs individualizados. Esses trechos correspondem a local conhecido de venda e droga fracionada ou embalada.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Na fase policial, o réu Carlos Eduardo Rodrigues declarou que a droga apreendida pelos guardas municipais era de sua propriedade e destinava-se ao consumo próprio (fl. 1).”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz menciona declaração do próprio réu na fase policial, reconhecendo a propriedade da droga. A confissão, inclusive qualificada como destinada ao consumo próprio, impede considerar a prova resumida aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “abordado e submetido a revista pessoal, foram localizados no bolso esquerdo frontal de sua calça 3 eppendorfs”\nParte da sentença: fundamentação\nRaciocínio: A sentença relata abordagem e apreensão, mas não afirma que o réu foi preso em flagrante, autuado ou conduzido preso. A abordagem, por si só, não permite presumir prisão em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “É possível, na segunda fase da dosimetria da pena, a compensação da atenuante da confissão espontânea com a agravante da reincidência” e “constata-se que Carlos Eduardo Rodrigues possui envolvimento criminal anterior (Processo nº 0000298-86.2016.8.26.0533, com trânsito em julgado para a defesa em 28/08/2019 e extinção da pena transitada em julgado em 24/06/2022 fl. 22)”\nParte da sentença: dosimetria\nRaciocínio: Na dosimetria, a sentença trata da agravante da reincidência e associa ao réu condenação anterior com trânsito em julgado. Isso permite marcar o reconhecimento de reincidência.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Aliás, ao fixar o Tema nº 506, o Supremo Tribunal Federal, ao reconhecer o caráter administrativo apenas do porte de maconha (Cannabis sativa), por via reflexa, manteve a natureza penal do porte dos demais entorpecentes, como a cocaína aqui apreendida.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o Tema nº 506 do STF.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa que o réu estava preso, que respondeu em liberdade ou que houve decisão sobre sua situação prisional. Assim, não há base para afirmar uma das situações descritas na orientação.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Condeno o réu Carlos Eduardo Rodrigues, já qualificado nos autos, como incurso no art. 28, caput, da Lei Federal nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O desfecho é desclassificação para o art. 28, não condenação por tráfico. A pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Condeno o réu Carlos Eduardo Rodrigues, já qualificado nos autos, como incurso no art. 28, caput, da Lei Federal nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena pelo art. 28, não por tráfico. Como não houve condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Santa Bárbara D'Oeste, 25 de novembro de 2026”\nParte da sentença: dispositivo\nRaciocínio: No fecho da sentença consta a data de 25 de novembro de 2026, que deve ser apresentada no formato DD/MM/AAAA.\nResposta provisória: 25/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 0.6,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"25/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9528,
+  "tokens_saida": 3442,
+  "custo_usd": 0.0029118499999999997
+ },
+ "erro": null,
+ "segundos": 24.1
+}

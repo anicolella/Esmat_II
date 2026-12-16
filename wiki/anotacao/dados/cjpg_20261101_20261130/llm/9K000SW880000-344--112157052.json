@@ -1,0 +1,43 @@
+{
+ "cd_doc": "9K000SW880000-344--112157052",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:39:20+00:00",
+ "texto_cortado": false,
+ "caracteres": 19333,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha"
+  ],
+  "4": 47.29,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Sim",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-06"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: CAIO VINICIUS SCIOLI  \nFrase que abre a fundamentação: “A acusação é parcialmente procedente.”  \nFrase que abre o dispositivo: “Ante o exposto e por tudo o mais que dos autos consta, JULGO PARCIALMENTE PROCEDENTE a presente ação penal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER o réu CAIO VINICIUS SCIOLI, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação do art. 33. Conforme o critério, isso corresponde à absolvição, ainda que haja condenação por outro crime.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “No mérito, quanto ao delito de tráfico, requereu a absolvição por insuficiência probatória (artigo 386, incisos V e VII, do CPP) e, subsidiariamente, a desclassificação da conduta para o porte para uso pessoal previsto no artigo 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à Defesa pedido subsidiário de desclassificação para o art. 28, expressamente identificado como porte para uso pessoal.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “o laudo de exame químico-toxicológico definitivo nº 63.299/2025 (fls. 282/284), que confirmou a presença da substância tetrahidrocannabinol (THC) na porção vegetal apreendida (massa líquida de 47,29g).”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo confirma THC na porção vegetal, identificada na sentença como maconha. Não há indicação de cocaína, crack ou outra droga.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “confirmou a presença da substância tetrahidrocannabinol (THC) na porção vegetal apreendida (massa líquida de 47,29g).”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a massa líquida no laudo definitivo, que prevalece segundo a orientação da pergunta. O peso é 47,29 gramas.\nResposta provisória: 47.29\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “confirmou a presença da substância tetrahidrocannabinol (THC) na porção vegetal apreendida (massa líquida de 47,29g).”\nParte da sentença: fundamentação\nRaciocínio: Como a pergunta 3 não identifica cocaína nem crack entre as drogas apreendidas, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram encontradas duas porções maiores e algumas porções menores da droga, além de pacotes de ziplock.”; “foram localizadas diversas embalagens ziplock vazias, 6 balanças de precisão”; “Realizou diligências preliminares, inclusive em redes sociais, e coletou informações com usuários e comerciantes locais.”\nParte da sentença: fundamentação\nRaciocínio: As porções menores configuram droga fracionada; as embalagens e balanças são petrechos. A sentença também relata diligências e informações anteriores à busca, mas não menciona dinheiro apreendido nem local conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “JULGO PARCIALMENTE PROCEDENTE a presente ação penal para: (i) CONDENAR o réu CAIO VINICIUS SCIOLI”; “(ii) ABSOLVER o réu CAIO VINICIUS SCIOLI [...] da imputação da prática do crime previsto no artigo 33, caput”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando o desfecho do tráfico é condenação ou desclassificação para o art. 28. Como o réu foi absolvido da imputação do art. 33, não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Preso em flagrante delito (fls. 6/7), foi-lhe concedida liberdade provisória com imposição de medidas cautelares na audiência de custódia (fls. 49/51).”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “verifico que o réu é portador de maus antecedentes (autos nº 1509527-10.2018.8.26.0344 – contravenção penal transitada em julgado em 1/12/2021 – fls. 33/34)”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente maus antecedentes na dosimetria do crime pelo qual condenou o réu.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Embora o volume exceda ligeiramente o parâmetro quantitativo de 40 gramas fixado no julgamento do Recurso Extraordinário nº 635.659/SP (Tema 506 do STF)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente tanto o RE 635.659 quanto o Tema 506 e o critério de 40 gramas.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O sentenciado respondeu ao processo em liberdade e assim poderá recorrer desta sentença”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que o réu respondeu ao processo em liberdade e poderá recorrer nessa condição; isso indica que não estava preso por este processo.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o réu CAIO VINICIUS SCIOLI, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico. Como houve absolvição da imputação do art. 33, não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o réu CAIO VINICIUS SCIOLI, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. O réu foi absolvido do art. 33 e não recebeu pena por esse crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Marília, 6 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de sentença proferida em audiência; aplica-se a data constante no fecho da sentença.\nResposta provisória: 06/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 47.29,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"06/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12955,
+  "tokens_saida": 3198,
+  "custo_usd": 0.003218225
+ },
+ "erro": null,
+ "segundos": 22.9
+}

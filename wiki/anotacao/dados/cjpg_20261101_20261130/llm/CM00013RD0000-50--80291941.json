@@ -1,0 +1,46 @@
+{
+ "cd_doc": "CM00013RD0000-50--80291941",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:24:17+00:00",
+ "texto_cortado": false,
+ "caracteres": 19326,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 227.26,
+  "5": 225.08,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {
+  "14": "data inválida: Não informado"
+ },
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: BRUNO PEREIRA DA SILVA BARROSO  \nFrase que abre a fundamentação: “Fundamento e DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal e ABSOLVO os acusados BRUNO PEREIRA DA SILVA BARROSO e WELLINGTON DIAS SANTOS da imputação que lhes foi dirigida, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVO os acusados BRUNO PEREIRA DA SILVA BARROSO e WELLINGTON DIAS SANTOS da imputação que lhes foi dirigida, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O primeiro réu nomeado no dispositivo é Bruno, e a sentença o absolve da imputação. A orientação classifica como absolvição a absolvição da imputação do art. 33 com fundamento no art. 386 do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa de Bruno Pereira da Silva Barroso postulou a absolvição com fundamento no artigo 386, inciso VII, do Código de Processo Penal, alegando contradições insanáveis entre os relatos policiais e ausência de prova segura da autoria”\nParte da sentença: relatório\nRaciocínio: A defesa de Bruno pediu absolvição e, subsidiariamente, benefícios na pena, mas não há pedido de desclassificação para o art. 28. A alegação de desclassificação feita pela defesa de Wellington também não consta.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “313 porções de cocaína, com massa líquida de 197,76 gramas, 241 eppendorfs de crack, com massa líquida de 27,32 gramas, e 290 porções de maconha, com massa líquida de 227,26 gramas”; “ratificou a presença de cocaína nos itens 1 e 3 e de tetrahidrocanabinol no item 2 do material apreendido”\nParte da sentença: relatório e fundamentação\nRaciocínio: A análise toxicológica identifica cocaína nos itens 1 e 3 e THC no item 2, correspondente à maconha indicada na apreensão. Como a orientação dá prevalência ao laudo sobre a denúncia, não marco crack como droga distinta.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “290 porções de maconha, com massa líquida de 227,26 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa 227,26 gramas de maconha, sem apresentar outro peso líquido para essa droga nos trechos citados.\nResposta provisória: 227.26\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “313 porções de cocaína, com massa líquida de 197,76 gramas, 241 eppendorfs de crack, com massa líquida de 27,32 gramas”\nParte da sentença: relatório\nRaciocínio: Somo as massas informadas para cocaína e crack: 197,76 + 27,32 = 225,08 gramas.\nResposta provisória: 225.08\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A quantidade e a variedade das substâncias, o acondicionamento individualizado em eppendorfs e invólucros plásticos e a existência de numerário no mesmo invólucro são compatíveis com a destinação mercantil”; “em local conhecido pela prática de tráfico de entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas acondicionadas individualmente, numerário apreendido e local conhecido pela prática de tráfico. Não há menção a balança ou a investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Impõe-se, desse modo, o reconhecimento da insuficiência probatória quanto à autoria imputada a Bruno, com a consequente absolvição.”\nParte da sentença: fundamentação\nRaciocínio: Não se aplica porque o desfecho da pergunta 1 é absolvição, e não condenação por tráfico nem desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “A materialidade do delito está demonstrada pelo auto de prisão em flagrante”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente auto de prisão em flagrante e também relata a prisão de Bruno após a abordagem.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não apresenta dosimetria nem afirma reincidência, maus antecedentes ou primariedade. Na ausência de informação expressa, a resposta é “Não informado”.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Proferida sentença absolutória, cessam as medidas cautelares eventualmente fixadas.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo não informa se Bruno estava preso ou respondia em liberdade antes da sentença. A referência genérica a medidas cautelares não esclarece essa situação.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVO os acusados BRUNO PEREIRA DA SILVA BARROSO e WELLINGTON DIAS SANTOS da imputação que lhes foi dirigida”\nParte da sentença: dispositivo\nRaciocínio: Não se aplica porque o desfecho da pergunta 1 é absolvição, e não condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVO os acusados BRUNO PEREIRA DA SILVA BARROSO e WELLINGTON DIAS SANTOS da imputação que lhes foi dirigida”\nParte da sentença: dispositivo\nRaciocínio: Não se aplica porque o desfecho da pergunta 1 é absolvição por tráfico, sem pena privativa de liberdade pelo delito.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Paulo, data ao lado.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta. A sentença relata a audiência de instrução, debates e julgamento, mas não diz que foi proferida naquela audiência.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 227.26,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 225.08,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"Não informado\"\n}",
+ "uso": {
+  "tokens_entrada": 12305,
+  "tokens_saida": 4733,
+  "custo_usd": 0.003904475
+ },
+ "erro": null,
+ "segundos": 32.2
+}

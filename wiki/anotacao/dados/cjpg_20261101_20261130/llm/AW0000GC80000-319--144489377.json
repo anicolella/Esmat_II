@@ -1,0 +1,39 @@
+{
+ "cd_doc": "AW0000GC80000-319--144489377",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:47:39+00:00",
+ "texto_cortado": false,
+ "caracteres": 34363,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 49600.0,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não informado",
+  "12": "Afastado",
+  "13": 68.0,
+  "14": "2026-11-19"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: VITOR CESAR CHINALLI  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão veiculada na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR o réu VITOR CESAR CHINALLI, já qualificado, como incurso no artigo 33, caput, c.c. artigo 40, inciso V, ambos da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei de Drogas.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa de Tuane requereu a absolvição da acusada e a de Vítor apontou preliminares e pugnou pelo reconhecimento da causa de dimi”\nParte da sentença: relatório\nRaciocínio: O trecho registra pedidos da defesa de Vítor, mas não menciona desclassificação para o art. 28, uso próprio ou consumo pessoal. A sentença também não responde a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Na busca, foram localizados, no porta-malas do VW/Nivus, dois sacos plásticos contendo 86 tabletes de maconha.”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica a droga apreendida como maconha; não menciona cocaína, crack ou outra droga.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “o laudo definitivo (fls. 185/188), que atestou tratar-se de 49,6 kg de Cannabis sativa L.”\nParte da sentença: fundamentação\nRaciocínio: O peso informado no laudo definitivo é 49,6 kg de maconha. Convertido para gramas, corresponde a 49600.\nResposta provisória: 49600\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “o laudo definitivo (fls. 185/188), que atestou tratar-se de 49,6 kg de Cannabis sativa L.”\nParte da sentença: fundamentação\nRaciocínio: A única droga indicada na pergunta 3 é maconha; como não há cocaína nem crack entre as drogas apreendidas, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Na busca, foram localizados, no porta-malas do VW/Nivus, dois sacos plásticos contendo 86 tabletes de maconha.”\nParte da sentença: fundamentação\nRaciocínio: Os 86 tabletes indicam droga fracionada ou embalada. Embora haja menção a dinheiro portado pelo réu no depoimento policial, a sentença não diz que esse dinheiro foi apreendido.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Além disso, VITOR confessou em juízo que transportava a maconha para fins de tráfico”; “o relatório da Polícia Federal (fls. 632/654), que reproduz as mensagens extraídas de seu celular”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita confissão judicial e mensagens extraídas do celular do réu como provas de autoria independentes dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “A prisão em flagrante de VITOR CÉSAR CHINALLI homologou-se e converteu-se em preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que a prisão em flagrante do réu foi homologada.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “verifico que o réu não possui antecedentes”\nParte da sentença: dosimetria\nRaciocínio: O juiz afirma expressamente que o réu não possui antecedentes e não reconhece reincidência.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “A prisão em flagrante de VITOR CÉSAR CHINALLI homologou-se e converteu-se em preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença registra que a prisão em flagrante foi convertida em preventiva e não menciona soltura posterior; esse é o sinal de prisão informado no processo.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Não incide a minorante do artigo 33, § 4º, da Lei nº 11.343/06”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a minorante do § 4º e nega sua aplicação.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Assim, a pena torna-se definitiva em 5 anos, 8 meses e 1 dia de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 5 anos e 8 meses; convertendo anos e meses em meses e desconsiderando os dias, são 68 meses.\nResposta provisória: 68\n\n14. Data da sentença\nTrecho: “Lençóis Paulista, 19 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 19 de novembro de 2026; no formato solicitado, DD/MM/AAAA.\nResposta provisória: 19/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 49600,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 68,\n  \"14. 14. Data da sentença\": \"19/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 16444,
+  "tokens_saida": 3774,
+  "custo_usd": 0.00394235
+ },
+ "erro": null,
+ "segundos": 23.4
+}

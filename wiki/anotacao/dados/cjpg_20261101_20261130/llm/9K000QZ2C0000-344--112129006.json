@@ -1,0 +1,43 @@
+{
+ "cd_doc": "9K000QZ2C0000-344--112129006",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:39:16+00:00",
+ "texto_cortado": false,
+ "caracteres": 39110,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 22.55,
+  "5": 2.27,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não",
+  "12": "Afastado",
+  "13": 81.0,
+  "14": "2026-11-06"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: PAULO BRUNO GONÇALVES  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PROCEDENTE a ação penal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR o réu PAULO BRUNO GONÇALVES, qualificado nos autos, como incurso no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput. Conforme o critério, isso corresponde a condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “pugnou pela absolvição quanto ao tráfico e à associação por insuficiência probatória ou a desclassificação do tráfico para a conduta do art. 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa de Paulo Bruno o pedido de desclassificação para o art. 28. A orientação considera suficiente o pedido feito nos memoriais.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “foram encontradas, no rack da sala, 1 (uma) porção de maconha (19,95g) e 1 (uma) porção de cocaína (2,27g), bem como, dentro de uma motocicleta na garagem, outra porção de maconha (2,60g)”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica maconha e cocaína entre as drogas apreendidas com Paulo Bruno. Não menciona crack ou outra droga para ele.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “1 (uma) porção de maconha (19,95g) [...] outra porção de maconha (2,60g)”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa duas porções de maconha atribuídas ao réu. Somadas, totalizam 22.55 gramas.\nResposta provisória: 22.55\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “1 (uma) porção de cocaína (2,27g)”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 2.27 gramas de cocaína e não menciona crack. Assim, a soma é 2.27 gramas.\nResposta provisória: 2.27\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram encontradas [...] 1 (uma) porção de maconha (19,95g) e 1 (uma) porção de cocaína (2,27g) [...] outra porção de maconha (2,60g)”; “no celular de Paulo Bruno foram extraídas imagens de balança digital”; “liderança na gestão das biqueiras”; “As investigações técnicas, desenvolvidas ao longo de meses e chanceladas por sucessivos períodos de monitoramento telefônico e telemático”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas em porções, imagens de balança digital, gestão de biqueiras e investigação prévia com monitoramento. Não menciona dinheiro apreendido.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “no celular de Paulo Bruno foram extraídas imagens de balança digital e blocos de entorpecentes, além de áudios expressos ajustando a contabilidade de ‘loja’ de drogas”; “trechos de diálogos captados por meio das interceptações”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita prova documental e técnica — conteúdo extraído do celular e diálogos interceptados — além dos depoimentos policiais. Pelo critério, a autoria não se resume a depoimentos de policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença descreve o cumprimento de mandados de busca e apreensão, mas não afirma que Paulo Bruno foi preso em flagrante, autuado ou conduzido preso. Sem essa informação expressa, a resposta é não informado.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “constato que o réu ostenta maus antecedentes decorrentes de anterior condenação definitiva”; “incide a circunstância agravante da reincidência”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente maus antecedentes e reincidência para Paulo Bruno. Qualquer um desses reconhecimentos satisfaz o critério.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Concedo aos sentenciados o direito de recorrer em liberdade em relação a este processo, porquanto assim permaneceram durante todo o deslinde processual”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que o réu permaneceu em liberdade durante o processo e concede o direito de recorrer em liberdade. Conforme o critério, isso indica que não estava preso.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Inaplicável a causa de diminuição de pena prevista no art. 33, § 4º, da Lei nº 11.343/2006, ante a reincidência, os maus antecedentes e o inequívoco envolvimento com a associação delitiva permanente e estruturada.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina a causa de diminuição do § 4º e expressamente afasta sua aplicação.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Torna-se a pena do tráfico definitiva em 6 (seis) anos, 9 (nove) meses e 20 (vinte) dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva do tráfico é de 6 anos e 9 meses, antes da soma com a pena do art. 35. Convertendo anos e meses, são 81 meses; os dias são desconsiderados.\nResposta provisória: 81\n\n14. Data da sentença\nTrecho: “Marília, 6 de novembro de 2026”\nParte da sentença: dispositivo\nRaciocínio: O fecho da sentença informa a data de 6 de novembro de 2026. No formato solicitado, corresponde a DD/MM/AAAA.\nResposta provisória: 06/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": 22.55,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 2.27,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 81,\n  \"14. Data da sentença\": \"06/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 18699,
+  "tokens_saida": 3321,
+  "custo_usd": 0.003997725
+ },
+ "erro": null,
+ "segundos": 24.0
+}

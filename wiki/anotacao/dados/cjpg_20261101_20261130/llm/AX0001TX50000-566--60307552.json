@@ -1,0 +1,47 @@
+{
+ "cd_doc": "AX0001TX50000-566--60307552",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:21:26+00:00",
+ "texto_cortado": false,
+ "caracteres": 13664,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": null,
+  "5": 676.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-27"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: PEDRO HENRIQUE FELICIANO WALDEMAR  \nFrase que abre a fundamentação: “Atribui-se ao acusado Pedro Henrique Feliciano Waldemar ter em depósito e guardar, para entrega a consumo de terceiros, sem autorização legal, 283 g de cocaína em 725 pedras de crack, 393 g de cocaína em 420 microtubos e 78 g de THC (\"ice\") em 25 tubos, no quarto que ocupava na casa da irmã, Pamela Aparecida Feliciano Waldemar, nesta cidade.”  \nFrase que abre o dispositivo: “JULGO IMPROCEDENTE A AÇÃO PENAL e absolvo o(a)(s) acusado(a)(s), com fulcro no art. 386, V do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE A AÇÃO PENAL e absolvo o(a)(s) acusado(a)(s), com fulcro no art. 386, V do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação, com fundamento no art. 386 do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa que houve debates, mas não atribui à defesa pedido de desclassificação para o art. 28 ou para uso pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Os laudos químico-toxicológicos deram resultado positivo para cocaína e para tetrahidrocanabinol (THC).” Também: “725 pedras de crack, 420 pinos de cocaína e 25 tubos de ice”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica cocaína e crack, além de ice, que se enquadra na opção “Outra” conforme a orientação.\nResposta provisória: [\"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “283 g de cocaína em 725 pedras de crack, 393 g de cocaína em 420 microtubos e 78 g de THC (\"ice\") em 25 tubos”\nParte da sentença: fundamentação\nRaciocínio: A sentença não inclui maconha entre as drogas apreendidas; como a pergunta 4 só se aplica se houver maconha na pergunta 3, não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “283 g de cocaína em 725 pedras de crack, 393 g de cocaína em 420 microtubos”\nParte da sentença: fundamentação\nRaciocínio: Somo os pesos informados de cocaína e crack: 283 + 393 = 676 gramas.\nResposta provisória: 676\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Policiais militares foram ao imóvel após denúncia anônima de violência doméstica e de arma de fogo e, com autorização da moradora, encontraram no quarto as drogas, R$ 1.565,00 em notas fracionadas, uma máquina de cartões, embalagens plásticas para fracionamento e anotações de contabilidade do tráfico”. Também: “No quarto de Pedro, os policiais encontraram duas caixas de sapato contendo drogas, dinheiro, uma máquina de cartão e anotações relacionadas ao tráfico.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas em porções individualizadas, dinheiro apreendido, petrechos e anotações, além de denúncia anônima anterior à busca. Não menciona local conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A afirmação dos policiais de que Pamela, irmã do acusado, disse que o quarto era ocupado pelo acusado, constitui indício, mas não pode fundamentar a condenação nem a certeza sobre a autoria, pois Pâmela não foi ouvida durante a instrução criminal, sob contraditório. Não foi sequer arrolada.”\nParte da sentença: fundamentação\nRaciocínio: O juiz não cita confissão, testemunha não policial ou prova técnica/documental independente que atribua a droga ao réu; considera insuficientes os relatos policiais e os indícios documentais mencionados.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença registra que o réu estava preso, mas não informa prisão em flagrante, auto de prisão em flagrante ou prisão no momento da apreensão.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Por fim, a condenação anterior do acusado, por tráfico, não é fundamento objetivamente válido para afirmar a prática de outro delito.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona condenação anterior, mas não a qualifica como reincidência ou maus antecedentes, nem há dosimetria que reconheça essas circunstâncias.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso” e “custodiado(a) na Penitenciária de Araraquara-SP”. Também: “Expeça-se alvará de soltura.”\nParte da sentença: relatório\nRaciocínio: A sentença identifica o réu como preso e registra sua custódia; a ordem de expedição de alvará confirma que estava preso antes da decisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO IMPROCEDENTE A AÇÃO PENAL e absolvo o(a)(s) acusado(a)(s), com fulcro no art. 386, V do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho foi absolvição, esta pergunta, aplicável apenas em caso de condenação por tráfico, não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO IMPROCEDENTE A AÇÃO PENAL e absolvo o(a)(s) acusado(a)(s), com fulcro no art. 386, V do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico nem fixação de pena; pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 27 de novembro de 2026” e “Publicada em audiência.”\nParte da sentença: relatório\nRaciocínio: Como a sentença foi proferida em audiência, uso a data da audiência.\nResposta provisória: 27/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 676,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"27/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11321,
+  "tokens_saida": 4157,
+  "custo_usd": 0.003493475
+ },
+ "erro": null,
+ "segundos": 26.4
+}

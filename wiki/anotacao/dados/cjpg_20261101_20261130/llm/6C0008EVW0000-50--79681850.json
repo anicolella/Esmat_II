@@ -1,0 +1,42 @@
+{
+ "cd_doc": "6C0008EVW0000-50--79681850",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:36:35+00:00",
+ "texto_cortado": false,
+ "caracteres": 24725,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Crack"
+  ],
+  "4": 1.6,
+  "5": 0.45,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: GUILHERME DE OLIVEIRA LIMA  \nFrase que abre a fundamentação: “Fundamento e Decido.”  \nFrase que abre o dispositivo: “Diante do exposto e por tudo mais que dos autos consta, julgo procedente a ação penal para condenar Guilherme de Oliveira Lima, qualificado nos autos, à pena de cinco (05) anos e dez (10) meses de reclusão, em regime inicial fechado, e pagamento de 583 (quinhentos e oitenta e três) dias-multa, no valor unitário mínimo, por incursão no art. 33, \"caput”, da Lei nº 11.343/2006.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo procedente a ação penal para condenar Guilherme de Oliveira Lima [...] por incursão no art. 33, \"caput”, da Lei nº 11.343/2006.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em caso de entendimento diverso, por apego aos princípios da oportunidade e da mais ampla defesa, requer-se, subsidiariamente: a) desclassificação para o delito tipificado pelo artigo 28 da Lei 11343-06, com a aplicação de advertência”\nParte da sentença: relatório\nRaciocínio: A defesa pede expressamente, de forma subsidiária, a desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Em poder do réu foram localizadas duas pedras de \"crack\" e R$ 12,00 em dinheiro. Na lata de lixo encontrou uma sacola preta com oito invólucros de \"skunk\"”\nParte da sentença: fundamentação\nRaciocínio: Skunk se enquadra como maconha, e a sentença também identifica crack. A denúncia descreve a cocaína na forma sólida petrificada, além de o laudo ser referido como confirmando as substâncias apreendidas.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “A quantidade de entorpecente é muito pequena (1.6 g de maconha – diferente do que consta na denúncia - e 0.45g cocaína, na forma de crack – laudo de fls. 99/101)”\nParte da sentença: relatório\nRaciocínio: O trecho atribui o peso de 1.6 g de maconha ao laudo definitivo, que prevalece sobre o peso indicado na denúncia.\nResposta provisória: 1.6\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “A quantidade de entorpecente é muito pequena (1.6 g de maconha – diferente do que consta na denúncia - e 0.45g cocaína, na forma de crack – laudo de fls. 99/101)”\nParte da sentença: relatório\nRaciocínio: O trecho atribui ao laudo definitivo 0.45 g de cocaína na forma de crack; como são a mesma substância apreendida nessa forma, não se conta duas vezes.\nResposta provisória: 0.45\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Na lata de lixo encontrou uma sacola preta com oito invólucros de \"skunk\"”; “Em poder do réu foram localizadas duas pedras de \"crack\" e R$ 12,00 em dinheiro”; “realizou operação denominada \"CAU\" visando o combate a pequenos traficantes”; “permaneceu em campana, numa viatura descacterizada, a cerca de 15 metros, por cerca de 30 minutos”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação relata drogas em porções individualizadas, dinheiro apreendido e operação/campana anterior à abordagem. Não há menção nessa parte a local conhecido de venda nem a petrechos de comércio.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Gravou algumas imagens pelo celular, mas elas ficaram ruins, razão pela qual não as apresentou.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa que as imagens não foram apresentadas e não cita confissão do réu nem testemunha não policial como prova de autoria. Assim, a prova de autoria considerada se resume aos depoimentos policiais.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “o fato de os depoentes serem os policiais civis que prenderam o réu em flagrante”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que os policiais prenderam o réu em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Na segunda-fase, considerando a reincidência criminal”; “inaplicável a causa de diminuição de pena prevista no § 4º, do art. 33, da Lei nº 11.343/06, em razão da reincidência criminal do réu.”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece a reincidência criminal e a utiliza na dosimetria e para afastar o redutor.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Vedado ao réu o apelo em liberdade”; “Recomende-se o réu na prisão em que se encontrar.”\nParte da sentença: dispositivo\nRaciocínio: A ordem de recomendação na prisão e a vedação ao recurso em liberdade indicam que o réu estava preso quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “inaplicável a causa de diminuição de pena prevista no § 4º, do art. 33, da Lei nº 11.343/06, em razão da reincidência criminal do réu.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e a afasta por reincidência.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “resultando a reprimenda em fixando-a em cinco (05) anos e dez (10) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de cinco anos e dez meses; convertendo para meses, 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Aos 3 de novembro de 2026, às 16h30min”; “Publicada em audiência.”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; aplica-se a data da audiência, conforme a orientação.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": 1.6,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 0.45,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14341,
+  "tokens_saida": 4237,
+  "custo_usd": 0.003910975
+ },
+ "erro": null,
+ "segundos": 26.4
+}

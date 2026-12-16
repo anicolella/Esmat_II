@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CM00013F50000-50--80039045",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:06:17+00:00",
+ "texto_cortado": false,
+ "caracteres": 6418,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 2300.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-23"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: CRISTINA HURTADO GUTIERREZ  \nFrase que abre a fundamentação: “Fundamento e DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, e o mais que dos autos consta, JULGO IMPROCEDENTE a ação penal e ABSOLVO os réus CRISTINA HURTADO GUTIERREZ, nascida em 13/03/1981, e ANDREZ DANIEL ESPINOZA GARCIA, nascido em 26/02/1993, de toda a acusação formulada, com fundamento no artigo 386, inciso VII do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a ação penal e ABSOLVO os réus CRISTINA HURTADO GUTIERREZ [...] de toda a acusação formulada, com fundamento no artigo 386, inciso VII do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve Cristina de toda a acusação, inclusive da imputação de tráfico.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A acusação bateu-se pela improcedência da ação penal por falta de provas, com o que concordou a douta defesa.”\nParte da sentença: relatório\nRaciocínio: A sentença registra concordância da defesa com o pedido de improcedência por falta de provas, sem mencionar pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “vinte pacotes contendo dois mil e trezentos gramas (2.300g) de cocaína”\nParte da sentença: relatório\nRaciocínio: A droga expressamente mencionada para o transporte atribuído aos réus é cocaína.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “vinte pacotes contendo dois mil e trezentos gramas (2.300g) de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença menciona cocaína, mas não maconha; pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “vinte pacotes contendo dois mil e trezentos gramas (2.300g) de cocaína”\nParte da sentença: relatório\nRaciocínio: A quantidade informada é 2.300 g de cocaína, que corresponde a 2300 gramas; não há crack mencionado.\nResposta provisória: 2300\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A ré desembarcou do coletivo nervosa, foi ao bagageiro buscar uma sacola xadrez. Realizada a abordagem, sentiram forte odor químico. Na sacola foi encontrada a cocaína. Eram dez bolsas inseridas dentro da sacola.” / “A prisão foi realizada com base em informações anônimas obtidas pela polícia judiciária.”\nParte da sentença: fundamentação\nRaciocínio: O relato menciona a cocaína dividida em dez bolsas e informação anônima anterior à abordagem. Não marco dinheiro apreendido porque essa informação aparece apenas no dispositivo, fora das partes consideradas para esta pergunta.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A ré CRISTINA confessou a prática do crime de tráfico de drogas na Delegacia de Polícia. Disse que teve um relacionamento com ANDREZ e ele a convenceu a praticar o delito. Recebeu a droga em Corumbá/MS e a trouxe até São Paulo/SP.”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita a confissão da própria ré na delegacia, que é prova independente da palavra policial segundo o critério da pergunta.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante” / “Expeçam-se alvarás de soltura clausulados.”\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença identifica comunicação de prisão em flagrante e determina a expedição de alvarás de soltura.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não apresenta dosimetria nem afirma reincidência, maus antecedentes, primariedade ou bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeçam-se alvarás de soltura clausulados.”\nParte da sentença: dispositivo\nRaciocínio: A determinação de expedição de alvarás de soltura indica que Cristina estava presa quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO IMPROCEDENTE a ação penal e ABSOLVO os réus CRISTINA HURTADO GUTIERREZ [...] de toda a acusação formulada”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não foi condenação por tráfico, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO IMPROCEDENTE a ação penal e ABSOLVO os réus CRISTINA HURTADO GUTIERREZ [...] de toda a acusação formulada”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico nem pena privativa de liberdade por esse crime; pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Paulo, 23 de novembro de 2026”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença, conforme a orientação, é 23/11/2026.\nResposta provisória: 23/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 2300,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"23/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9432,
+  "tokens_saida": 3683,
+  "custo_usd": 0.00302035
+ },
+ "erro": null,
+ "segundos": 27.6
+}

@@ -1,0 +1,44 @@
+{
+ "cd_doc": "CN00004OE0000-152--135314889",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:09:54+00:00",
+ "texto_cortado": false,
+ "caracteres": 30473,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 200.0,
+  "5": 525.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MAYARA VITÓRIA DO ESPÍRITO SANTO GODOY  \nFrase que abre a fundamentação: “Fundamento e passo a decidir.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE o pedido inicial para CONDENAR:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “MAYARA VITÓRIA DO ESPÍRITO SANTO GODOY, por incursa nas penas do art. 133, § 3º, inciso II, do Código Penal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Mayara pelo abandono de incapaz, mas não pelo art. 33. Como ela não foi condenada por tráfico, desclassificada para o art. 28 ou absolvida da imputação de tráfico, o desfecho é outro.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “nos debates, a i. Promotoria ratificou pedido condenatório, com base nas provas colhidas em Juízo, ao passo em que as i. Defesas formularam pedidos de absolvição, por falta de provas, em suma.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, mas não atribui à defesa pedido de desclassificação para o art. 28 nem menção a uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “380 porções de cocaína em forma de pedras (145 g), 510 porções de cocaína em forma de pó (380 g), 230 porções de cannabis sativa L (200 g) e, ainda, 130 porções de derivado de cannabis sativa L (\"ice\" - 88 g)”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cannabis, cocaína em pó e em pedras — esta última também descrita na fundamentação como crack —, além de ice, que é derivado de cannabis e se classifica como outra droga. Como a apreensão não é separada por réu, considera-se a apreensão total.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “230 porções de cannabis sativa L (200 g) e, ainda, 130 porções de derivado de cannabis sativa L (\"ice\" - 88 g)”\nParte da sentença: relatório\nRaciocínio: A sentença informa 200 g de cannabis sativa e 88 g de ice, mas a orientação exclui extratos de maconha do cálculo. Portanto, conta-se somente o peso da cannabis informado como tal.\nResposta provisória: 200\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “380 porções de cocaína em forma de pedras (145 g), 510 porções de cocaína em forma de pó (380 g)”\nParte da sentença: relatório\nRaciocínio: A sentença informa 145 g de cocaína em pedras e 380 g de cocaína em pó; somadas as formas abrangidas pela pergunta, o total é 525 g.\nResposta provisória: 525\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “as condições de acomodamento das drogas (divididas em porções, com embalagens idênticas entre si)” e “pela posse de máquina de cartão e por caderno de registros financeiros atestado pela perícia como contabilidade de narcotráfico”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas divididas em porções, indicativas de fracionamento, e máquina de cartão e caderno de registros financeiros, enquadrados como petrechos ou anotações. Também relata que Diego levaria drogas a uma “biqueira” em São Marcos, descrita como ponto de entrega.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 para a ré selecionada é “Outro”, e não condenação por tráfico nem desclassificação para o art. 28, que são as condições de aplicação desta pergunta.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Prisão de DIEGO foi convertida em preventiva e foi concedida liberdade provisória à MAYARA”\nParte da sentença: relatório\nRaciocínio: A sentença menciona prisão preventiva de Diego e liberdade provisória de Mayara, mas não afirma que Mayara foi presa em flagrante nem que sua liberdade provisória decorreu de audiência de custódia após flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Não incidem agravantes, sem condenação dos réus pelos demais feitos em que processados.”\nParte da sentença: dosimetria\nRaciocínio: A sentença não reconhece reincidência ou maus antecedentes em relação a Mayara; a referência à ausência de condenações em outros feitos não equivale, por si só, a uma declaração de primariedade ou bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “A condenada Mayara poderá recorrer em liberdade”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que Mayara poderá recorrer em liberdade. Além disso, registra que lhe foi concedida liberdade provisória.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 para Mayara é “Outro”, e não condenação por tráfico, condição para a aplicação desta pergunta.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: Mayara não foi condenada pelo art. 33; assim, não há pena privativa de liberdade definitiva pelo tráfico a informar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Cotia, 03 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa a data no fecho. A publicação em audiência é mencionada, mas não há outra data de audiência indicada.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 200,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 525,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15761,
+  "tokens_saida": 4236,
+  "custo_usd": 0.004087975
+ },
+ "erro": null,
+ "segundos": 29.3
+}

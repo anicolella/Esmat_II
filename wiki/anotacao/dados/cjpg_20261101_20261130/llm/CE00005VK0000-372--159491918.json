@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CE00005VK0000-372--159491918",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:00:05+00:00",
+ "texto_cortado": false,
+ "caracteres": 14128,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 25.5,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: MATHEUS MARQUES DE OLIVEIRA  \nFrase que abre a fundamentação: “Passo a fundamentar.”  \nFrase que abre o dispositivo: “Decido. Ante o exposto, julgo IMPROCEDENTE a denúncia para ABSOLVER MATHEUS MARQUES DE OLIVEIRA [...]”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo IMPROCEDENTE a denúncia para ABSOLVER MATHEUS MARQUES DE OLIVEIRA da imputação da prática do crime previsto no art. 33, caput, c.c. o art. 40, III, ambos da Lei nº 11.343/06, com fundamento no art. 386, VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por sua vez, reiterou o pedido de improcedência da ação penal por falta de prova da autoria”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido de improcedência por falta de prova, mas não registra pedido de desclassificação para o art. 28 nem resposta do juiz a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “pelo método de cromatografia em camada delgada, detectou a presença de cocaína”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica cocaína; não há outra droga mencionada como apreendida.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “julgo IMPROCEDENTE a denúncia para ABSOLVER MATHEUS MARQUES DE OLIVEIRA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica se maconha estiver entre as drogas da pergunta 3; a sentença identifica apenas cocaína.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “O laudo definitivo examinou 51 microtubos plásticos do tipo eppendorf, acondicionados sob o lacre nº 6998905, com massa bruta de 139,2 gramas e massa líquida de 25,5 gramas”\nParte da sentença: fundamentação\nRaciocínio: A droga identificada é cocaína, e a massa líquida do laudo definitivo prevalece conforme a orientação.\nResposta provisória: 25.5\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O laudo definitivo examinou 51 microtubos plásticos do tipo eppendorf”; “Com ele foram encontrados apenas um aparelho celular e R$ 90,00”\nParte da sentença: fundamentação\nRaciocínio: Os microtubos individualizados indicam droga fracionada ou embalada, e a sentença menciona dinheiro encontrado com o réu. Não menciona balança ou petrechos, local conhecido de venda, nem denúncia ou investigação prévia; ao contrário, afirma que não havia investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A imputação repousa, em essência, no relato dos guardas civis municipais que efetuaram a abordagem”; “A admissão informal que lhe foi atribuída nos termos da fase policial [...] não tem valor probatório autônomo”\nParte da sentença: fundamentação\nRaciocínio: Na análise da autoria, o juiz não cita confissão válida, testemunha não policial ou prova técnica/documental independente que vincule o réu às drogas; a admissão informal atribuída pelos guardas é expressamente considerada sem valor probatório autônomo.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Preso em flagrante, o réu teve a prisão convertida em preventiva em audiência de custódia”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante e que a prisão foi convertida em preventiva.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não discute reincidência nem reconhece maus antecedentes; a mera menção à folha de antecedentes e às certidões não basta para marcar “Sim” ou “Não”.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “o réu permaneceu preso durante todo o processo”; “revogo a prisão preventiva do réu. Expeça-se alvará de soltura”\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença registra que o réu permaneceu preso durante o processo e revoga a prisão preventiva, com expedição de alvará de soltura.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “julgo IMPROCEDENTE a denúncia para ABSOLVER MATHEUS MARQUES DE OLIVEIRA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; o dispositivo absolve o réu da imputação do art. 33.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “julgo IMPROCEDENTE a denúncia para ABSOLVER MATHEUS MARQUES DE OLIVEIRA”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; como o réu foi absolvido, não há pena definitiva pelo art. 33.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Data da Audiência: 10/11/2026”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência, então aplica-se a data da audiência.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 25.5,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11432,
+  "tokens_saida": 2951,
+  "custo_usd": 0.00290435
+ },
+ "erro": null,
+ "segundos": 20.0
+}

@@ -1,0 +1,45 @@
+{
+ "cd_doc": "CD0000QZY0000-445--175271994",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:58:49+00:00",
+ "texto_cortado": false,
+ "caracteres": 30368,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 41.37,
+  "5": 1.76,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-19"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: JANDIRA DA SILVA  \nFrase que abre a fundamentação: “A materialidade delitiva do crime de tráfico de entorpecentes está demonstrada...”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia...”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER a ré JANDIRA DA SILVA, qualificada nos autos, das imputações do artigo 12, caput, c.c. artigo 18, inciso III, e do artigo 14, ambos da Lei nº 6.368/1976, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve Jandira da imputação de tráfico da Lei de Drogas, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “no mérito, requereu a absolvição por insuficiência de provas ou ausência de autoria; subsidiariamente, a desclassificação da conduta para o artigo 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “laudos definitivos toxicológicos que atestaram resultados positivo para as respectivas quantidades de 33,28g, 3,22g e 4,87g de maconha, mais 1,76g de cocaína.” Também: “oito pedras de crack, cada uma também embrulhada em papel alumínio.”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica maconha e cocaína; a sentença também descreve as pedras apreendidas como crack. Consideram-se as drogas da apreensão total, pois não houve separação por réu.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “33,28g, 3,22g e 4,87g de maconha”\nParte da sentença: fundamentação\nRaciocínio: Somam-se as três quantidades do laudo definitivo, conforme a orientação: 33.28 + 3.22 + 4.87 = 41.37 gramas.\nResposta provisória: 41.37\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “mais 1,76g de cocaína.”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa 1,76g de cocaína. A sentença não dá quantidade separada para o crack; usa-se o peso definitivo informado para cocaína, sem duplicá-lo.\nResposta provisória: 1.76\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “o policial [...] encontrou no andar superior da casa, sobre um banco, no corredor, embaixo de algumas roupas, uma sacolinha, contendo um pacote de papel alumínio, que continha oito pedras de crack, cada uma embrulhada em papel alumínio.” Também: “tinham recebido várias denúncias anônimas no local referente à tráfico” e “Foi expedido mandado de busca e foram ao local.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação reproduz o relato de pedras individualizadas e embaladas, além de denúncias prévias e mandado de busca. Não marco dinheiro, pois a quantia apreendida não é atribuída à ré, que não estava no imóvel.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER a ré JANDIRA DA SILVA”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho foi absolvição, esta pergunta não se aplica segundo a regra de aplicabilidade.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Constata-se que a ré JANDIRA não estava presente no imóvel à data da apreensão (24/03/2000), residindo no Estado do Paraná há considerável lapso temporal.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que Jandira não estava no local quando ocorreu a apreensão, afastando prisão em flagrante dela nessa ocasião.\nResposta provisória: Não\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Vieram aos autos a folha e a certidão de antecedentes criminais atualizadas (fls. 675/679).”\nParte da sentença: relatório\nRaciocínio: A sentença informa a juntada dos documentos, mas não afirma que a ré seja reincidente ou tenha maus antecedentes, nem os discute.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério das 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “a ré foi dada por citada, foram rejeitadas as preliminares arguidas e foi revogada a ordem de prisão preventiva, expedindo-se o respectivo contramandado de prisão”\nParte da sentença: relatório\nRaciocínio: A sentença registra a revogação da prisão preventiva e a expedição de contramandado, sinal de que a ré estava presa por este processo antes dessa decisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER a ré JANDIRA DA SILVA”\nParte da sentença: dispositivo\nRaciocínio: A ré foi absolvida, e não condenada por tráfico; a pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER a ré JANDIRA DA SILVA”\nParte da sentença: dispositivo\nRaciocínio: Como não houve condenação por tráfico, não há pena definitiva por esse crime; a pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Pindamonhangaba, 19 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não consta data de sentença proferida em audiência; aplica-se a data do fecho da sentença, no formato DD/MM/AAAA.\nResposta provisória: 19/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 41.37,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 1.76,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"19/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15704,
+  "tokens_saida": 4588,
+  "custo_usd": 0.0042568499999999995
+ },
+ "erro": null,
+ "segundos": 28.1
+}

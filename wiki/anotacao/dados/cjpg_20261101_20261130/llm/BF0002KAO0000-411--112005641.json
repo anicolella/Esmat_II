@@ -1,0 +1,39 @@
+{
+ "cd_doc": "BF0002KAO0000-411--112005641",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:54:05+00:00",
+ "texto_cortado": false,
+ "caracteres": 24027,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 53.01,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Sim",
+  "11": "Não",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: EDILAINE RIBEIRO GRACIANO GONÇALVES  \nFrase que abre a fundamentação: “II. FUNDAMENTAÇÃO: A presente ação penal é procedente.”  \nFrase que abre o dispositivo: “III. DISPOSITIVO: Ante o exposto, JULGO PROCEDENTE a presente ação penal, o que faço para: EDILAINE RIBEIRO GRACIANO GONÇALVES e KAIQUE RIBEIRO GONÇALVES.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “III.b) CONDENAR a ré EDILAINE RIBEIRO GRACIANO GONÇALVES, como incursa no art. 33, ‘caput’ c/c o art. 40, inciso III, ambos da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena a ré selecionada pelo art. 33, caput. Portanto, o desfecho é condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, defende que, em caso de condenação, a pena deve ser fixada em patamar mínimo, com aplicação da causa de diminuição do art. 33, § 4º, da Lei nº 11.343/2006, adoção do regime inicial aberto e substituição por restritiva de direitos.”\nParte da sentença: relatório\nRaciocínio: Esse trecho resume os pedidos da defesa de Edilaine e não inclui desclassificação para o art. 28. O pedido de desclassificação foi atribuído à defesa de Kaique, não à da ré selecionada.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “53,01g de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença identifica expressamente maconha como a droga apreendida e não identifica outra droga atribuída à ré selecionada.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “53,01g (cinquenta e três gramas e um centigrama) de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença informa a quantidade de maconha em gramas. Convertido para o formato pedido, o peso é 53.01 gramas.\nResposta provisória: 53.01\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “53,01g (cinquenta e três gramas e um centigrama) de maconha”\nParte da sentença: relatório\nRaciocínio: A droga identificada para a ré selecionada é maconha; cocaína e crack não estão entre as drogas da pergunta 3. Assim, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Em revista mais minuciosa, foram encontrados pedacinhos de maconha junto com o fumo desfiado.”\nParte da sentença: fundamentação\nRaciocínio: O depoimento policial reproduzido na fundamentação descreve a droga em pedacinhos, o que se enquadra no critério de droga fracionada. Não há menção, nessa parte da sentença, aos demais indícios listados.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “o laudo pericial elaborado pelo Instituto de Criminalística da Polícia Civil, às fls. 143/147, concluiu que os manuscritos presentes na Declaração de Conteúdo e nos fragmentos de papelão retirados da correspondência, de fato, partiram do punho de EDILAINE.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita prova técnica de autoria, além dos depoimentos policiais. Pelo critério, a presença de prova técnica ou documental de autoria torna a resposta negativa.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório, fundamentação, dosimetria e dispositivo\nRaciocínio: A sentença não informa que Edilaine tenha sido presa em flagrante, autuada ou conduzida presa no momento da apreensão. A narrativa da remessa e da apreensão, por si só, não permite presumir flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “revela-se incabível a incidência da causa de diminuição do art. 33, § 4º, da Lei nº 11.373/06, pois evidente que se dedicava à atividade criminosa”\nParte da sentença: dosimetria\nRaciocínio: Para Edilaine, a sentença afasta o § 4º por dedicação à atividade criminosa, mas não reconhece reincidência nem maus antecedentes. O motivo indicado para afastar o redutor não basta para responder “Sim” a esta pergunta.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “a quantidade de droga apreendida (53,01 gramas – fls. 21) supera o patamar de 40 gramas fixado pelo C. STF no Tema Repetitivo nº 506”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o Tema 506 e o critério de 40 gramas.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Salvo prisão por outro processo, fica concedido aos réus o direito de apelar em liberdade, uma vez que assim respondem ao processo”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que os réus respondiam ao processo em liberdade e ressalva apenas eventual prisão por outro processo. Portanto, Edilaine não estava presa por este processo.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “revela-se incabível a incidência da causa de diminuição do art. 33, § 4º, da Lei nº 11.373/06”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente o § 4º e nega sua aplicação à ré selecionada.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “às penas de 05 (cinco) anos e 10 (dez) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena definitiva de Edilaine pelo tráfico é de 5 anos e 10 meses. Convertendo para meses: 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Pacaembu, 03 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 3 de novembro de 2026, no formato solicitado.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 53.01,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14098,
+  "tokens_saida": 5038,
+  "custo_usd": 0.0042811
+ },
+ "erro": null,
+ "segundos": 31.4
+}

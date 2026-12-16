@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AT00015OW0000-577--176058967",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:46:14+00:00",
+ "texto_cortado": false,
+ "caracteres": 41887,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 7148.0,
+  "5": 4022.85,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: ERIC ERNANI VENANCIO DE SOUZA  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER os réus ERIC ERNANI VENANCIO DE SOUZA, EWERTON FRANCIS VENANCIO DE SOUZA, ERICK ERNANE DE OLIVEIRA SOUZA, JUAN PABLO SILVA DE OLIVEIRA e MATHEUS DA SILVA OLIVEIRA RODRIGUES da imputação dos crimes de tráfico de drogas”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente Eric da imputação dos crimes de tráfico do art. 33.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa do acusado Ewerton Francis requereu a absolvição em relação a todas as imputações por ausência de provas do vínculo associativo e da coautoria nos três episódios de tráfico; subsidiariamente, requereu o reconhecimento do tráfico privilegiado ou da participação de menor importância e a fixação de regime brando com substituição de pena.”\nParte da sentença: relatório\nRaciocínio: Os pedidos defensivos registrados não incluem desclassificação para o art. 28. A menção de Ewerton a ser usuário no interrogatório não é pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “3.000 porções de cocaína (massa líquida de 1.718,85g)”; “08 porções de maconha (1.666g) e 02 porções de haxixe (250g)”; “04 tijolos de maconha (4.078g), 1.404g de maconha em porções, 03 sacos de cocaína (2.304g) e 37 pedras de crack”\nParte da sentença: relatório\nRaciocínio: A sentença descreve, nos episódios imputados em coautoria a Eric, cocaína, maconha, haxixe e crack. Como não separa a apreensão por réu, considero o total descrito.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “08 porções de maconha (1.666g)”; “04 tijolos de maconha (4.078g), 1.404g de maconha em porções”\nParte da sentença: relatório\nRaciocínio: Maconha está entre as drogas da pergunta 3. Somando os pesos informados nos episódios: 1666 + 4078 + 1404 = 7148 gramas.\nResposta provisória: 7148\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “3.000 porções de cocaína (massa líquida de 1.718,85g)”; “03 sacos de cocaína (2.304g) e 37 pedras de crack”\nParte da sentença: relatório\nRaciocínio: Cocaína e crack estão entre as drogas da pergunta 3. A sentença informa 1718.85 g e 2304 g de cocaína, mas não informa o peso das pedras de crack; somo os pesos disponíveis: 4022.85 g.\nResposta provisória: 4022.85\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Na casa de Matheus apreenderam drogas consideradas gourmets, que não eram vendidas no ponto, mas entregues em delivery.”; “Na casa de Pablo, foram apreendidas drogas em invólucros iguais aos usados nas drogas apreendidas com Erick filho.”; “No local, foi encontrada grande quantidade de drogas, além de apetrechos diversos, como liquidificador, balanças de precisão, eppendorfs”; “Fizeram algumas campanas no local”; “Receberam alguns denúncias anônimas relacionadas aos fatos.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas embaladas/fracionadas, petrechos, a biqueira da Rua 24 como local de tráfico e investigação prévia com campanas e denúncias. Não menciona quantia em dinheiro apreendida.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Inexistindo prova de que os acusados Eric Ernani, Ewerton Francis, Erick Ernane, Juan Pablo e Matheus da Silva tenham concorrido material ou subjetivamente para os fatos de tráfico reciprocamente praticados pelos corréus nos episódios em exame, impõe-se a absolvição de todos os acusados”\nParte da sentença: fundamentação\nRaciocínio: O desfecho da pergunta 1 é absolvição, portanto esta pergunta, aplicável apenas em caso de condenação por tráfico ou desclassificação para o art. 28, não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “A prisão preventiva dos acusados foi decretada pelo Juízo das Garantias em 24 de abril de 2026”; “No dia em que cumpriram o mandado de prisão contra Eric”\nParte da sentença: relatório; fundamentação\nRaciocínio: Para Eric, a sentença menciona cumprimento de mandado de prisão e prisão preventiva, mas não prisão em flagrante. A prisão em flagrante descrita refere-se a outro réu.\nResposta provisória: Não\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “A existência de registros criminais extintos no passado não substitui a necessária prova judicializada do fato presente”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona registros criminais pretéritos, mas não os reconhece como reincidência ou maus antecedentes para Eric; também não há dosimetria por causa da absolvição.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “REVOGO AS PRISÕES PREVENTIVAS decretadas nestes autos em desfavor dos acusados Eric Ernani Venancio de Souza, Ewerton Francis Venancio de Souza, Erick Ernane de Oliveira Souza, Juan Pablo Silva de Oliveira e Matheus da Silva Oliveira Rodrigues. Expeçam-se imediatamente alvarás de soltura clausulados em favor dos réus.”\nParte da sentença: dispositivo\nRaciocínio: A revogação da prisão preventiva de Eric e a expedição de alvará de soltura indicam que ele estava preso por este processo quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER os réus ERIC ERNANI VENANCIO DE SOUZA [...] da imputação dos crimes de tráfico de drogas”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 é absolvição; esta pergunta só se aplica se houver condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER os réus ERIC ERNANI VENANCIO DE SOUZA [...] da imputação dos crimes de tráfico de drogas”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 é absolvição, portanto não há pena definitiva por tráfico a informar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São José dos Campos, data da assinatura digital.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data específica, e a sentença não registra data de audiência ou data da assinatura em formato DD/MM/AAAA.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 7148,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 4022.85,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 18367,
+  "tokens_saida": 3794,
+  "custo_usd": 0.0041927250000000004
+ },
+ "erro": null,
+ "segundos": 26.8
+}

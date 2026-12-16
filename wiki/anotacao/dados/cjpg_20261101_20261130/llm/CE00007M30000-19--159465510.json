@@ -1,0 +1,44 @@
+{
+ "cd_doc": "CE00007M30000-19--159465510",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:00:28+00:00",
+ "texto_cortado": false,
+ "caracteres": 65726,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Outra"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Sim",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: WEYK FERNANDO PEDRO  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, com relação a WEYK FERNANDO PEDRO, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVÊ-LO da imputação que lhe foi feita, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVÊ-LO da imputação que lhe foi feita, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve Weyk da imputação, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Por sua vez, a Doutora Defensora do corréu WEYK requereu a absolvição do acusado diante da inexistência de provas de ter ele concorrido para a infração penal ou por insuficiência probatória (artigo 386, incisos V ou VII, do CPP) e, subsidiariamente, a desclassificação para o delito do artigo 28 da Lei nº 11.343/2006, com observância do Tema 506 do Supremo Tribunal Federal”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa de Weyk pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Do mesmo modo, a apreensão de ínfima porção de dry em poder de Weyk (conforme laudo pericial de fls. 272/274) afigura-se compatível com o alegado porte para consumo próprio”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui a Weyk uma porção de dry, classificada nas opções como “Outra”. As demais drogas apreendidas na adega são atribuídas à posse exclusiva de Michael.\nResposta provisória: [\"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “a apreensão de ínfima porção de dry em poder de Weyk”\nParte da sentença: fundamentação\nRaciocínio: A droga atribuída a Weyk é dry, não maconha; portanto, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “a apreensão de ínfima porção de dry em poder de Weyk”\nParte da sentença: fundamentação\nRaciocínio: A cocaína e o crack mencionados na sentença foram encontrados no estabelecimento sob responsabilidade exclusiva de Michael, não de Weyk; portanto, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Com Wake foram encontrados aproximadamente R$ 1.500,00, em notas fracionadas, todas guardadas juntas, além de uma porção de ‘dry’.”; “Uma delas provinha do Disque-Denúncia e noticiava a comercialização contínua de entorpecentes naquele estabelecimento.”; “A outra fora encaminhada por mensagens e informava que determinado indivíduo realizaria a entrega de drogas e o recolhimento do dinheiro proveniente do tráfico”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona dinheiro e uma porção de droga apreendidos com Weyk, além de informações prévias sobre tráfico e recolhimento de valores na adega. Não atribuo a Weyk a droga fracionada encontrada no estabelecimento sob responsabilidade exclusiva de Michael.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Weyk não foi surpreendido no interior da adega, tampouco exercendo atos de mercancia ou na posse das 486 porções de entorpecentes apreendidas no estabelecimento. Foi abordado a considerável distância do local, no interior de veículo de aplicativo de transporte de passageiros conduzido por E. R. M., o qual confirmou ter atendido a uma chamada rotineira e nada presenciou acerca de transações ilícitas.”; “versão esta expressamente corroborada pelo corréu Michael em juízo”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita testemunhos não policiais, mas eles corroboram a versão exculpatória, não atribuem a droga a Weyk. Como não é citada prova independente que o vincule ao tráfico, a prova de autoria que o acusa se resume aos relatos policiais.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Após a apreensão, os acusados foram presos e conduzidos ao CPJ.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que os acusados foram presos após a apreensão.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Ademais, ainda que não provável, ante seus antecedentes, resta possível a justificativa apresentada pelo acusado”\nParte da sentença: fundamentação\nRaciocínio: A referência genérica a “seus antecedentes” não reconhece expressamente reincidência ou maus antecedentes de Weyk. A dosimetria e o reconhecimento dessas circunstâncias dizem respeito a Michael.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “com observância do Tema 506 do Supremo Tribunal Federal”\nParte da sentença: relatório\nRaciocínio: A sentença menciona expressamente o Tema 506 do STF.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A determinação de expedir alvará de soltura indica que Weyk estava preso quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVÊ-LO da imputação que lhe foi feita”\nParte da sentença: dispositivo\nRaciocínio: Weyk foi absolvido, não condenado por tráfico; pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVÊ-LO da imputação que lhe foi feita”\nParte da sentença: dispositivo\nRaciocínio: Weyk foi absolvido da imputação de tráfico e não recebeu pena por esse crime; pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Americana, 10 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 10 de novembro de 2026.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 24690,
+  "tokens_saida": 4670,
+  "custo_usd": 0.0054211
+ },
+ "erro": null,
+ "segundos": 30.1
+}

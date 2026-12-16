@@ -1,0 +1,41 @@
+{
+ "cd_doc": "FM000NA240000-562--101757888",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:18:39+00:00",
+ "texto_cortado": false,
+ "caracteres": 1762,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {
+  "14": "data inválida: Não informado"
+ },
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: NELSON COSTA FILHO  \nFrase que abre a fundamentação: “O prazo de prescrição a ser observado para o delito previsto no referido artigo é de dois anos (art. 30 da Lei 11.343/06).”  \nFrase que abre o dispositivo: “Pelo exposto, em razão da prescrição da pretensão punitiva do Estado, com fundamento no art. 107, IV, 1ª figura, do Código Penal, julgo extinta a punibilidade de NELSON COSTA FILHO, RG 21935432.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo extinta a punibilidade de NELSON COSTA FILHO”\nParte da sentença: dispositivo\nRaciocínio: A sentença extingue a punibilidade pela prescrição, sem condenar, desclassificar ou absolver quanto ao art. 33. Esse desfecho se enquadra em “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não registra pedido da defesa nem resposta do juiz a uma tese defensiva de desclassificação.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “trazia consigo, para consumo pessoal, um cigarro parcialmente consumido e mais uma pequena quantidade de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha. Não menciona outra droga apreendida.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “uma pequena quantidade de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença menciona a droga, mas não informa seu peso em gramas.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “uma pequena quantidade de maconha”\nParte da sentença: relatório\nRaciocínio: Cocaína e crack não estão entre as drogas mencionadas; a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação e na dosimetria, a sentença não menciona indícios de comércio. Conforme a orientação, marco “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “julgo extinta a punibilidade de NELSON COSTA FILHO”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico nem desclassificação para o art. 28, condições exigidas para aplicar esta pergunta.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “quando teria sido surpreendido por policiais”\nParte da sentença: relatório\nRaciocínio: A sentença relata que ele teria sido surpreendido por policiais, mas não afirma que foi preso em flagrante, autuado ou conduzido preso.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O acusado, apesar de exaustivamente buscado, não foi encontrado. Citado por edital, quedou-se revel. O processo está suspenso na forma do artigo 366, CPP”\nParte da sentença: relatório\nRaciocínio: A sentença informa que o acusado não foi encontrado e que o processo foi suspenso, mas não esclarece se estava preso quando ela foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “julgo extinta a punibilidade de NELSON COSTA FILHO”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico, então a pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “julgo extinta a punibilidade de NELSON COSTA FILHO”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico nem fixação de pena; a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Santos, data supra.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta, e a sentença não apresenta outra data de prolação nos termos indicados.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)? [valores permitidos: Condenação por tráfico, Desclassificação para o art. 28, Absolvição, Outro]\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Maconha, Cocaína, Crack, Outra, Não informado]\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Droga fracionada ou embalada, Dinheiro apreendido, Balança ou outros petrechos, Local conhecido de venda, Denúncia anônima ou investigação prévia, Nenhum mencionado]\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante? [valores permitidos: Sim, Não, Não informado]\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes? [valores permitidos: Sim, Não, Não informado]\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida? [valores permitidos: Sim, Não, Não informado]\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)? [valores permitidos: Reconhecido, Afastado, Não discutido]\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"Não informado\"\n}",
+ "uso": {
+  "tokens_entrada": 7912,
+  "tokens_saida": 2549,
+  "custo_usd": 0.00226335
+ },
+ "erro": null,
+ "segundos": 14.9
+}

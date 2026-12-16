@@ -1,0 +1,41 @@
+{
+ "cd_doc": "FH0000S140000-66--107250526",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:27:23+00:00",
+ "texto_cortado": false,
+ "caracteres": 64187,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 309.89,
+  "5": 22.55,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": 30.0,
+  "14": "2026-11-25"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: GABRIEL DA SILVA BENEDITO  \nFrase que abre a fundamentação: “A pretensão punitiva deduzida em juízo é PARCIALMENTE PROCEDENTE.”  \nFrase que abre o dispositivo: “Ante o exposto e por tudo mais que dos autos consta, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva estatal deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “b) CONDENAR o réu GABRIEL DA SILVA BENEDITO, qualificado nos autos, como incurso nas penas do artigo 33, caput, com a incidência da causa de diminuição do § 4º, ambos da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, com incidência do § 4º, o que configura condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “a defesa técnica, em sede de alegações finais, [...] quanto ao tráfico de drogas, pleiteou a fixação da pena-base no piso mínimo, o reconhecimento da atenuante da confissão espontânea, a aplicação da minorante do tráfico privilegiado no patamar máximo”\nParte da sentença: relatório\nRaciocínio: O resumo dos pedidos defensivos quanto ao tráfico não inclui desclassificação para o art. 28 ou uso próprio. A versão do réu sobre a destinação da droga não é pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “o material apreendido no assoalho do veículo conduzido pelo acusado continha: a) 84 microtubos plásticos do tipo eppendorf com massa líquida de 22,55 gramas de material particulado que resultou positivo para cocaína [...] e b) 31 invólucros plásticos do tipo zip contendo fragmentos vegetais com massa líquida de 309,89 gramas que resultaram positivo para tetrahidrocannabinol (THC), princípio ativo da cannabis sativa (maconha)”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica cocaína e maconha entre as drogas apreendidas.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “31 invólucros plásticos do tipo zip contendo fragmentos vegetais com massa líquida de 309,89 gramas que resultaram positivo para tetrahidrocannabinol (THC), princípio ativo da cannabis sativa (maconha)”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a massa líquida do laudo definitivo; esse é o peso aplicável conforme a orientação.\nResposta provisória: 309.89\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “84 microtubos plásticos do tipo eppendorf com massa líquida de 22,55 gramas de material particulado que resultou positivo para cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 22,55 gramas de cocaína em massa líquida; não há crack a somar.\nResposta provisória: 22.55\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A expressiva quantidade e a diversidade das drogas (84 porções de cocaína e 31 porções de maconha), somadas ao fracionamento individualizado pronto para distribuição, ao valor pecuniário em espécie” / “não havia denúncia prévia contra o réu ou o veículo” / “inexistindo apetrechos típicos de comércio estável (balança, contabilidade, armas)”\nParte da sentença: fundamentação\nRaciocínio: O juiz menciona drogas individualizadas e dinheiro apreendido. Não há indicação de local conhecido de venda ou de denúncia/investigação anterior à abordagem; a sentença também registra inexistência de apetrechos típicos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Interrogado judicialmente sob as garantias constitucionais da ampla defesa e do contraditório, o acusado Gabriel da Silva Benedito confirmou a prática do transporte das substâncias entorpecentes.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita confissão judicial do réu, que é prova independente dos depoimentos policiais para atribuir-lhe o transporte da droga.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “O acusado foi preso em flagrante delito em 01 de abril de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Gabriel é tecnicamente primário e ostenta bons antecedentes”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que o réu é primário e tem bons antecedentes, afastando reincidência e maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “REVOGA-SE A PRISÃO PREVENTIVA de Gabriel da Silva Benedito, assegurando-lhe o direito de recorrer em liberdade, expedindo-se incontinenti o respectivo alvará de soltura clausulado.”\nParte da sentença: dosimetria\nRaciocínio: A revogação da prisão preventiva e a expedição de alvará de soltura indicam que o réu estava preso antes da decisão sobre a custódia.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “incide a causa especial de diminuição do tráfico privilegiado (artigo 33, § 4º, da Lei nº 11.343/2006), a qual é aplicada na fração intermediária de metade (1/2)”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece e aplica a causa de diminuição do art. 33, § 4º.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “fixa-se a pena privativa de liberdade definitiva em 02 (dois) anos e 06 (seis) meses de reclusão.”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico é de dois anos e seis meses, correspondentes a 30 meses.\nResposta provisória: 30\n\n14. Data da sentença\nTrecho: “Em 25 de novembro de 2026, na sala de audiências da Primeira Vara Criminal da Comarca de Barretos”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; portanto, aplica-se a data da audiência.\nResposta provisória: 25/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 309.89,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 22.55,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 30,\n  \"14. 14. Data da sentença\": \"25/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 23910,
+  "tokens_saida": 3328,
+  "custo_usd": 0.0046526
+ },
+ "erro": null,
+ "segundos": 20.2
+}

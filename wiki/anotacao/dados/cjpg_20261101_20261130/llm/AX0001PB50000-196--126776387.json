@@ -1,0 +1,42 @@
+{
+ "cd_doc": "AX0001PB50000-196--126776387",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:49:45+00:00",
+ "texto_cortado": false,
+ "caracteres": 85395,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 28450.98,
+  "5": 40.47,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não",
+  "12": "Afastado",
+  "13": 84.0,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: RAFAEL ROSA GASPARINI RADAELI  \nFrase que abre a fundamentação: “É o breve relatório. Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva e condeno RAFAEL ROSA GASPARINI RADAELI”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “condeno RAFAEL ROSA GASPARINI RADAELI, como incursos nas penas dos artigos 33 e 35, caput da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena expressamente o réu pelo art. 33 da Lei de Drogas.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “No mérito, pugnou pela absolvição do acusado, com fundamento no art. 386, II, V ou VII, do Código de Processo Penal.”\nParte da sentença: relatório\nRaciocínio: O pedido da defesa de Rafael foi de absolvição, sem pedido de desclassificação para o art. 28 nem tese de uso pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “foi DETECTADA presença da substância TETRAHIDROCANNABINOL (THC)”; “foi DETECTADA presença da substância COCAÍNA”; “foi DETECTADA presença da substância MDMA”; “foi DETECTADA presença da substância (+) -LISÉRGIDA (LSD”\nParte da sentença: fundamentação\nRaciocínio: O THC corresponde à opção Maconha, a cocaína é expressamente identificada e LSD e MDMA se enquadram em Outra. A sentença também menciona metanfetamina e MDA.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “463,87 gramas (...) de Tetrahidrocannabinol”; “993,75 gramas (...) de Tetrahidrocannabinol”; “3.121,12 gramas (...) de Tetrahidrocannabinol”; “433,95 gramas (...) de Tetrahidrocannabinol”; “11.136,18 gramas (...) de Tetrahidrocannabinol”; “12.302,11 gramas (...) de Tetrahidrocannabinol”\nParte da sentença: relatório\nRaciocínio: A sentença identifica THC, mas não separa as porções por réu, então uso o total informado. Somando as quantidades de THC, o total é 28450.98 gramas.\nResposta provisória: 28450.98\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “20,47 gramas (...) de cocaína”; “além de 20 gramas (vinte gramas) de cocaína”\nParte da sentença: relatório\nRaciocínio: Somo as duas quantidades de cocaína informadas, 20.47 e 20 gramas; não há quantidade de crack informada.\nResposta provisória: 40.47\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “No ato policial, o carro foi abordado e as porções de drogas foram encontradas no interior”; “Efetuou algumas campanas”; “recebimento de denúncia anônima”\nParte da sentença: fundamentação\nRaciocínio: O depoimento transcrito pelo juiz menciona porções de drogas, além de denúncia anônima e campanas anteriores. Não marco dinheiro ou petrechos, pois essas referências aparecem na denúncia, não na fundamentação considerada.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “pelos relatórios de análise e extração dos dados dos aparelhos celulares, restou comprovado o envolvimento de Rafael, Felipe e Patrick”; “Enviado por Rafael para Felipe: ‘Se os caras pegar você, mano, você tem que ser firme, Felipe’”\nParte da sentença: fundamentação\nRaciocínio: A sentença cita prova documental de autoria, incluindo dados extraídos de celulares e mensagens atribuídas a Rafael, além dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “O pedido foi instruído com inquérito policial e auto de prisão em flagrante dos réus, FELIPE AUGUSTO PESSONI MIÃO e PATRICK ANDRADE GOMES”\nParte da sentença: relatório\nRaciocínio: A sentença identifica como autuados em flagrante Felipe e Patrick, mas não afirma que Rafael tenha sido preso em flagrante. A condição de foragido, por si só, não esclarece se houve flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “presente a agravante da reincidência específica (proc. 1500327-21.2022.8.26.0608 fls. 1115/1118)”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência específica de Rafael.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Estando o réu RAFAEL foragido e permanecendo hígidos os motivos que decretaram a prisão, mantenho a ordem e [...] expeça-se mandado de prisão com a pena imposta.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que Rafael estava foragido e determina a expedição de mandado de prisão, indicando que não estava preso quando proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira e última fase, incabível a aplicação do privilégio previsto no artigo 33, §4º, da Lei nº 11.343/06”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina o § 4º e afasta sua aplicação, mencionando dedicação a atividades criminosas e reincidência.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Artigo 33, caput da Lei 11.343/06: 7 (sete) anos de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena do art. 33 após a segunda fase é de sete anos; na terceira fase, o juiz afasta o redutor do § 4º, sem indicar nova alteração. Sete anos correspondem a 84 meses.\nResposta provisória: 84\n\n14. Data da sentença\nTrecho: “Franca, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 11 de novembro de 2026.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 28450.98,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 40.47,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 84,\n  \"14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 29512,
+  "tokens_saida": 4177,
+  "custo_usd": 0.0057773500000000005
+ },
+ "erro": null,
+ "segundos": 25.6
+}

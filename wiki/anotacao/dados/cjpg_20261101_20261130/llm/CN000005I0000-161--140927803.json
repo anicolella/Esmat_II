@@ -1,0 +1,45 @@
+{
+ "cd_doc": "CN000005I0000-161--140927803",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:09:41+00:00",
+ "texto_cortado": false,
+ "caracteres": 10959,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 64.6,
+  "5": 31.23,
+  "6": [
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: PEDRO MARCOS FERREIRA DE MACEDO  \nFrase que abre a fundamentação: “FUNDAMENTO e DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal para ABSOLVER os corréus PEDRO MARCOS FERREIRA DE MACEDO, qualificado nos autos, e DENIS DE MORAIS MAGALHÃES, qualificado nos autos, da acusação de terem praticado o crime previsto no artigo 33, caput, da Lei 11.343/2006, o que faço com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER os corréus PEDRO MARCOS FERREIRA DE MACEDO [...] da acusação de terem praticado o crime previsto no artigo 33, caput, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu selecionado da imputação do art. 33, com fundamento no art. 386, inciso VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa que houve alegações finais orais, mas não registra pedido de desclassificação para o art. 28 nem resposta judicial a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “32 porções de ‘crack’, com peso líquido total de 15,46 gramas, 34 porções de cocaína, com peso de 15,77 gramas, 60 porções de maconha, com peso de 64,6 gramas, e 04 frascos de lança perfume”\nParte da sentença: relatório\nRaciocínio: A sentença atribui ao caso crack, cocaína, maconha e lança-perfume. Como não separa a apreensão por réu, considero a apreensão total, conforme a orientação.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “60 porções de maconha, com peso de 64,6 gramas”\nParte da sentença: relatório\nRaciocínio: A maconha consta entre as drogas da pergunta 3. Como a sentença informa 64,6 gramas e não apresenta outro peso líquido de maconha em trecho posterior, uso esse peso.\nResposta provisória: 64.6\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “32 porções de ‘crack’, com peso líquido total de 15,46 gramas, 34 porções de cocaína, com peso de 15,77 gramas”\nParte da sentença: relatório\nRaciocínio: Somo os pesos informados de crack e cocaína: 15,46 + 15,77 = 31,23 gramas.\nResposta provisória: 31.23\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “o local é bem conhecido como ponto de venda de drogas”; “PEDRO justificou, ainda, o encontro em sua posse da quantia em dinheiro”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona local conhecido como ponto de venda e dinheiro na posse de Pedro. Não marco fracionamento ou petrechos, que não são descritos na fundamentação.\nResposta provisória: [\"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “As testemunhas comuns, por sua vez, ambos Policiais Civis, inquiridas nesta audiência, foram firmes ao narrar que não realizaram campana, não avistaram atos de mercancia de drogas, e que os entorpecentes foram descobertos após varredura pelo local, não estando na posse direta de nenhum dos denunciados.”\nParte da sentença: fundamentação\nRaciocínio: O réu negou a prática, e a sentença não cita confissão judicial, testemunha não policial ou prova técnica/documental independente para atribuir-lhe a droga. A admissão de tráfico é relatada somente pelos policiais e, portanto, não conta como prova independente segundo a orientação.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “O denunciado PEDRO foi preso em flagrante delito”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que Pedro foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não apresenta dosimetria nem reconhece reincidência ou maus antecedentes. A menção, no interrogatório, a uma passagem por receptação não equivale a reconhecimento judicial desses fatores.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério de 40 gramas ou seis plantas fêmeas, nem julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “realizada audiência de custódia, foi-lhe concedida a liberdade provisória, cumulada com medidas cautelares diversos da prisão”; “REVOGO as medidas cautelares diversas da prisão [...] impostas ao corréu PEDRO”\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença registra que Pedro recebeu liberdade provisória e estava submetido apenas a medidas cautelares diversas da prisão, que foram revogadas. Isso indica que não estava preso por este processo antes da decisão.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER os corréus PEDRO MARCOS FERREIRA DE MACEDO [...] da acusação de terem praticado o crime previsto no artigo 33, caput, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico; pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER os corréus PEDRO MARCOS FERREIRA DE MACEDO [...] da acusação de terem praticado o crime previsto no artigo 33, caput, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido da imputação de tráfico, sem pena definitiva pelo art. 33; pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Diadema, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 16 de novembro de 2026.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 64.6,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 31.23,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10756,
+  "tokens_saida": 2980,
+  "custo_usd": 0.0028343500000000002
+ },
+ "erro": null,
+ "segundos": 18.8
+}

@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CM0000TH30000-50--76782797",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:05:01+00:00",
+ "texto_cortado": false,
+ "caracteres": 20597,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 56.73,
+  "5": 14.21,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não informado",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-04"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: GABRIEL WILLIAN BRITO  \nFrase que abre a fundamentação: “DECIDO. A ação é procedente.”  \nFrase que abre o dispositivo: “Diante do exposto, CONDENO o réu GABRIEL WILLIAN BRITO às penas de 1 ano e 8 meses de reclusão, no regime aberto, e 166 dias-multa, no valor mínimo unitário legal, como incurso no artigo 33, caput, §4º, da Lei n. 11.343/2006.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Diante do exposto, CONDENO o réu GABRIEL WILLIAN BRITO às penas de 1 ano e 8 meses de reclusão, no regime aberto, e 166 dias-multa, no valor mínimo unitário legal, como incurso no artigo 33, caput, §4º, da Lei n. 11.343/2006.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, com aplicação do § 4º.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Dessa forma, requer-se a absolvição em relação ao delito previsto no art. 33, caput, da Lei nº 11.343/06, com base no art. 386, VII, CPP.”\nParte da sentença: relatório\nRaciocínio: A defesa pede absolvição e, subsidiariamente, pedidos sobre pena e regime, mas não pede desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “48 porções de ‘maconha’ (tetrahidrocanabinol), com peso líquido de 56,73g; 06 porções de cocaína, com peso líquido de 0,74g; 06 porções de ‘crack’, com peso líquido de 0,16g; e 13 porções de cocaína, com peso líquido de 13,31g”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha, cocaína e crack entre as drogas apreendidas, sem indicar outras drogas.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “48 porções de ‘maconha’ (tetrahidrocanabinol), com peso líquido de 56,73g”\nParte da sentença: relatório\nRaciocínio: A sentença informa o peso líquido da maconha como 56,73 g; convertido para o formato numérico solicitado, são 56.73 g.\nResposta provisória: 56.73\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “06 porções de cocaína, com peso líquido de 0,74g; 06 porções de ‘crack’, com peso líquido de 0,16g; e 13 porções de cocaína, com peso líquido de 13,31g”\nParte da sentença: relatório\nRaciocínio: Somam-se os pesos líquidos de cocaína (0,74 g e 13,31 g) e crack (0,16 g), totalizando 14,21 g.\nResposta provisória: 14.21\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Camila Neves Jacomassi (policial militar) afirmou que patrulhavam em via conhecida por tráfico”; “Achou a nécessaire com drogas embaixo do caminhão, na roda”; “Havia dinheiro com o réu, 20 reais, mas na pochete havia mais dinheiro.”\nParte da sentença: fundamentação\nRaciocínio: O depoimento judicial transcrito pelo juiz menciona a via conhecida pelo tráfico, drogas em porções e dinheiro apreendido. Não há menção a balança ou outros petrechos, nem a denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “os depoimentos dos policiais, no caso, merecem crédito e servem, perfeitamente, para supedâneo da prolação de sentença condenatória, depoimentos estes que, em juízo, harmônicos entre si, sintonizaram-se com os depoimentos prestados extrajudicialmente e com as imagens das cops.”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz menciona imagens das câmeras como prova documental de autoria. Portanto, a prova da autoria não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Quanto à autoria é inconteste, diante da prisão em flagrante do agente, na posse do entorpecente apreendido em circunstâncias de mercancia, conforme testemunhos policiais.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que o agente foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Na terceira fase, tendo em vista a primariedade, os bons antecedentes e a inexistência de provas sobre a dedicação do réu a atividades criminosas ou a integração em organização criminosa, reconhece-se a causa de diminuição de pena do artigo 33, § 4º, da Lei de Drogas”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que o réu é primário e tem bons antecedentes, não reconhecendo reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de 40 gramas ou seis plantas, nem ao julgamento sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença não informa se o réu estava preso ou respondia ao processo em liberdade antes da decisão; a revelia, por si só, não indica a situação prisional.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira fase, tendo em vista a primariedade, os bons antecedentes e a inexistência de provas sobre a dedicação do réu a atividades criminosas ou a integração em organização criminosa, reconhece-se a causa de diminuição de pena do artigo 33, § 4º, da Lei de Drogas, reduzindo-se a pena em 2/3”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a causa de diminuição do § 4º e aplica a redução de dois terços.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “CONDENO o réu GABRIEL WILLIAN BRITO às penas de 1 ano e 8 meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena definitiva é de 1 ano e 8 meses, equivalente a 20 meses.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Em 04/11/2026, às 15h30, com a prévia concordância das partes, foi aberta a audiência virtual de instrução, interrogatório, debates e julgamento”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida logo após a audiência, conforme indicado no fecho; aplica-se a data da audiência.\nResposta provisória: 04/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": 56.73,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 14.21,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. Data da sentença\": \"04/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13482,
+  "tokens_saida": 3236,
+  "custo_usd": 0.0033031
+ },
+ "erro": null,
+ "segundos": 22.7
+}

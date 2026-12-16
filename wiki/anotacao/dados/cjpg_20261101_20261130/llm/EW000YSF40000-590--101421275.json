@@ -1,0 +1,43 @@
+{
+ "cd_doc": "EW000YSF40000-590--101421275",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:13:19+00:00",
+ "texto_cortado": false,
+ "caracteres": 23369,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 900.0,
+  "5": null,
+  "6": [
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: DENIS WELLINGTON ROCHA DOS SANTOS  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na denúncia para”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER o réu DENIS WELLINGTON ROCHA DOS SANTOS, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu selecionado da imputação do art. 33, ainda que haja condenação de corréu por outro crime.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa técnica de Denis requereu sua absolvição com base no artigo 386, inciso VII, do Código de Processo Penal, sustentando insuficiência probatória, contradições na prova oral, ausência de captura da dispensa de drogas pelas câmeras operacionais e perda da chance probatória, pleiteando subsidiariamente a desclassificação para o artigo 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa de Denis pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “A materialidade da apreensão de entorpecentes encontra respaldo no auto de exibição e apreensão de fls. 13/14, no auto de constatação preliminar de fls. 10/11 e no laudo químico-toxicológico definitivo de fls. 94/96, que atestou a natureza ilícita das substâncias examinadas (THC, canabinoides sintéticos e cocaína).”\nParte da sentença: fundamentação\nRaciocínio: O laudo menciona THC, canabinoides sintéticos e cocaína. Assim, são aplicáveis Maconha, Outra (canabinoides sintéticos) e Cocaína; o laudo não identifica crack especificamente.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “274 porções de maconha, pesando cerca de 900g”\nParte da sentença: relatório\nRaciocínio: A sentença informa cerca de 900 g de maconha; não apresenta peso em gramas no trecho do laudo definitivo citado.\nResposta provisória: 900\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “1 eppendorf de cocaína e 1 porção de crack”\nParte da sentença: relatório\nRaciocínio: A sentença informa as formas e quantidades de porções, mas não informa o peso em gramas de cocaína ou crack.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O local dos fatos consiste em viela aberta, de livre trânsito comunitário, conhecida como ponto conflagrado de difusão de drogas”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação caracteriza o local como ponto conhecido de difusão de drogas. Não menciona, nessa parte, droga fracionada ou embalada, dinheiro apreendido, petrechos ou denúncia/investigação prévia.\nResposta provisória: [\"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “ABSOLVER o réu DENIS WELLINGTON ROCHA DOS SANTOS, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A orientação torna esta pergunta inaplicável quando o desfecho do tráfico é absolvição.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Os réus foram presos em flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que os réus, incluindo Denis, foram presos em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A dosimetria trata de Éverson, não de Denis. A sentença não reconhece reincidência ou maus antecedentes do réu selecionado.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhum trecho encontrado\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Quanto a Denis Wellington Rocha dos Santos, por força do decreto absolutório ora exarado e cessados os fundamentos da segregação cautelar (artigo 386, parágrafo único, inciso I, do Código de Processo Penal), impõe-se a revogação de sua prisão preventiva, determinando-se a expedição de incontinente alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A sentença revoga a prisão preventiva de Denis e determina alvará de soltura, sinal de que ele estava preso antes da decisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o réu DENIS WELLINGTON ROCHA DOS SANTOS, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Como Denis foi absolvido da imputação de tráfico, a pergunta sobre o § 4º não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o réu DENIS WELLINGTON ROCHA DOS SANTOS, qualificado nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não há pena por tráfico para Denis, que foi absolvido; pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Vicente, 03 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é usada quando não há indicação de prolação em audiência.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 900,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14014,
+  "tokens_saida": 4068,
+  "custo_usd": 0.0037856
+ },
+ "erro": null,
+ "segundos": 27.1
+}

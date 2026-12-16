@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CM0000YB70000-50--78528086",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:24:16+00:00",
+ "texto_cortado": false,
+ "caracteres": 78056,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Outra"
+  ],
+  "4": null,
+  "5": 15.9,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-25"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Fagner Chagas da Silva.  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Diante do exposto, JULGO PARCIALMENTE PROCEDENTE a presente ação penal para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR o acusado FAGNER CHAGAS DA SILVA, RG 33.714.093, qualificado nos autos, como incurso no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei de Drogas. Esse resultado corresponde à condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “No mérito, pleiteou a absolvição por insuficiência de provas e, subsidiariamente, a desclassificação para o crime do artigo 28 da Lei de Drogas”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa de Fagner o pedido subsidiário de desclassificação para o art. 28. O critério considera suficiente esse pedido, ainda que subsidiário.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Foram arrecadados quarenta e dois invólucros de cocaína, com massa líquida de 15,9 gramas, e três porções de resina contendo tetrahidrocannabinol, com massa líquida de 6,24 gramas.”\nParte da sentença: fundamentação\nRaciocínio: A cocaína está expressamente identificada. A resina contendo THC é haxixe, classificado como “Outra” pela orientação; não há maconha atribuída a Fagner.\nResposta provisória: [\"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Foram arrecadados quarenta e dois invólucros de cocaína, com massa líquida de 15,9 gramas, e três porções de resina contendo tetrahidrocannabinol, com massa líquida de 6,24 gramas.”\nParte da sentença: fundamentação\nRaciocínio: A apreensão atribuída a Fagner é descrita como cocaína e resina contendo THC, sem identificação de maconha. Como maconha não está entre as drogas da pergunta 3, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Foram arrecadados quarenta e dois invólucros de cocaína, com massa líquida de 15,9 gramas, e três porções de resina contendo tetrahidrocannabinol, com massa líquida de 6,24 gramas.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 15,9 gramas de cocaína atribuídos a Fagner. Não há crack na apreensão descrita para ele.\nResposta provisória: 15.9\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A cocaína estava distribuída em quarenta e dois invólucros individualizados, acompanhados de três porções de outra substância entorpecente.” / “Essa investigação deu origem à representação pela busca e apreensão” / “em local objeto de investigação prévia por tráfico”\nParte da sentença: fundamentação\nRaciocínio: Os invólucros individualizados atendem ao critério de droga fracionada ou embalada. A investigação prévia e a referência ao local investigado por tráfico atendem aos critérios de denúncia/investigação prévia e local conhecido pelo tráfico; a sentença não atribui dinheiro apreendido ou petrechos a Fagner.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A vinculação de Fagner a esse material encontra, ainda, correspondência em suas próprias declarações, na fase policial e em Juízo, ocasiões em que admitiu a posse das drogas”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita a admissão de posse feita pelo próprio réu como prova independente dos depoimentos policiais. Pela orientação, a confissão qualificada também basta para responder “Não”.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Os acusados foram presos em flagrante.”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que os acusados foram presos em flagrante, incluindo o réu selecionado.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O réu é primário e não ostenta antecedentes criminais desabonadores”\nParte da sentença: dosimetria\nRaciocínio: Na dosimetria de Fagner, o juiz afirma que ele é primário e não possui antecedentes desabonadores. Isso corresponde a “Não”.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Consequentemente, faculto ao réu o direito de apelar em liberdade, mantendo-se o alvará de soltura e as condições anteriormente impostas.”\nParte da sentença: dosimetria\nRaciocínio: A sentença registra que o alvará de soltura foi mantido para Fagner, indicando que ele não estava preso por este processo quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Destarte, aplico a causa especial de diminuição de pena no patamar de 2/3 (dois terços)”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece os requisitos do art. 33, § 4º, e aplica a redução de dois terços.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “perfazendo a sanção definitiva de 01 (um) ano e 08 (oito) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de um ano e oito meses. Convertendo anos em meses, são 20 meses.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Sâo Paulo, 25~/11/2026”\nParte da sentença: dispositivo\nRaciocínio: A data que consta no fecho da sentença é 25/11/2026; o símbolo após “25” é tratado como erro de digitação, mantendo-se a data indicada.\nResposta provisória: 25/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 15.9,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. 14. Data da sentença\": \"25/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 27065,
+  "tokens_saida": 3478,
+  "custo_usd": 0.005121975000000001
+ },
+ "erro": null,
+ "segundos": 20.7
+}

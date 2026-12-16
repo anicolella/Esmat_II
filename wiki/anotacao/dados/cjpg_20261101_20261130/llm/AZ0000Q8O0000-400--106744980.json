@@ -1,0 +1,41 @@
+{
+ "cd_doc": "AZ0000Q8O0000-400--106744980",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:53:00+00:00",
+ "texto_cortado": false,
+ "caracteres": 22153,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 1.86,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: DIEGO ALMEIDA DO NASCIMENTO  \nFrase que abre a fundamentação: “Eventual arguição de nulidade da busca pessoal não comporta acolhimento.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PROCEDENTE a denúncia para condenar o réu DIEGO ALMEIDA DO NASCIMENTO, qualificado nos autos, por infração ao art. 28, caput, da Lei nº 11.343/2006, ao cumprimento da pena de prestação de serviços à comunidade pelo prazo de um mês, mediante trinta horas de serviços gratuitos, em entidade e segundo condições a serem definidas na fase de execução, na forma do art. 28, inciso II e § 5º, da Lei nº 11.343/2006.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “contra Diego Almeida do Nascimento, por infração ao art. 28, caput, da Lei nº 11.343/2006.” / “julgo PROCEDENTE a denúncia para condenar o réu DIEGO ALMEIDA DO NASCIMENTO [...] por infração ao art. 28, caput, da Lei nº 11.343/2006”\nParte da sentença: relatório e dispositivo\nRaciocínio: A denúncia já imputava o art. 28, e o dispositivo condena por esse artigo. Como não houve imputação pelo art. 33 nem desclassificação de uma imputação por tráfico, o desfecho quanto ao tráfico é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por memorial (fls. 170/172), sustenta que a apreensão de única porção, destinada ao consumo pessoal, justifica a aplicação da mera pena de advertência. Subsidiariamente, requer medidas de duração reduzida e fundamentação individualizada, sem multa inicial”\nParte da sentença: relatório\nRaciocínio: A defesa pediu advertência e, subsidiariamente, medidas reduzidas, mas o trecho não registra pedido de desclassificação. A imputação já era pelo art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “uma porção de cocaína com cerca de 1,86 grama de massa líquida”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína como a droga atribuída ao réu selecionado. Não há outra droga atribuída a ele.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “A substância apreendida nestes autos foi identificada como cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica cocaína, não maconha. A pergunta só se aplica quando maconha consta entre as drogas da pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “uma porção de cocaína com cerca de 1,86 grama de massa líquida” / “uma porção acondicionada em recipiente plástico do tipo eppendorf, com massa bruta aproximada de dois gramas”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença informa 1,86 grama de massa líquida e, na fundamentação, massa bruta aproximada de dois gramas. Pela orientação, prevalece a massa líquida.\nResposta provisória: 1.86\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “na busca pessoal feita no acusado, foram encontrados eppendorfs de cocaína nas cores branca e verde”\nParte da sentença: fundamentação\nRaciocínio: Eppendorfs são embalagens individualizadas e se enquadram em droga fracionada ou embalada. Não atribuo ao réu o dinheiro, a balança ou as denúncias mencionados em relação a outras pessoas.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Na fase policial (fl. 08), Diego Almeida do Nascimento admitiu que portava pequena quantidade de cocaína para consumo próprio.” / “Em juízo (mídia), o réu Diego declarou [...] Confirmou que a porção de cocaína foi apreendida em seu bolso.”\nParte da sentença: fundamentação\nRaciocínio: O juiz menciona confissão do próprio réu, tanto na fase policial quanto em juízo, que é prova independente dos depoimentos policiais segundo o critério da pergunta.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Documento(s) de origem: Comunicação de Prisão em Flagrante: 2540264/2026”\nParte da sentença: relatório\nRaciocínio: A sentença identifica expressamente comunicação de prisão em flagrante, o que atende ao critério de registro de flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “está configurada a reincidência em crime doloso, nos termos do art. 63 do Código Penal.”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência do réu.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “O entendimento firmado pelo Supremo Tribunal Federal no julgamento do RE 635.659 refere-se especificamente ao porte de cannabis sativa para consumo pessoal.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o RE 635.659.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O acusado está em período de prova em livramento condicional.” / “Concedo-lhe, portanto, o direito de recorrer em liberdade”\nParte da sentença: dispositivo\nRaciocínio: O livramento condicional diz respeito a condenações anteriores, e a sentença não afirma que o réu estava preso por este processo. Como a concessão do direito de recorrer em liberdade, sem outra indicação de prisão, não basta para concluir que estava solto, aplica-se “Não informado”.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “julgo PROCEDENTE a denúncia para condenar o réu DIEGO ALMEIDA DO NASCIMENTO [...] por infração ao art. 28, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 não é condenação por tráfico. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “julgo PROCEDENTE a denúncia para condenar o réu DIEGO ALMEIDA DO NASCIMENTO [...] por infração ao art. 28, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A condenação é pelo art. 28, não por tráfico. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Olímpia, 3 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença; convertida para o formato solicitado, é 03/11/2026.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 1.86,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13163,
+  "tokens_saida": 4312,
+  "custo_usd": 0.003801225
+ },
+ "erro": null,
+ "segundos": 26.2
+}

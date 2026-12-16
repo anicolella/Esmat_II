@@ -1,0 +1,41 @@
+{
+ "cd_doc": "HJ00019SP0000-435--125537001",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:30:03+00:00",
+ "texto_cortado": false,
+ "caracteres": 21774,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 4504.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-27"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: SANDRO APARECIDO MARIANO  \nFrase que abre a fundamentação: “Inicialmente, destaco que o ingresso dos policiais no imóvel não padece de ilegalidade.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR SANDRO APARECIDO MARIANO, HENRIQUE MATEUS CORAZIN e EDIVAN RIBEIRO DA CRUZ, qualificados nos autos, como incursos no art. 33, ‘caput’, da Lei nº 11.343/06, às penas, para cada um deles, de 5 anos de reclusão, em regime inicial semiaberto, e 500 dias-multa, no valor unitário de 1/30 do salário mínimo vigente à época dos fatos.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR SANDRO APARECIDO MARIANO, HENRIQUE MATEUS CORAZIN e EDIVAN RIBEIRO DA CRUZ, qualificados nos autos, como incursos no art. 33, ‘caput’, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Sandro pelo art. 33, caput, da Lei nº 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “As Defesas pediram a absolvição dos acusados.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, não pedido defensivo de desclassificação para o art. 28 ou de reconhecimento de uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “A natureza da substância (cocaína) foi atestada no exame complementar.”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica cocaína; não informa apreensão de outra droga.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “A natureza da substância (cocaína) foi atestada no exame complementar.”\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica se maconha estiver entre as drogas apreendidas; a sentença identifica cocaína, mas não maconha.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “O Laudo nº 264.128/2026 (fls. 249/250) aferiu a massa líquida de 3,4 kg do pó branco contido em cinco invólucros (item 1) e de 1,05 kg do pó branco contido em dois invólucros (item 2), totalizando cerca de 4,45 kg.” Também: “Foram apreendidos cerca de 4,45 kg de cocaína (massa líquida), além de cerca de 54 g de cocaína já individualizada.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 4,45 kg de cocaína e acrescenta 54 g de cocaína já individualizada. Convertendo e somando, são 4504 g; não há crack informado.\nResposta provisória: 4504\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Foram apreendidos em sua residência quilos de substância em pó, quatro balanças de precisão, liquidificador, peneira, bacias, quase três mil microtubos vazios destinados ao fracionamento e um rolo de embalagem de máquina industrial.” Também: “A investigação prévia já apontava Sandro como o responsável pelo armazenamento e pela preparação da droga, e a dinâmica observada na campana confirmou a informação recebida.”\nParte da sentença: fundamentação\nRaciocínio: A cocaína já individualizada e os invólucros e microtubos sustentam droga fracionada ou embalada; balanças e demais petrechos também são mencionados. A sentença relata investigação prévia e campana anterior à abordagem, mas não menciona dinheiro apreendido nem caracteriza a residência como local conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Rogério Armentano, policial civil, relatou que [...] Sandro era o responsável por armazenar, misturar e embalar entorpecentes”; “Maicon Murari, policial civil, apresentou versão harmônica.” Também: “O réu Sandro Aparecido Mariano, em seu interrogatório, negou a prática do tráfico”.\nParte da sentença: fundamentação\nRaciocínio: Para Sandro, a sentença atribui autoria aos relatos dos policiais e à apreensão, que não é prova independente de autoria para este critério. A investigação prévia é mencionada, mas não há referência a relatório documental de investigação, confissão, testemunha não policial ou outra prova independente de autoria.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Os réus foram presos em flagrante.”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que Sandro e os corréus foram presos em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Os réus são primários e não ostentam maus antecedentes.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que os réus são primários e não têm maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério dos 40 gramas ou das seis plantas fêmeas, nem o julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Os réus responderam ao processo presos. Mantenho a prisão preventiva de Sandro Aparecido Mariano, Henrique Mateus Corazin e Edivan Ribeiro da Cruz”\nParte da sentença: fundamentação\nRaciocínio: A sentença registra que Sandro respondeu ao processo preso e mantém sua prisão preventiva.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Por isso, afasto o redutor para os três réus.”\nParte da sentença: fundamentação\nRaciocínio: A sentença examina o art. 33, § 4º, e afasta expressamente o redutor para Sandro.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Torno definitiva a pena de 5 anos de reclusão e 500 dias-multa.”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva de Sandro é de 5 anos de reclusão, equivalentes a 60 meses.\nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “Pedreira, 27 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data que consta no fecho da sentença é 27 de novembro de 2026.\nResposta provisória: 27/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 4504,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. 14. Data da sentença\": \"27/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13479,
+  "tokens_saida": 4317,
+  "custo_usd": 0.0038432250000000005
+ },
+ "erro": null,
+ "segundos": 26.4
+}

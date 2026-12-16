@@ -1,0 +1,43 @@
+{
+ "cd_doc": "6C0008BZB0000-50--80076716",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:18:14+00:00",
+ "texto_cortado": false,
+ "caracteres": 14499,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 0.38,
+  "5": 10.54,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": 30.0,
+  "14": "2026-11-26"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: RENAN GUILHERME RODRIGUES DE OLIVEIRA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Frente a todo exposto e considerando o que mais dos autos consta, JULGO PROCEDENTE a ação penal para CONDENAR o Réu RENAN GUILHERME RODRIGUES DE OLIVEIRA pela prática do delito descrito pelo art. 33, caput, c.c §4º da Lei nº 11.343/2006, à pena de 2 (dois) anos e 6 (seis) meses de reclusão, em regime aberto e multa no valor de 250 (duzentos e cinquenta) dias-multa.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a ação penal para CONDENAR o Réu RENAN GUILHERME RODRIGUES DE OLIVEIRA pela prática do delito descrito pelo art. 33, caput, c.c §4º da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, com aplicação do § 4º, o que se enquadra como condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por sua vez, pugnou pela absolvição por falta de provas e formulou pedidos subsidiários em caso de condenação.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição e pedidos subsidiários genéricos, mas não atribui à defesa pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “A variedade da droga apreendida (23 porções de crack, 3 porções de cocaína, 1 porção de maconha e 30 porções de substância não identificadas)”\nParte da sentença: dosimetria\nRaciocínio: O trecho identifica expressamente crack, cocaína e maconha. A substância restante é descrita como não identificada, sem indicação de qual droga seria.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “1 porção de Tetrahidrocanabinol, vulgarmente conhecida como ‘maconha’, com peso líquido de 0,38 grama”\nParte da sentença: relatório\nRaciocínio: A sentença informa o peso líquido da porção de maconha como 0,38 grama; não há outro peso de maconha especificado.\nResposta provisória: 0.38\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “23 pedras de crack, com peso líquido de 9,15 gramas, 3 porções de cocaína, com peso líquido de 1,39 gramas”\nParte da sentença: relatório\nRaciocínio: Somando os pesos líquidos informados para crack e cocaína, 9,15 + 1,39, o total é 10,54 gramas.\nResposta provisória: 10.54\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Diante do fato do local ser conhecido como comércio ilegal de drogas, deliberaram pela abordagem. [...] Em busca pessoal foi encontrado R$ 240,00 (duzentos e quarenta reais) com Renan [...] nela estava 23 porções de crack, 3 pinos de cocaína, 1 saquinho de maconha”\nParte da sentença: fundamentação\nRaciocínio: O trecho menciona local conhecido pelo comércio ilegal, dinheiro encontrado com o réu e drogas divididas em porções, pinos e saquinho. Não menciona balança ou outros petrechos, nem denúncia ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Por fim, o réu confessou os fatos em Juízo.”\nParte da sentença: fundamentação\nRaciocínio: A confissão judicial do réu é prova independente dos depoimentos policiais segundo o critério da pergunta.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “lavrado auto de prisão em flagrante em 25 de julho de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença registra expressamente a lavratura do auto de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Mais uma vez, não há como considerar o réu de outra forma senão primário.”\nParte da sentença: dosimetria\nRaciocínio: O juiz afirma expressamente que o réu é primário e não reconhece reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso” / “Expeça-se alvará de soltura.”\nParte da sentença: cabeçalho e dispositivo\nRaciocínio: A indicação de réu preso e a determinação de expedição de alvará de soltura indicam que ele estava preso antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “aplico a causa de diminuição do § 4º do art. 33 da lei 11.343/06, reduzindo a pena-base em metade (dois terços).”\nParte da sentença: dosimetria\nRaciocínio: O juiz aplica expressamente a causa de diminuição do § 4º, reconhecendo o tráfico privilegiado.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de 2 (dois) anos e 6 (seis) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena final é de 2 anos e 6 meses; convertendo para meses, 24 + 6 = 30.\nResposta provisória: 30\n\n14. Data da sentença\nTrecho: “São Paulo, 26 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 26 de novembro de 2026.\nResposta provisória: 26/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)? [valores permitidos: Condenação por tráfico, Desclassificação para o art. 28, Absolvição, Outro]\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Maconha, Cocaína, Crack, Outra, Não informado]\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 0.38,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 10.54,\n  \"6. 6. Que indícios de comércio a sentença menciona? [múltipla escolha, responda com lista JSON de todas as opções aplicáveis; valores permitidos: Droga fracionada ou embalada, Dinheiro apreendido, Balança ou outros petrechos, Local conhecido de venda, Denúncia anônima ou investigação prévia, Nenhum mencionado]\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante? [valores permitidos: Sim, Não, Não informado]\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes? [valores permitidos: Sim, Não, Não informado]\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida? [valores permitidos: Sim, Não, Não informado]\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)? [valores permitidos: Reconhecido, Afastado, Não discutido]\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 30,\n  \"14. 14. Data da sentença\": \"26/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11571,
+  "tokens_saida": 3783,
+  "custo_usd": 0.0033377249999999997
+ },
+ "erro": null,
+ "segundos": 27.8
+}

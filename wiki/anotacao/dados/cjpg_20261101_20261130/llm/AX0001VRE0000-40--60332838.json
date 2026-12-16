@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AX0001VRE0000-40--60332838",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:21:30+00:00",
+ "texto_cortado": false,
+ "caracteres": 40352,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 684.96,
+  "5": 4076.09,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 81.0,
+  "14": "2026-11-30"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MATHEUS JANKE FRANCISCO  \nFrase que abre a fundamentação: “Fundamento e Decido.”  \nFrase que abre o dispositivo: “Diante do exposto, julgo parcialmente procedente a pretensão para o fim de declarar o acusado MATHEUS JANKE FRANCISCO como incurso no artigo 33, caput, da Lei nº 11.343/06, condenando-o à pena de 06 (seis) anos, 09 (nove) meses e 20 (vinte) dias de reclusão, em regime inicial fechado, e ao pagamento de 680 (seiscentos e oitenta) dias-multa, no piso.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo parcialmente procedente a pretensão para o fim de declarar o acusado MATHEUS JANKE FRANCISCO como incurso no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, da Lei de Drogas.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa sustentou: 1) quanto ao delito do artigo 12 da Lei n. 10.826/03, a absolvição por atipicidade material”; “quanto ao tráfico, que o acusado não exercia liderança, coordenação de ponto de venda, cobrança de usuários ou mercancia direta”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição quanto à arma e argumentos sobre o papel do réu no tráfico, mas não registra pedido da defesa de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “292 eppendorfs contendo cocaína, com peso líquido de 54,6 gramas, quatro tijolos de crack, com peso líquido de 4.021,49 gramas, e três invólucros de maconha, com peso líquido de 684,96 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica expressamente cocaína, crack e maconha entre as drogas apreendidas.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “três invólucros de maconha, com peso líquido de 684,96 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa o peso líquido da maconha em gramas.\nResposta provisória: 684.96\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “292 eppendorfs contendo cocaína, com peso líquido de 54,6 gramas, quatro tijolos de crack, com peso líquido de 4.021,49 gramas”; “além de aproximadamente 1 kg de cafeína, substância utilizada para mistura e aumento do volume da cocaína”\nParte da sentença: fundamentação\nRaciocínio: Somam-se os pesos líquidos expressamente atribuídos à cocaína e ao crack: 54.6 + 4021.49. O aproximadamente 1 kg é identificado na fundamentação como cafeína, por isso não entra na soma.\nResposta provisória: 4076.09\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “292 eppendorfs contendo cocaína”; “R$ 60,00 em espécie”; “aproximadamente 17.700 eppendorfs vazios, balança de precisão, peneira, prato e colher”; “a polícia civil recebeu uma informação de que um ponto de tráfico foi iniciado num cruzamento; foram feitas diligências no referido local e constatou-se que o ponto efetivamente estava em funcionamento”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona droga em eppendorfs, dinheiro, embalagens e outros petrechos, além de informação e diligências investigativas anteriores à busca sobre ponto de tráfico em funcionamento.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “sobretudo, a confissão judicial de Matheus Janke Francisco, que reconheceu expressamente que sabia da existência dos entorpecentes, que os mantinha guardados em sua residência e que receberia R$ 3.000,00 pela guarda”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita confissão judicial do réu como prova de autoria independente dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Matheus Janke Francisco foi autuado em flagrante e conduzido à Cadeia Pública de Santa Ernestina”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que o réu foi autuado em flagrante e conduzido à cadeia.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “ostenta maus antecedentes (1502339-03.2023.8.6.0566) e é reincidente (1500492-30.2022.8.26.0556)”\nParte da sentença: dosimetria\nRaciocínio: A dosimetria reconhece expressamente tanto maus antecedentes quanto reincidência.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao parâmetro de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Mantenho a prisão preventiva, pois permanecem presentes os fundamentos que ensejaram sua decretação”\nParte da sentença: dispositivo\nRaciocínio: A sentença mantém a prisão preventiva do réu.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira fase, não incide a causa de diminuição prevista no art. 33, § 4º, da Lei nº 11.343/06, pois o acusado é reincidente”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente o § 4º e afasta a causa de diminuição em razão da reincidência.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Assim, torno definitiva a pena em 06 (seis) anos, 09 (nove) meses e 20 (vinte) dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva corresponde a 6 anos e 9 meses; desconsiderando os dias, são 72 + 9 = 81 meses.\nResposta provisória: 81\n\n14. Data da sentença\nTrecho: “Americo Brasiliense, 30 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 30 de novembro de 2026.\nResposta provisória: 30/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": 684.96,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 4076.09,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 81,\n  \"14. Data da sentença\": \"30/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 18046,
+  "tokens_saida": 3320,
+  "custo_usd": 0.0039156
+ },
+ "erro": null,
+ "segundos": 22.7
+}

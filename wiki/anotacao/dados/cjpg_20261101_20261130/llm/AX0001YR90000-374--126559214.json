@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AX0001YR90000-374--126559214",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:51:23+00:00",
+ "texto_cortado": false,
+ "caracteres": 28712,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 8.56,
+  "5": 1.77,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-04"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: RIQUELMY CINTRA FIGUEIREDO  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “a) ABSOLVER o réu RIQUELMY CINTRA FIGUEIREDO da imputação da prática do crime de tráfico ilícito de entorpecentes”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação de tráfico, embora o condene por outros crimes.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença informa que houve memoriais, mas não registra pedido da defesa de desclassificação para o art. 28, uso próprio ou consumo pessoal. A declaração do réu de que era usuário não equivale a pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “3 (três) porções da substância tetrahidrocannabinol (maconha), com peso líquido de 2,76 gramas”; “07 (sete) eppendorfs com a substância cocaína, com peso líquido de 1,77 gramas e 06 (seis) porções de tetrahidrocannabinol (maconha), com peso líquido de 5,8 gramas.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui ao réu apreensões de maconha e cocaína, ainda que o absolva da imputação de tráfico.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “3 porções de maconha (massa líquida de 2,76 gramas)” e “seis porções de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 2,76 g para as três porções que caíram das vestes e 5,8 g para as porções de maconha encontradas no outro local. A soma é 8.56 g.\nResposta provisória: 8.56\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “07 (sete) eppendorfs com a substância cocaína, com peso líquido de 1,77 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa 1,77 g de cocaína e não menciona crack. O total informado é 1.77 g.\nResposta provisória: 1.77\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “recebendo denúncias de que o indivíduo RIQUELMY CINTRA FIGUEIREDO estaria praticando o tráfico de drogas”; “local onde as drogas eram supostamente comercializadas”; “03 (três) porções de substância análoga à maconha, já fracionadas e embaladas para comercialização”; “localizaram em poder de RIQUELMY um aparelho telefônico celular e a quantia de R$ 179,50”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona denúncia prévia, um ponto de comercialização, drogas fracionadas e embaladas e dinheiro apreendido com o réu. Não menciona apreensão de balança ou outros petrechos; ao contrário, diz que ele não portava balança.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Os próprios policiais militares admitiram que não presenciaram nenhum ato de comercialização de entorpecentes, venda, entrega ou contato físico prévio do réu com supostos usuários de drogas”; “O laudo pericial realizado no aparelho celular apreendido atestou a impossibilidade de extração lógica de dados”\nParte da sentença: fundamentação\nRaciocínio: A sentença não aponta confissão, testemunha não policial que atribua a droga ao réu ou prova técnica/documental que o vincule aos entorpecentes. As referências a vídeos tratam da distância entre os locais e da resistência, não de prova independente da autoria do tráfico.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Réu Preso”; “determino a imediata expedição de alvará de soltura clausulado”\nParte da sentença: dispositivo\nRaciocínio: A indicação de que o réu estava preso e a determinação de expedição de alvará de soltura confirmam a custódia por este processo.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Diante da primariedade e da ausência de circunstâncias excepcionais a justificar patamar mais gravoso”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente a primariedade do réu; pelo critério indicado, isso corresponde a Não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “no julgamento do Recurso Extraordinário nº 635.659 (Tema 506 da Repercussão Geral)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente tanto o RE 635.659 quanto o Tema 506.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso”; “concedo ao réu o direito de recorrer em liberdade e determino a imediata expedição de alvará de soltura clausulado”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que o réu estava preso e determina a expedição de alvará para soltura.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o réu RIQUELMY CINTRA FIGUEIREDO da imputação da prática do crime de tráfico ilícito de entorpecentes”\nParte da sentença: dispositivo\nRaciocínio: A condenação por tráfico é condição de aplicabilidade desta pergunta, e o dispositivo absolve o réu dessa imputação.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o réu RIQUELMY CINTRA FIGUEIREDO da imputação da prática do crime de tráfico ilícito de entorpecentes”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; neste caso, o réu foi absolvido dessa imputação.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Morro Agudo, 04 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 4 de novembro de 2026.\nResposta provisória: 04/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 8.56,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 1.77,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"04/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14788,
+  "tokens_saida": 3630,
+  "custo_usd": 0.00366335
+ },
+ "erro": null,
+ "segundos": 22.8
+}

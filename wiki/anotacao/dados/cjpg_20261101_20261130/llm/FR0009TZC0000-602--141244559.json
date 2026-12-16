@@ -1,0 +1,44 @@
+{
+ "cd_doc": "FR0009TZC0000-602--141244559",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:27:46+00:00",
+ "texto_cortado": false,
+ "caracteres": 7509,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 49.6,
+  "5": 9.3,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-26"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: ANGELO DA SILVA MUNCK  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a ação penal e condeno ANGELO DA SILVA MUNCK, RG 56606099/SP, às penas de 01(um) ano e 08(oito) meses de reclusão, substituída a pena privativa de liberdade na forma acima estabelecida, e ao pagamento de 166(cento e sessenta e seis) dias-multa, de menor valor, como incurso no artigo 33, §4º, da Lei 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a ação penal e condeno ANGELO DA SILVA MUNCK [...] como incurso no artigo 33, §4º, da Lei 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, com reconhecimento do § 4º. Isso corresponde a condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “o Dr. Defensor postulou pela absolvição do réu por insuficiência de provas e, subsidiariamente, requereu, a desclassificação para o art. 28 da Lei 11.343/06”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente ao defensor pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “16 (dezesseis) porções de Cocaína, com peso líquido de 4,7g [...] 04 (quatro) porções de Tetrahidrocannabinol THC, vulgarmente conhecido como Maconha sob a forma de Skunk [...] 09 (nove) porções de Tetrahidrocannabinol THC, vulgarmente conhecido como Maconha [...] 13 (treze) porções de Tetrahidrocannabinol THC, vulgarmente conhecido como Maconha sob a forma de Ice [...] 29 (vinte e nove) porções de Cocaína sob a forma de Crack [...]”; “7 (sete) comprimidos contendo 4,5g de MDA”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha, cocaína e crack, além de Ice e MDA, que se enquadram em Outra conforme as opções. \nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “04 (quatro) porções de Tetrahidrocannabinol THC, vulgarmente conhecido como Maconha sob a forma de Skunk, com peso líquido de 5,2g [...] 09 (nove) porções de Tetrahidrocannabinol THC, vulgarmente conhecido como Maconha, com peso líquido de 44,4g [...] 13 (treze) porções de Tetrahidrocannabinol THC, vulgarmente conhecido como Maconha sob a forma de Ice, com peso líquido de 2,8g”\nParte da sentença: relatório\nRaciocínio: Somo skunk e maconha (5,2 + 44,4). Conforme a orientação, Ice é extrato e não entra na soma.\nResposta provisória: 49.6\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “16 (dezesseis) porções de Cocaína, com peso líquido de 4,7g [...] e 29 (vinte e nove) porções de Cocaína sob a forma de Crack, com peso líquido de 4,6g”\nParte da sentença: relatório\nRaciocínio: Somo os pesos líquidos de cocaína e crack: 4,7 + 4,6.\nResposta provisória: 9.3\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “avistaram o acusado em uma praça conhecida como ponto de venda de drogas”; “Em revista pessoal, no bolso de sua blusa, foram encontradas 5 porções de substância aparentando ser ‘dry’, 26 porções de crack e a quantia de R$ 105,00 em espécie.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas em porções, dinheiro apreendido e local conhecido como ponto de venda. Não menciona balança ou outros petrechos nem denúncia ou investigação anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O réu, ao ser interrogado em Juízo, admitiu parcialmente a imputação. Disse que as drogas encontradas em sua posse eram destinadas ao seu próprio consumo.”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita admissão parcial do réu em juízo, que constitui prova independente dos depoimentos policiais para este critério.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante, Boletim de Ocorrência, Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença identifica comunicação de prisão em flagrante entre os documentos de origem, o que satisfaz o critério.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “observo que o acusado é primário”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que o réu é primário.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios indicados ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: A determinação de expedição de alvará de soltura indica que o réu estava preso quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Presentes os requisitos do parágrafo 4º, do artigo 33, e levando-se em conta que as circunstâncias judiciais são todas favoráveis, reduzo a pena em dois terços”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece os requisitos do § 4º e aplica a redução de dois terços.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “totalizando 01 (um) ano e 08 (oito) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: Um ano e oito meses correspondem a 20 meses; a substituição da pena não altera esse valor.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Aos 26 de novembro de 2026”; “Data da Audiência: 26/11/2026 às 15:30h”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; aplica-se a data da audiência, conforme a orientação.\nResposta provisória: 26/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 49.6,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 9.3,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. 14. Data da sentença\": \"26/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10022,
+  "tokens_saida": 3021,
+  "custo_usd": 0.002139225
+ },
+ "erro": null,
+ "segundos": 32.4
+}

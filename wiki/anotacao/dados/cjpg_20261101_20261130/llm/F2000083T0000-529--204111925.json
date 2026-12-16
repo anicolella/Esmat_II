@@ -1,0 +1,39 @@
+{
+ "cd_doc": "F2000083T0000-529--204111925",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:13:53+00:00",
+ "texto_cortado": false,
+ "caracteres": 2741,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: DANILO OLIVEIRA SANTOS  \nFrase que abre a fundamentação: “As informações aqui contidas autorizam a inferência de que o sentenciado não possui condições financeiras de arcar com o adimplemento da multa, ainda que de forma parcelada, bem como não possui bens passíveis de penhora para tal fim, sem prejuízo de seu próprio sustento e de seus familiares.”  \nFrase que abre o dispositivo: “Isto posto, reconheço a hipossuficiência econômica e por consequência, DECLARO EXTINTA A MULTA PENAL imposta ao sentenciado DANILO OLIVEIRA SANTOS, no processo a que se refere a presente execução da pena.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DECLARO EXTINTA A MULTA PENAL imposta ao sentenciado DANILO OLIVEIRA SANTOS”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo extingue a multa penal, sem decidir o mérito da imputação de tráfico. A orientação classifica extinção da punibilidade sem mérito como “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não menciona pedido da defesa de desclassificação para o art. 28, uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não informa drogas apreendidas; portanto, aplica-se apenas a opção “Não informado”.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: Maconha não consta entre as drogas informadas na pergunta 3, então esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: Cocaína e crack não constam entre as drogas informadas na pergunta 3, então esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação, a sentença trata da hipossuficiência e da multa, sem mencionar indícios de comércio de drogas. Assim, aplica-se “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “DECLARO EXTINTA A MULTA PENAL imposta ao sentenciado DANILO OLIVEIRA SANTOS”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não é condenação por tráfico nem desclassificação para o art. 28, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A identificação dos documentos de origem menciona comunicação de prisão em flagrante, o que atende ao critério de menção expressa à prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade de maconha ou ao julgamento do STF sobre porte para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se o réu estava preso ou respondia em liberdade quando foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DECLARO EXTINTA A MULTA PENAL imposta ao sentenciado DANILO OLIVEIRA SANTOS”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não é condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “DECLARO EXTINTA A MULTA PENAL imposta ao sentenciado DANILO OLIVEIRA SANTOS”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não é condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Santana de Parnaíba, 13 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 13 de novembro de 2026.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8167,
+  "tokens_saida": 2681,
+  "custo_usd": 0.0023612249999999998
+ },
+ "erro": null,
+ "segundos": 15.4
+}

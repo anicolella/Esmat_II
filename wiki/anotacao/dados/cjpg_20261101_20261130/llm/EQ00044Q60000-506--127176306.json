@@ -1,0 +1,41 @@
+{
+ "cd_doc": "EQ00044Q60000-506--127176306",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:25:50+00:00",
+ "texto_cortado": false,
+ "caracteres": 6941,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Maconha"
+  ],
+  "4": 100.36,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-27"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: Eduardo Borges Barbosa  \nFrase que abre a fundamentação: “É parcialmente procedente a pretensão punitiva Estatal.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo procedente em parte o pedido da Justiça Pública para desclassificar a conduta descrita na denúncia, condenando Eduardo Borges Barbosa como incurso no artigo 28, caput, da Lei nº 11.343/06, à pena de prestação de serviços à comunidade pelo prazo de cinco meses.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo procedente em parte o pedido da Justiça Pública para desclassificar a conduta descrita na denúncia, condenando Eduardo Borges Barbosa como incurso no artigo 28, caput”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica a conduta denunciada como tráfico para o art. 28. Pela orientação, condenar pelo art. 28 configura desclassificação.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “o réu pugnou pela desclassificação da conduta para aquela prevista no artigo 28 da Lei de Drogas”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa, nas alegações finais, o pedido de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “a quantidade de droga apreendida (100,36 g de maconha)”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação identifica a droga apreendida como maconha. Não há menção a outra droga apreendida.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “a quantidade de droga apreendida (100,36 g de maconha)”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 100,36 g de maconha. Convertido para o formato numérico solicitado, o peso é 100.36 gramas.\nResposta provisória: 100.36\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “a quantidade de droga apreendida (100,36 g de maconha)”\nParte da sentença: fundamentação\nRaciocínio: A sentença não identifica cocaína ou crack entre as drogas apreendidas; a única droga identificada é maconha. Como nenhuma das drogas exigidas pela regra de aplicabilidade aparece na pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “não estava dividida em em porções”; “Não há relatos sobre a entrega de objeto a terceiro ou a presença de instrumentos típicos da traficância, como balança de precisão, anotações relativas à contabilidade, dentre outros.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação diz que a droga não estava dividida em porções e não menciona instrumentos típicos encontrados. O tijolo único não conta como droga fracionada ou embalada conforme o critério; os demais indícios listados também não são mencionados na fundamentação ou dosimetria.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Interrogado em Juízo, o réu negou a prática do tráfico de drogas. [...] Naquele dia, comprou a maconha em Ribeirão Preto para levá-la à sua residência.”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz registra a declaração do próprio réu em juízo de que comprou a maconha e a destinava ao consumo pessoal. Essa declaração é prova independente da palavra policial para atribuir a posse da droga ao réu.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Abordado na condução de uma motocicleta, o réu não apresentou resultado positivo para álcool [...] Na busca pessoal, constataram que se tratava de um pequeno tijolo de maconha.”\nParte da sentença: fundamentação\nRaciocínio: A sentença relata a abordagem e a apreensão, mas não afirma que o réu foi preso em flagrante, autuado ou conduzido preso naquele momento. A abordagem, por si só, não satisfaz o critério.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “E, considerando a reincidência (crimes de furto, págs. 65, 66/67, 67, 67/68 e 68) e os maus antecedentes (crime de roubo majorado, págs. 65/66)”\nParte da sentença: fundamentação\nRaciocínio: O juiz reconhece expressamente tanto a reincidência quanto os maus antecedentes.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério dos 40 gramas ou seis plantas, nem o julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura.”\nParte da sentença: dispositivo\nRaciocínio: A ordem de expedição de alvará de soltura é um dos sinais previstos de que o réu estava preso antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “desclassificar a conduta descrita na denúncia, condenando Eduardo Borges Barbosa como incurso no artigo 28, caput”\nParte da sentença: dispositivo\nRaciocínio: O desfecho foi desclassificação para o art. 28, e não condenação por tráfico. A pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “desclassificar a conduta descrita na denúncia, condenando Eduardo Borges Barbosa como incurso no artigo 28, caput”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico; a condenação foi pelo art. 28, com prestação de serviços à comunidade. Portanto, não há pena privativa de liberdade pelo tráfico a informar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Ribeirão Preto, 27 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 27 de novembro de 2026; convertida para o formato solicitado, corresponde a DD/MM/AAAA.\nResposta provisória: 27/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 100.36,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"27/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9558,
+  "tokens_saida": 3316,
+  "custo_usd": 0.0028526
+ },
+ "erro": null,
+ "segundos": 22.8
+}

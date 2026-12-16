@@ -1,0 +1,39 @@
+{
+ "cd_doc": "06001EAF20000-6--203920920",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:30:41+00:00",
+ "texto_cortado": false,
+ "caracteres": 8296,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-09"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MARCOS ROCHA MACHADO  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Isto posto, julgo procedente a ação penal movida contra MARCOS ROCHA MACHADO, qualificado nos autos, e CONDENO-O à pena de 3 meses e 15 dias de detenção, em regime semiaberto, como incurso no art. 307 do Código Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENO-O à pena de 3 meses e 15 dias de detenção, em regime semiaberto, como incurso no art. 307 do Código Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Marcos pelo art. 307 do Código Penal, não pelo art. 33 nem pelo art. 28. Como não houve desfecho de mérito sobre tráfico para ele, aplica-se “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não registra pedido da defesa de desclassificação para o art. 28, uso próprio ou consumo pessoal. A versão de Marcos sobre o motivo de ter fornecido o nome do irmão não é esse pedido.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “tendo durante a abordagem se aproximado o corréu Moisés, o qual se apresentou como familiar de Marcos e tirou dois eppendorfs da boca com uma substância que parecia ser entorpecente”\nParte da sentença: fundamentação\nRaciocínio: A droga é atribuída ao corréu Moisés, e não a Marcos. Como a sentença separa a apreensão por réu, não se atribui a Marcos a droga mencionada para Moisés.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: “tirou dois eppendorfs da boca com uma substância que parecia ser entorpecente”\nParte da sentença: fundamentação\nRaciocínio: A pergunta não se aplica porque a pergunta 3 não identificou maconha entre as drogas atribuídas ao réu selecionado.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “o corréu Moisés, o qual se apresentou como familiar de Marcos e tirou dois eppendorfs da boca com uma substância que parecia ser entorpecente”\nParte da sentença: fundamentação\nRaciocínio: A pergunta não se aplica porque a pergunta 3 não identificou cocaína nem crack entre as drogas atribuídas a Marcos.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “uma viela que dá acesso a uma comunidade conhecida por bailes funk e tráfico de drogas, sendo um local conturbado.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona que a comunidade era conhecida pelo tráfico de drogas, o que corresponde ao critério de local conhecido pelo tráfico. Os eppendorfs são atribuídos ao corréu Moisés, não a Marcos.\nResposta provisória: [\"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Isto posto, julgo procedente a ação penal movida contra MARCOS ROCHA MACHADO, qualificado nos autos, e CONDENO-O à pena de 3 meses e 15 dias de detenção, em regime semiaberto, como incurso no art. 307 do Código Penal.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica a condenação por tráfico ou desclassificação para o art. 28. O desfecho quanto a Marcos foi condenação pelo art. 307 do Código Penal.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “conduzindo então ambos à delegacia.”\nParte da sentença: fundamentação\nRaciocínio: A sentença relata a condução à delegacia, mas não afirma que Marcos foi preso em flagrante, autuado ou recebeu voz de prisão. Pela orientação, a mera abordagem e condução não bastam.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o réu Marcos, ao ser abordado por policiais militares durante um patrulhamento de rotina, atribuiu-se falsa identidade para obter vantagem em proveito próprio, ou seja, se passar por seu irmão Gilmar Rocha Machado, tendo feito isso por estar sendo procurado pela justiça, pois evadiu-se do sistema prisional durante o cumprimento de pena, conforme se extrai ademais da folha de antecedentes de fls. 20/22.”\nParte da sentença: fundamentação\nRaciocínio: Na dosimetria, a sentença reconhece expressamente reincidência e maus antecedentes, fixando a pena-base acima do mínimo por estes últimos.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Faculto ao réu recorrer em liberdade, por haver respondido ao processo nessa condição.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que Marcos respondeu ao processo em liberdade e poderá recorrer nessa condição.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “como incurso no art. 307 do Código Penal.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. Marcos foi condenado pelo art. 307 do Código Penal.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de 3 meses e 15 dias de detenção [...] como incurso no art. 307 do Código Penal.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. A pena indicada é pelo art. 307 do Código Penal, não pelo art. 33.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Paulo, 9 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 9 de novembro de 2026; convertida para o formato solicitado, fica 09/11/2026.\nResposta provisória: 09/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"09/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9833,
+  "tokens_saida": 4230,
+  "custo_usd": 0.003343975
+ },
+ "erro": null,
+ "segundos": 29.2
+}

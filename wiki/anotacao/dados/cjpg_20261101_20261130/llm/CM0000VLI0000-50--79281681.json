@@ -1,0 +1,44 @@
+{
+ "cd_doc": "CM0000VLI0000-50--79281681",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:05:09+00:00",
+ "texto_cortado": false,
+ "caracteres": 27281,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 464.0,
+  "5": 115.9,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-24"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Odiomar Menezes Rodrigues  \nFrase que abre a fundamentação: “Passo a decidir.”  \nFrase que abre o dispositivo: “Do exposto, julgo procedente a ação penal, para condenar os réus Odiomar Menezes Rodrigues, qualificado à fl. 20, Nylranna Maria Pereira dos Santos, qualificado à fl. 25, ambos como incursos nos artigos 33, caput e 35, da Lei 11.343/06, às mesmas penas de oito anos de reclusão, em regime inicial fechado, e mil e duzentos dias multa, calculados em valor unitário mínimo legal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “para condenar os réus Odiomar Menezes Rodrigues, qualificado à fl. 20, Nylranna Maria Pereira dos Santos, qualificado à fl. 25, ambos como incursos nos artigos 33, caput e 35, da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Odiomar expressamente pelo art. 33, caput.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Citados os réus Odiomar Menezes Rodrigues e Nylranna Maria dos Santos (fls. 194 e 259/260), constituíram advogado de defesa que apresentou resposta à acusação”\nParte da sentença: relatório\nRaciocínio: A sentença registra a apresentação de resposta à acusação, mas não informa pedido de desclassificação para o art. 28 nem resposta judicial a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Laudo pericial químico-toxicológico definitivo (fls. 198/201) constatou a presença da substância 5F-ADB [...] da substância cocaína [...] e da substância tetraidrocanabinol (THC)”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica cocaína e 5F-ADB; a sentença também registra 464 gramas de maconha apreendidas. Não marco crack porque o laudo definitivo não o identifica expressamente como tal.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “foram apreendidas 464 gramas de maconha, distribuídas em 649 porções”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa expressamente 464 gramas de maconha. O laudo definitivo informa massa de THC, mas não a identifica como massa de maconha.\nResposta provisória: 464\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “da substância cocaína, acondicionada em invólucros plásticos contendo material sólido petrificado e material sólido particulado, com massa total de 115,9 g”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa massa total de 115,9 g de cocaína; esse é o peso aplicável para a substância identificada no laudo.\nResposta provisória: 115.9\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “apreensão de drogas variadas e prontas para comercialização, tanto nas dependências internas do cômodo ocupado pelos réus como no banheiro adjacente, juntamente com dinheiro e anotações típicas de mercancia ilícita”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas prontas para comercialização, dinheiro e anotações. Também descreve o endereço como “já conhecido como ponto de venda de drogas”.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “a versão inicial da co-ré, que havia incriminado seu marido como traficante”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação considera a versão de Nylranna, corré que não é policial, como prova de autoria contra Odiomar. Portanto, há prova independente dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Os réus foram presos em flagrante”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que os réus foram presos em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Os réus são primários”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que Odiomar é primário; não reconhece reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Os réus foram presos em flagrante, responderam presos ao processo”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que Odiomar respondeu preso ao processo e determina que seja recomendado na prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “não é aplicável a causa especial prevista no § 4º do artigo 33”\nParte da sentença: fundamentação\nRaciocínio: A sentença examina a causa de diminuição e afirma que ela não é aplicável, em razão do reconhecimento da associação para o tráfico.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “para o crime do artigo 33 ‘caput’ em cinco anos de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena do art. 33 é fixada em cinco anos; convertendo anos em meses, são 60 meses. A soma com a pena do art. 35 não é considerada.\nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “São Paulo, 24 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 24 de novembro de 2026.\nResposta provisória: 24/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 464,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 115.9,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. 14. Data da sentença\": \"24/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14253,
+  "tokens_saida": 4937,
+  "custo_usd": 0.004249975
+ },
+ "erro": null,
+ "segundos": 34.8
+}

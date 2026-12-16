@@ -1,0 +1,44 @@
+{
+ "cd_doc": "CM0001GSI0000-50--80198153",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:25:02+00:00",
+ "texto_cortado": false,
+ "caracteres": 32798,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 1072.2,
+  "5": 202.7,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": 50.0,
+  "14": "2026-11-28"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MATHEUS KAUAN LIMA COSTA  \nFrase que abre a fundamentação: “Passo a decidir.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR MATHEUS KAUAN LIMA COSTA incurso nas sanções do artigo 33, caput, c.c. § 4º, da Lei nº 11.343/2006”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR MATHEUS KAUAN LIMA COSTA incurso nas sanções do artigo 33, caput, c.c. § 4º, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, com a incidência do § 4º. Isso corresponde a condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa postula a absolvição do réu ou, subsidiariamente, a desclassificação da conduta para o delito do artigo 28 da Lei nº 11.343/2006”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui expressamente à defesa pedido subsidiário de desclassificação para o art. 28. Portanto, a resposta é afirmativa.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Massa líquida de 1.072,2 g [...] de fragmentos vegetais dessecados [...] nos quais se constatou a presença da substância química Tetrahidrocannabinol (THC)”; “Massa líquida de 134 g [...] com resultado positivo para o alcaloide Cocaína”; “Massa líquida de 68,7 g [...] igualmente resultando positivo para Cocaína (conhecida popularmente como crack)”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica maconha, cocaína em pó e cocaína na forma de crack. As três opções correspondentes se aplicam.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Massa líquida de 1.072,2 g [...] de fragmentos vegetais dessecados [...] nos quais se constatou a presença da substância química Tetrahidrocannabinol (THC)”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa a massa líquida de maconha em gramas. Aplicando a ordem de prioridade indicada, a quantidade é 1072.2 g.\nResposta provisória: 1072.2\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Massa líquida de 134 g [...] com resultado positivo para o alcaloide Cocaína”; “Massa líquida de 68,7 g [...] igualmente resultando positivo para Cocaína (conhecida popularmente como crack)”\nParte da sentença: fundamentação\nRaciocínio: Somam-se a massa de cocaína em pó e a de crack informadas pelo laudo definitivo: 134 + 68.7 = 202.7 g.\nResposta provisória: 202.7\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “local notoriamente conhecido pelo comércio clandestino de drogas”; “1.072,2 g [...] divididos em 380 porções individualizadas”; “A apreensão abrangeu ainda três aparelhos de telefone celular [...] e a quantia em dinheiro trocado no montante de R$ 162,00”; “uma balança de precisão digital”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas divididas em porções, dinheiro apreendido, balança de precisão e local conhecido pelo comércio de drogas. Não há menção a denúncia anônima ou investigação prévia anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Interrogado em juízo, o réu negou a prática do tráfico de drogas”; “As testemunhas arroladas pela defesa, Pedro Henrique Mesquita Siviero e Leonardo Domingos da Silva [...] declararam não ter presenciado a abordagem policial nem o momento da prisão em flagrante.”\nParte da sentença: fundamentação\nRaciocínio: A sentença não registra confissão, testemunha não policial que atribua a droga ao réu ou prova técnica ou documental de autoria. Os depoimentos das testemunhas de defesa são apenas abonadores, e a prova técnica citada comprova a materialidade, não a autoria.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “A materialidade delitiva resta comprovada por meio do auto de prisão em flagrante delito (fls. 01/02)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante. Isso atende ao critério de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o acusado é primário e portador de bons antecedentes.”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que o réu é primário e tem bons antecedentes. Portanto, não reconhece reincidência nem maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “tendo o réu permanecido preso durante todo o curso da ação penal”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que o réu permaneceu preso durante toda a ação penal e nega a ele o direito de recorrer em liberdade.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “condenar [...] nas sanções do artigo 33, caput, c.c. § 4º”; “Aplicando, pois, a fração de redução de 1/6”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece e aplica a causa de diminuição do art. 33, § 4º, na fração de 1/6.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “fixo a pena definitiva de MATHEUS KAUAN LIMA COSTA em 04 anos e 02 meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 4 anos e 2 meses. Convertendo para meses: 4 × 12 + 2 = 50.\nResposta provisória: 50\n\n14. Data da sentença\nTrecho: “São Paulo, 28 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data que consta no fecho da sentença é 28 de novembro de 2026.\nResposta provisória: 28/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": 1072.2,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 202.7,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 50,\n  \"14. Data da sentença\": \"28/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 16439,
+  "tokens_saida": 3054,
+  "custo_usd": 0.003581725
+ },
+ "erro": null,
+ "segundos": 20.1
+}

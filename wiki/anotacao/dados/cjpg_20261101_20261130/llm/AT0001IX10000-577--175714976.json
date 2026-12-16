@@ -1,0 +1,44 @@
+{
+ "cd_doc": "AT0001IX10000-577--175714976",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:47:28+00:00",
+ "texto_cortado": false,
+ "caracteres": 15965,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 230.0,
+  "5": 180.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": "Sim",
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 81.0,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: SAULO CANDIDO DE OLIVEIRA SANTOS  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo a denúncia PROCEDENTE para condenar SAULO CANDIDO DE OLIVEIRA SANTOS, qualificado nos autos, como incurso nas penas do art. 33, caput, da Lei nº 11.343/06, a 06 (seis) anos, 09 (nove) meses e 20 (vinte) dias de reclusão (regime inicial fechado), afora 680 (seiscentos e oitenta) dias-multa, o unitário no piso.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo a denúncia PROCEDENTE para condenar SAULO CANDIDO DE OLIVEIRA SANTOS, qualificado nos autos, como incurso nas penas do art. 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, da Lei nº 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, a seu turno, buscou a absolvição do acusado nos termos do art. 386, VII, do Código de Processo Penal e, subsidiariamente, a desclassificação para delito do art. 28”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “O laudo pericial de fls. 93/94 confirmou que as substâncias apreendidas cuidam-se de cocaína, Tetrahidrocannabinol (THC) e Tricloroetileno, que, como se sabe, são drogas.”; “05 frascos contendo lança-perfume; 230g de maconha, distribuída em 48 porções; 145g de cocaína, distribuída em 91 porções; 35g de crack, distribuído em 51 porções; e 10g de haxixe, distribuído em 09 porções”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação identifica maconha, cocaína e crack, além de lança-perfume e haxixe, que se enquadram em “Outra”. A lista considera a identificação das drogas feita na sentença, em conjunto com a confirmação pericial.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “230g de maconha, distribuída em 48 porções”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa expressamente o peso da maconha em gramas.\nResposta provisória: 230\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “145g de cocaína, distribuída em 91 porções; e 35g de crack, distribuído em 51 porções”\nParte da sentença: fundamentação\nRaciocínio: Somando 145 g de cocaína e 35 g de crack, o total é 180 g.\nResposta provisória: 180\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “conhecido pela ocorrência de tráfico de drogas”; “expressiva quantidade e variedade de drogas [...], todos fracionados”; “folhas de papel contendo anotações relativas à mercancia ilícita de entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona local conhecido pelo tráfico, drogas fracionadas em porções e anotações de contabilidade, estas enquadradas como petrechos. Não menciona dinheiro apreendido nem denúncia ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Durante a entrevista preliminar, o acusado teria admitido que atuava no tráfico de drogas desde as 10 horas da manhã daquele dia”; “a vinculação de SAULO à sacola posteriormente localizada não decorre de mera suposição, mas da concatenação dos elementos colhidos em juízo”\nParte da sentença: fundamentação\nRaciocínio: A admissão é relatada pelos policiais e, portanto, não conta como prova independente da palavra policial segundo o critério da pergunta. As anotações e o laudo são mencionados, mas não como prova documental ou técnica independente que identifique o réu como autor.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório e dispositivo\nRaciocínio: A sentença relata abordagem e apreensão, mas não afirma que o réu foi preso ou autuado em flagrante, nem menciona auto de prisão em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “ante a reincidência (condenação referente ao processo nº 1501158-08.2023, da 3ª Vara Criminal local, com trânsito em julgado para o Ministério Público em 19.09.2023 e para Defesa em 23.09.2023 fl. 54/55)”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência e a utiliza na dosimetria.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhuma\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério das 40 gramas ou das seis plantas fêmeas, nem julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Ainda persistem as razões que determinaram a segregação provisória do agente, afigurando-se a sentença condenatória um plus a desautorizar o apelo em liberdade. Recomende-se onde se encontra.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que persistem as razões da segregação provisória e determina que o réu seja recomendado onde se encontra, indicando que estava preso.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Anoto que devido à reincidência do réu, inaplicável a minorante do § 4º do art. 33”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a minorante do § 4º e afasta sua aplicação em razão da reincidência.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ficando as penas supracitadas definitivamente estabelecidas”; “06 (seis) anos, 09 (nove) meses e 20 (vinte) dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 6 anos e 9 meses; desprezando os dias, são 6 × 12 + 9 = 81 meses.\nResposta provisória: 81\n\n14. Data da sentença\nTrecho: “São José dos Campos, data da assinatura digital.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta, e não há data de audiência indicada na sentença.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 230,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 180,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 81,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 11971,
+  "tokens_saida": 4089,
+  "custo_usd": 0.003540725
+ },
+ "erro": null,
+ "segundos": 24.9
+}

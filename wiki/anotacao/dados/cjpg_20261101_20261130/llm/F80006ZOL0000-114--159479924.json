@@ -1,0 +1,41 @@
+{
+ "cd_doc": "F80006ZOL0000-114--159479924",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:15:56+00:00",
+ "texto_cortado": false,
+ "caracteres": 24298,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 0.15,
+  "6": [
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: VANDEILSON SOARES BARROS  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a ação e, em consequência, declaro VANDEILSON SOARES BARROS como incurso no artigo 28 da Lei nº 11.343/2006 e aplico a pena de advertência, valendo a cópia desta sentença como advertência.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “declaro VANDEILSON SOARES BARROS como incurso no artigo 28 da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Vandeilson pelo art. 28, e não pelo art. 33. Como a sentença não registra que ele tenha sido denunciado por tráfico, não cabe classificar o resultado como desclassificação do art. 33 para o art. 28.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por seu turno, requereu a absolvição, pela atipicidade do fato, em razão da inconstitucionalidade incidental do artigo 28 da Lei 11.343/06, em função da aplicação do princípio da alteridade. Alternativamente, requereu a aplicação da pena mínima de advertência.”\nParte da sentença: relatório\nRaciocínio: A defesa pediu absolvição e, alternativamente, advertência; não pediu desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “VANDEILSON SOARES BARROS trazia consigo, para consumo pessoal, 01 (um) microtubo plástico, tipo ‘Eppendorf’, contendo cocaína, pesando 0,15g”\nParte da sentença: relatório\nRaciocínio: A apreensão atribuída a Vandeilson é cocaína. A sentença distingue essa porção das drogas atribuídas a Osvaldo.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “VANDEILSON SOARES BARROS trazia consigo, para consumo pessoal, 01 (um) microtubo plástico, tipo ‘Eppendorf’, contendo cocaína, pesando 0,15g”\nParte da sentença: relatório\nRaciocínio: A maconha não está entre as drogas atribuídas a Vandeilson na pergunta 3; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “VANDEILSON SOARES BARROS trazia consigo, para consumo pessoal, 01 (um) microtubo plástico, tipo ‘Eppendorf’, contendo cocaína, pesando 0,15g”\nParte da sentença: relatório\nRaciocínio: A sentença atribui a Vandeilson 0,15 g de cocaína e não menciona crack atribuído a ele. A quantidade total é, portanto, 0.15 g.\nResposta provisória: 0.15\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Afirmou que já prendeu outros indivíduos no local, sendo ponto de tráfico.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona o local como ponto de tráfico. Não menciona, na fundamentação ou dosimetria, outro indício aplicável a Vandeilson entre as opções.\nResposta provisória: [\"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O réu Vandeilson Soares Barros afirmou que não se recorda dos fatos.”\nParte da sentença: fundamentação\nRaciocínio: A sentença não cita confissão, testemunha não policial ou prova técnica/documental de autoria. A fala do réu de que não se recorda dos fatos não é confissão, e a confissão informal é relatada apenas pelos policiais.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença identifica comunicação de prisão em flagrante entre os documentos de origem, o que satisfaz o critério indicado.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes. A ausência de menção não permite responder “Não”.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “o Col. Supremo Tribunal Federal ao decidir o Recurso Extraordinário 63659-SP (Tema 506)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente tanto o Tema 506 quanto o recurso extraordinário indicado.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se Vandeilson estava preso ou respondia ao processo em liberdade quando foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “declaro VANDEILSON SOARES BARROS como incurso no artigo 28 da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho quanto a Vandeilson não é condenação por tráfico; assim, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “declaro VANDEILSON SOARES BARROS como incurso no artigo 28 da Lei nº 11.343/2006 e aplico a pena de advertência”\nParte da sentença: dispositivo\nRaciocínio: Vandeilson não foi condenado por tráfico, e a pena aplicada foi advertência. Esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Campinas, 10 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 10 de novembro de 2026.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 0.15,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14026,
+  "tokens_saida": 4059,
+  "custo_usd": 0.0037826
+ },
+ "erro": null,
+ "segundos": 28.9
+}

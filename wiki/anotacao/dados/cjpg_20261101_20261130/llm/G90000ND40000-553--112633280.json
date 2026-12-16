@@ -1,0 +1,41 @@
+{
+ "cd_doc": "G90000ND40000-553--112633280",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:28:30+00:00",
+ "texto_cortado": false,
+ "caracteres": 14873,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 10.61,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-27"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: WILLIAN CESAR GONÇALVES  \nFrase que abre a fundamentação: “FUNDAMENTO e DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, e de tudo o mais que dos autos consta,”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na presente ação penal a fim de condenar WILLIAN CESAR GONÇALVES, como incurso nas penas do artigo 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 28, e não pelo art. 33. Conforme a orientação, condenar pelo art. 28 após imputação de tráfico configura desclassificação.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em alegações finais, o Ministério Público requereu a a desclassificação da imputação para o delito de porte de drogas para consumo pessoal, previsto no artigo 28, caput, da Lei nº 11.343/2006, com aplicação da pena de advertência sobre os efeitos da droga, mesma linha trilhada pela defesa.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa a mesma linha do pedido de desclassificação feito pelo Ministério Público. Isso atende ao critério de pedido de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “48 (quarenta e oito) porções de cocaína com peso bruto de 15,96g, e peso líquido de 10,36g, e 01 (uma) porção de cocaína com peso líquido de 0,25g”; “Sobre a bancada da cozinha havia uma porção maior de crack, em estado bruto”; “foi localizada, rente ao muro, uma trouxa contendo diversas porções de crack.”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença identifica cocaína na descrição da imputação e crack nos relatos sobre as porções encontradas. Como ambos são expressamente mencionados como drogas apreendidas, marco as duas opções.\nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “48 (quarenta e oito) porções de cocaína com peso bruto de 15,96g, e peso líquido de 10,36g, e 01 (uma) porção de cocaína com peso líquido de 0,25g”\nParte da sentença: relatório\nRaciocínio: A sentença não identifica maconha entre as drogas apreendidas. A pergunta só se aplica quando maconha consta na resposta à pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “48 (quarenta e oito) porções de cocaína com peso bruto de 15,96g, e peso líquido de 10,36g, e 01 (uma) porção de cocaína com peso líquido de 0,25g”\nParte da sentença: relatório\nRaciocínio: Somo os pesos líquidos de cocaína informados: 10.36 g + 0.25 g = 10.61 g. A sentença não fornece peso separado para o crack.\nResposta provisória: 10.61\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foi localizada, rente ao muro, uma trouxa contendo diversas porções de crack”; “Na mesma toada foi o depoimento prestado pelo policial militar Rafael Gonçalves Castilho, segundo o qual recebeu denúncia de que o acusado, conhecido pelo apelido de ‘Velho’, iria de Santo Anastácio a Presidente Prudente”; “Antes e depois da prisão chegaram notícias de possível tráfico naquele endereço”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona porções individualizadas, o que indica droga fracionada, e notícias ou denúncia prévia ao patrulhamento. Não marco dinheiro, petrechos ou local conhecido de venda, pois esses elementos não são mencionados na fundamentação como indícios presentes.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ao ser interrogado, o réu negou a propriedade da droga apreendida.”\nParte da sentença: fundamentação\nRaciocínio: Na discussão da autoria, a sentença não cita confissão judicial, testemunha não policial que atribua a droga ao réu, nem prova técnica ou documental de autoria. A afirmação de reconhecimento da droga aparece nos depoimentos policiais e, por isso, não conta como prova independente segundo a orientação.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença identifica entre os documentos de origem uma comunicação de prisão em flagrante, o que atende ao critério de registro expresso do flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “a despeito da reincidência do réu (fls. 80/85)”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência do réu.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério dos 40 gramas ou seis plantas, nem julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Concedo ao réu o direito de apelar em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: A concessão do direito de apelar em liberdade, sem menção a alvará de soltura ou outra indicação da situação prisional anterior, não basta para afirmar que estava preso; conforme a orientação, esse caso é Não informado.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “condenar WILLIAN CESAR GONÇALVES, como incurso nas penas do artigo 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O desfecho é desclassificação para o art. 28, não condenação por tráfico. A pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “condenar WILLIAN CESAR GONÇALVES, como incurso nas penas do artigo 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: A condenação é pelo art. 28, não por tráfico, e a pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Santo Anastacio, 27 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa que foi proferida em audiência; aplico a data indicada no fecho.\nResposta provisória: 27/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 10.61,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"27/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11420,
+  "tokens_saida": 3563,
+  "custo_usd": 0.00320885
+ },
+ "erro": null,
+ "segundos": 22.4
+}

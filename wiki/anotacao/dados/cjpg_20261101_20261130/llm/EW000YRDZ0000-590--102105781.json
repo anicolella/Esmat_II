@@ -1,0 +1,44 @@
+{
+ "cd_doc": "EW000YRDZ0000-590--102105781",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:13:14+00:00",
+ "texto_cortado": false,
+ "caracteres": 24895,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 173.0,
+  "5": 238.4,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-24"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: WALLACY DOS SANTOS DIAS RAMOS  \nFrase que abre a fundamentação: “A pretensão punitiva é procedente.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR WALLACY DOS SANTOS DIAS RAMOS, qualificado nos autos, como incurso no art. 33, caput, da Lei nº 11.343/2006.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR WALLACY DOS SANTOS DIAS RAMOS, qualificado nos autos, como incurso no art. 33, caput, da Lei nº 11.343/2006.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, da Lei nº 11.343/2006.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que a hipótese de posse para consumo próprio está afastada, mas não registra que a defesa tenha pedido a desclassificação para o art. 28. Não se presume um pedido a partir dessa conclusão do juiz.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “O exame definitivo identificou cocaína nos dois primeiros conjuntos de materiais, com massas líquidas de 126,6 g e 111,8 g. No material vegetal, com massa líquida de 173 g, identificou tetrahidrocanabinol (THC) e MDMB-4EN-PINACA.”\nParte da sentença: fundamentação\nRaciocínio: O exame definitivo confirma cocaína nos materiais correspondentes à cocaína em pó e ao crack. O material vegetal contém THC, e MDMB-4EN-PINACA é uma droga sintética; a sentença também identifica as porções como maconha.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “No material vegetal, com massa líquida de 173 g, identificou tetrahidrocanabinol (THC) e MDMB-4EN-PINACA.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa massa líquida de 173 g para o material vegetal identificado com THC. Aplica-se a massa líquida do exame definitivo.\nResposta provisória: 173\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “O exame definitivo identificou cocaína nos dois primeiros conjuntos de materiais, com massas líquidas de 126,6 g e 111,8 g.”\nParte da sentença: fundamentação\nRaciocínio: Somam-se as massas líquidas definitivas dos materiais correspondentes à cocaína e ao crack: 126.6 + 111.8 = 238.4 g.\nResposta provisória: 238.4\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O acusado foi abordado mais à frente. Na revista pessoal, foi encontrado dinheiro, e na sacola havia cocaína, maconha e crack embalados para venda.” / “Ao entrar na via, a equipe viu um indivíduo com uma sacola preta na mão.” / “rua conhecida como ponto de tráfico.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas embaladas para venda, dinheiro encontrado com o réu e local conhecido como ponto de tráfico. Não menciona balança ou outros petrechos, nem denúncia ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Em juízo, WALLACY DOS SANTOS DIAS RAMOS reconheceu a acusação.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita a confissão judicial do réu, que é prova independente dos depoimentos policiais para atribuir-lhe a autoria.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “O auto de prisão em flagrante encontra-se às fls. 1-3.” / “Na audiência de custódia realizada em 29 de dezembro de 2025, a prisão em flagrante foi convertida em prisão preventiva.”\nParte da sentença: relatório\nRaciocínio: A sentença registra expressamente o auto de prisão em flagrante e a conversão do flagrante em prisão preventiva.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O acusado é, portanto, reincidente específico.” / “A reincidência decorre da condenação definitiva por tráfico de drogas no processo nº 1503100-37.2017.8.26.0536.”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência específica e a utiliza na segunda fase da dosimetria.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: nenhuma\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O acusado permaneceu preso durante toda a instrução” / “mantenho a prisão preventiva e nego ao acusado o direito de recorrer em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que o réu permaneceu preso durante a instrução e mantém a prisão preventiva.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “A causa de diminuição não incide.” / “Na terceira fase, não há causas de aumento, sendo inaplicável a causa de diminuição do art. 33, § 4º, da Lei nº 11.343/2006 pelas razões já expostas.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e a afasta em razão da reincidência.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Torno definitivas as penas em 5 (cinco) anos e 10 (dez) meses de reclusão e 583 (quinhentos e oitenta e três) dias-multa.”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 5 anos e 10 meses. Convertida para meses, corresponde a 70 meses.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Esta sentença foi proferida oralmente em audiência.” / “São Vicente, 24 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Como a sentença foi proferida oralmente em audiência, aplica-se a data da sentença indicada no fecho: 24 de novembro de 2026.\nResposta provisória: 24/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 173,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 238.4,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. Data da sentença\": \"24/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14605,
+  "tokens_saida": 2870,
+  "custo_usd": 0.003260475
+ },
+ "erro": null,
+ "segundos": 19.4
+}

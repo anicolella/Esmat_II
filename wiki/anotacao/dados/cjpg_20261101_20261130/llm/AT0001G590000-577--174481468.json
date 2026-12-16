@@ -1,0 +1,43 @@
+{
+ "cd_doc": "AT0001G590000-577--174481468",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:47:20+00:00",
+ "texto_cortado": false,
+ "caracteres": 32222,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-04"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JHONATHA LOPES DE CASTRO  \nFrase que abre a fundamentação: “Trata-se de ação penal pública incondicionada que se destina a apurar a responsabilidade do réu pela prática de conduta que, em tese, estaria a configurar o delito de tráfico de drogas, com a causa de aumento de pena prevista no artigo 40, III da Lei de Drogas, por ter sido cometido nas imediações de estabelecimento hospitalar.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE o pedido da presente ação penal para CONDENAR o réu JHONATHA LOPES DE CASTRO, qualificado às fls. 29, ao cumprimento da pena de 5 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial semiaberto, e ao pagamento de 583 (quinhentos e oitenta e três) dias-multa, por infração ao artigo 33, caput c.c. artigo 40, III, da Lei 11.343/2006.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE o pedido da presente ação penal para CONDENAR o réu JHONATHA LOPES DE CASTRO [...] por infração ao artigo 33, caput c.c. artigo 40, III, da Lei 11.343/2006.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, com a causa de aumento do art. 40, III.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defensoria Pública, por sua vez, em caso de condenação, quanto à dosimetria da pena, pediu: na primeira fase, a fixação da pena-base no mínimo legal; na segunda fase, o reconhecimento da atenuante de confissão espontânea; na terceira fase, almejou a aplicação da causa de diminuição de pena prevista no artigo 33, §4º, da Lei de Drogas, no patamar máximo”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedidos de dosimetria e aplicação do § 4º, mas não atribui à defesa pedido de desclassificação para o art. 28, uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “A perita subscritora do laudo toxicológico concluiu que os materiais apreendidos com o réu eram, de fato, cocaína e tetrahidrocanabinol (THC).” “65 porções de maconha, 40 porções de cocaína e 64 pedras de crack”\nParte da sentença: fundamentação\nRaciocínio: O laudo identifica THC, correspondente à maconha, e cocaína; a fundamentação também identifica expressamente pedras de crack apreendidas com o réu.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “65 porções de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa o número de porções, mas não informa o peso em gramas da maconha.\nResposta provisória:\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “40 porções de cocaína e 64 pedras de crack”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa o número de porções e pedras, mas não informa o peso em gramas de cocaína ou crack.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “porções individualizadas e aptas à pronta venda”; “além da quantia apreendida com o acusado, qual seja, R$ 14,00”; “local já conhecido como ponto de tráfico”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas fracionadas, dinheiro apreendido e local conhecido pela traficância. Não menciona balança ou outros petrechos, nem denúncia anônima ou investigação prévia anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Já, em Juízo, o acusado admitiu a prática do crime”; “A testemunha comum Marcos Vinicius Alves [...] indicou o acusado Jonathan como a pessoa a quem havia entregado o dinheiro”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona a confissão judicial do réu e o relato de uma testemunha que não é policial, provas independentes dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “JHONATHA foi preso em flagrante por tráfico de drogas no mesmo local”; “Por decisão de 31 de julho de 2026 houve a conversão da prisão em flagrante do acusado em preventiva”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante e que a prisão foi convertida em preventiva.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “percebe-se que o réu é primário”; “embora o réu seja primário e sem antecedentes”\nParte da sentença: dosimetria\nRaciocínio: O juiz afirma que o réu é primário e não tem antecedentes; não reconhece reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O apenado, se insatisfeito com a decisão, não poderá recorrer em liberdade”; “Recomende-se o réu no estabelecimento prisional em que se encontra”\nParte da sentença: dispositivo\nRaciocínio: A sentença determina que o réu permaneça custodiado e seja recomendado no estabelecimento prisional em que se encontra.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Ainda, não deve incidir a causa de diminuição de pena prevista no artigo 33, § 4.º, da Lei 11.343/06.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente a causa de diminuição do § 4º e decide afastá-la.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Torno, pois, definitiva a pena em 5 (cinco) anos e 10 (dez) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de cinco anos e dez meses; convertida em meses, corresponde a 70 meses.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “São José dos Campos, 4 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 4 de novembro de 2026.\nResposta provisória: 04/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. Data da sentença\": \"04/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15846,
+  "tokens_saida": 2932,
+  "custo_usd": 0.0034465999999999998
+ },
+ "erro": null,
+ "segundos": 18.3
+}

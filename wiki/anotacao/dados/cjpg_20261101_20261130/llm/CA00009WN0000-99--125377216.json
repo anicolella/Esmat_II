@@ -1,0 +1,41 @@
+{
+ "cd_doc": "CA00009WN0000-99--125377216",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:22:57+00:00",
+ "texto_cortado": false,
+ "caracteres": 32485,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 26.7,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-25"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: ALEXANDRO DE SOUZA VENCESLAU  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, e o mais que dos autos consta, JULGO IMPROCEDENTE a pretensão punitiva deduzida para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER ALEXANDRO DE SOUZA VENCESLAU e GUILHERME RODRIGUES DOS SANTOS, qualificados nos autos, da imputação referente ao crime previsto no artigo 33, \"caput\", da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente Alexandro da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa de Alexandro pugnou, preliminarmente, pelo reconhecimento da nulidade da busca pessoal e veicular por ausência de fundada suspeita e, no mérito, postulou a absolvição em razão da fragilidade das provas, com pedidos subsidiários de dosimetria”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição e pedidos subsidiários de dosimetria, mas não atribui à defesa pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “76 invólucros contendo cocaína, pesando 124,58 gramas (com massa líquida pericial de 26,7 gramas)”\nParte da sentença: relatório\nRaciocínio: A sentença identifica cocaína como a droga apreendida; não identifica outra droga.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “76 invólucros contendo cocaína”\nParte da sentença: relatório\nRaciocínio: A pergunta só se aplica quando maconha consta entre as drogas da pergunta 3; a sentença identifica cocaína, não maconha.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “76 invólucros contendo cocaína, pesando 124,58 gramas (com massa líquida pericial de 26,7 gramas)”\nParte da sentença: relatório\nRaciocínio: A sentença informa massa líquida pericial de 26,7 gramas para a cocaína. Não há crack a somar.\nResposta provisória: 26.7\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Os agentes públicos admitiram que a sacola de papelão não era transparente e que foi necessária a abertura manual do embrulho para visualização das porções de cocaína.”\nParte da sentença: fundamentação\nRaciocínio: A menção a “porções” indica droga fracionada. A sentença afirma que não foram apreendidos dinheiro vultoso ou balança, e não menciona os demais indícios listados.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “ABSOLVER ALEXANDRO DE SOUZA VENCESLAU e GUILHERME RODRIGUES DOS SANTOS, qualificados nos autos, da imputação referente ao crime previsto no artigo 33, \"caput\", da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico ou desclassificação para o art. 28; Alexandro foi absolvido da imputação de tráfico.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença registra comunicação de prisão em flagrante entre os documentos de origem do processo.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O corréu Alexandro possui 42 anos de idade, comprovou atividade laboral lícita e ostenta folha de antecedentes sem condenações criminais anteriores”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa ausência de condenações criminais anteriores, mas não declara expressamente que Alexandro é primário ou tem bons antecedentes, nem reconhece reincidência ou maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não encontrei menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso” / “Expeça-se imediatamente alvará de soltura clausulado em favor do acusado Guilherme Rodrigues dos Santos”\nParte da sentença: relatório e dispositivo\nRaciocínio: A indicação de réu preso não especifica Alexandro, e o alvará de soltura é determinado em favor de Guilherme. A sentença não esclarece se Alexandro estava preso antes da decisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER ALEXANDRO DE SOUZA VENCESLAU e GUILHERME RODRIGUES DOS SANTOS, qualificados nos autos, da imputação referente ao crime previsto no artigo 33, \"caput\", da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica se o desfecho for condenação por tráfico; Alexandro foi absolvido.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER ALEXANDRO DE SOUZA VENCESLAU e GUILHERME RODRIGUES DOS SANTOS, qualificados nos autos, da imputação referente ao crime previsto no artigo 33, \"caput\", da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica se o desfecho for condenação por tráfico; Alexandro foi absolvido, sem pena pelo delito.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Bragança Paulista, 25 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 25 de novembro de 2026; no formato solicitado, DD/MM/AAAA.\nResposta provisória: 25/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 26.7,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"25/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15695,
+  "tokens_saida": 4593,
+  "custo_usd": 0.004258225
+ },
+ "erro": null,
+ "segundos": 30.0
+}

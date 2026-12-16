@@ -1,0 +1,45 @@
+{
+ "cd_doc": "AX0001MQE0000-37--60219051",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:21:19+00:00",
+ "texto_cortado": false,
+ "caracteres": 38718,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 887.4,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-18"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: CARLOS EDUARDO PERRE RUFINO  \nFrase que abre a fundamentação: “FUNDAMENTAMENTO E DECIDO. A presente ação penal deve ser julgada parcialmente acolhida.”  \nFrase que abre o dispositivo: “Ante o exposto e por tudo mais que dos autos consta, JULGO PROCEDENTE EM PARTE a presente ação penal, na medida em que:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVO os réus CARLOS EDUARDO PERRE RUFINO e WESLLEY THIAGO ALVES TAVARES das imputações descritas nos artigos 33, caput, e 35, caput, c.c. artigo 40, inciso III, todos da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente Carlos Eduardo da imputação do art. 33. Assim, o desfecho é absolvição.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defensoria Pública, em debates orais em favor do acusado CARLOS EDUARDO PERRE RUFINO, pugnou pela sua absolvição quanto ao crime de tráfico de drogas, por fragilidade probatória”\nParte da sentença: relatório\nRaciocínio: Para Carlos Eduardo, a defesa pediu absolvição e, subsidiariamente, pedidos relativos à pena; não pediu desclassificação para o art. 28. A tese de desclassificação mencionada na sentença foi apresentada pela defesa de Gabriel.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “tijolos e porções de maconha, comprimidos de ecstasy/MDA, sementes e cigarros eletrônicos contendo THC”; “duas balanças de precisão com resquícios de cocaína e THC”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona maconha e substâncias adicionais (MDA e THC), que se enquadram em “Outra”. Também menciona resíduos de cocaína. Não há menção a crack.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “03 (três) porções de ‘maconha’ em forma de ‘tijolos’ (peso líquido de 846,54g); e 14 (quatorze) porções fracionadas de ‘maconha’ (peso líquido de 40,86g)”\nParte da sentença: relatório\nRaciocínio: Somam-se as massas líquidas das porções de maconha: 846.54 + 40.86 = 887.4 gramas.\nResposta provisória: 887.4\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “duas balanças de precisão com resquícios de cocaína e THC”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona resíduos de cocaína, mas não informa o peso. Não há peso de crack informado.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “tijolos e porções de maconha”; “apetrechos destinados ao fracionamento e preparo de drogas (duas balanças de precisão, liquidificador contendo resquícios de drogas, plástico filme, papel seda e etiquetas adesivas)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona porções individualizadas e petrechos associados ao preparo e fracionamento. Não atribui dinheiro apreendido a Carlos Eduardo e afirma que o local não era conhecido como ponto de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “a autorização judicial de quebra de sigilo de dados telefônicos [...] não logrou êxito em angariar nenhum elemento de vinculação dos acusados ao tráfico”; “Não havendo prova segura de atos de mercancia, posse compartilhada ou domínio do fato quanto a Carlos Eduardo e Weslley Thiago”\nParte da sentença: fundamentação\nRaciocínio: Para Carlos Eduardo, a sentença não aponta confissão, testemunha não policial ou prova técnica/documental independente que o vincule à droga. A confissão informal atribuída a Gabriel pelos policiais não conta como prova independente de autoria de Carlos.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Durante a audiência de custódia, a prisão em flagrante dos acusados WESLLEY e GABRIEL foram convertidas em preventiva, enquanto CARLOS EDUARDO obteve a liberdade provisória”\nParte da sentença: relatório\nRaciocínio: A sentença registra a prisão em flagrante no caso e informa que Carlos Eduardo obteve liberdade provisória na audiência de custódia.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: Carlos Eduardo foi absolvido e a sentença não discute reincidência nem maus antecedentes em relação a ele. Não se presume a resposta a partir do silêncio.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “revogo as medidas cautelares diversas da prisão impostas a Carlos Eduardo Perre Rufino”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que Carlos Eduardo estava submetido a medidas cautelares diversas da prisão e revoga essas medidas. Portanto, não estava preso por este processo quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVO os réus CARLOS EDUARDO PERRE RUFINO e WESLLEY THIAGO ALVES TAVARES das imputações descritas nos artigos 33, caput, e 35, caput”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. Carlos Eduardo foi absolvido da imputação do art. 33.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVO os réus CARLOS EDUARDO PERRE RUFINO e WESLLEY THIAGO ALVES TAVARES das imputações descritas nos artigos 33, caput, e 35, caput”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. Carlos Eduardo foi absolvido da imputação do art. 33.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Araraquara, 18 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de que a sentença tenha sido proferida em audiência; aplica-se a data que consta no fecho.\nResposta provisória: 18/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 887.4,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"18/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 17747,
+  "tokens_saida": 5347,
+  "custo_usd": 0.0048917249999999995
+ },
+ "erro": null,
+ "segundos": 35.5
+}

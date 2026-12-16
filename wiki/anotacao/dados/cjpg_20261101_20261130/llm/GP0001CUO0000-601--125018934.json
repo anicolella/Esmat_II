@@ -1,0 +1,40 @@
+{
+ "cd_doc": "GP0001CUO0000-601--125018934",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:24:23+00:00",
+ "texto_cortado": false,
+ "caracteres": 10344,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 46.8,
+  "5": 48.1,
+  "6": [
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Renan Henrique Moreira Lima  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Posto isso, JULGO PROCEDENTE EM PARTE A DENÚNCIA”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “condeno Renan Henrique Moreira Lima por infração ao Artigo 35, caput, da Lei n° 11.343/2006” (ou: nenhum trecho encontrado)\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Renan pelo art. 35, não pelo art. 33. Como o desfecho quanto à imputação de tráfico não é condenação, absolvição ou desclassificação para o art. 28, a opção é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “a Defesa do réu Renan Moreia Lima pela absolvição por insuficiência de provas ou atipicidade da conduta.”\nParte da sentença: relatório\nRaciocínio: O pedido atribuído à defesa foi de absolvição por insuficiência de provas ou atipicidade, sem pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “mantinham em depósito, para fins de tráfico, a quantia total de 48,1g (quarenta e oito gramas e um decigrama) de cocaína e 46,8g (quarenta e seis gramas e oito decigramas) de maconha”; “Esta droga pertencia a Renan, conforme confessado por ele.”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença informa cocaína e maconha na apreensão total e atribui a droga encontrada a Renan. Como não separa quantidades por réu, considera-se a apreensão total.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “46,8g (quarenta e seis gramas e oito decigramas) de maconha”\nParte da sentença: relatório\nRaciocínio: A sentença informa 46,8 g de maconha e não apresenta quantidade diferente ou separada para Renan. Usa-se a apreensão total, conforme a orientação.\nResposta provisória: 46.8\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “48,1g (quarenta e oito gramas e um decigrama) de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença informa 48,1 g de cocaína; não há crack mencionado. A quantidade aplicável é, portanto, 48,1 g.\nResposta provisória: 48.1\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “a expedição do mandado foi feita por que havia ocorrido um homicídio em que uma mulher havia sido morta por dívida de drogas. E, o nome de Renan e de Expedito estavam sendo citados como envolvidos nesse homicídio.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação relata a expedição de mandado após informações anteriores que citavam Renan e Expedito, o que se enquadra como investigação prévia. Não são mencionados outros indícios listados na pergunta.\nResposta provisória: [\"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 é “Outro”, pois Renan foi condenado apenas pelo art. 35, e não condenado por tráfico nem desclassificado para o art. 28. Assim, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não afirma que Renan foi preso em flagrante, autuado ou conduzido preso no momento da apreensão. A informação de que respondeu solto não confirma nem exclui uma prisão em flagrante anterior.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “tendo em vista os antecedentes do réu, demonstrando personalidade do inadaptado social, servindo a certidão de fls. 145/147 como mau antecedente”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a existência de mau antecedente e o considera na fixação da pena-base.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O réu, entretanto, poderá apelar em liberdade, pois respondeu solto a este processo.”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que Renan respondeu solto ao processo e poderá apelar em liberdade. Isso indica que não estava preso por este processo quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “condeno Renan Henrique Moreira Lima por infração ao Artigo 35, caput, da Lei n° 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Renan não foi condenado por tráfico, mas pelo art. 35. Pela regra de aplicabilidade, esta pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “condeno Renan Henrique Moreira Lima por infração ao Artigo 35, caput, da Lei n° 11.343/2006 à pena de 03 (três) anos e 06 (seis) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena indicada é pelo art. 35, não pelo art. 33. Como não houve condenação por tráfico, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 10 de novembro de 2026, às 14:30h, na sala de audiências da 2ª Vara do Foro de Socorro”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; aplica-se a data da audiência, conforme a orientação.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 46.8,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 48.1,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10401,
+  "tokens_saida": 4059,
+  "custo_usd": 0.0033294749999999997
+ },
+ "erro": null,
+ "segundos": 26.8
+}

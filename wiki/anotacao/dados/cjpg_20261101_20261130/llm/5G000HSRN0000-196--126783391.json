@@ -1,0 +1,41 @@
+{
+ "cd_doc": "5G000HSRN0000-196--126783391",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:33:33+00:00",
+ "texto_cortado": false,
+ "caracteres": 9414,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 0.7,
+  "5": 4.3,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: LUCAS HENRIQUE RODRIGUES ROSA  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva, a fim de condenar LUCAS HENRIQUE RODRIGUES ROSA, qualificado nos autos, como incurso nas penas do art. 28 da Lei 11.343/06, à pena de medida educativa de ADVERTÊNCIA sobre os efeitos das drogas.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “a fim de condenar LUCAS HENRIQUE RODRIGUES ROSA, qualificado nos autos, como incurso nas penas do art. 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 28, não pelo art. 33. Conforme a orientação, condenar pelo art. 28 diante da denúncia por tráfico corresponde à desclassificação.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, por sua vez, pugnou pela absolvição do acusado, sustentando insuficiência probatória. [...] Pugnou pela desclassificação da infração para o porte de drogas para uso pessoal.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa pedido de desclassificação para porte para uso pessoal, que corresponde ao art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “foi DETECTADA a presença da substância METIL BENZOIL ECGONINA (COCAÍNA)” e “foi DETECTADA a presença de TETRAHIDROCANABINOL (THC), princípio ativo do vegetal ‘Cannabis sativa,L’ (maconha).”\nParte da sentença: fundamentação\nRaciocínio: O laudo identifica cocaína e THC de Cannabis sativa, descrita na sentença como maconha. Não há indicação de crack ou de outra droga.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “0,7g (zero gramas e setecentos miligramas) da substância TETRAHIDROCANABINOL (THC), canabinoide extraído do vegetal Cannabis sativa L”\nParte da sentença: relatório\nRaciocínio: A sentença informa 0,7 grama de THC extraído de Cannabis sativa. Como não apresenta peso distinto no trecho do laudo, registro a quantidade informada para a substância.\nResposta provisória: 0.7\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “4,3g (quatro gramas e trezentos miligramas) da substância METIL BENZOIL ECGONINA, alcaloide extraído do vegetal Erythroxylum coca”\nParte da sentença: relatório\nRaciocínio: A sentença informa 4,3 gramas de cocaína; não menciona crack. Assim, a soma das quantidades informadas é 4,3 gramas.\nResposta provisória: 4.3\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “No cumprimento da ordem, foram encontradas uma porção de cocaína e outra de maconha.” Também: “a diligência policial que resultou na apreensão das substâncias foi deferida nos nº 1500080-10.2025.8.26.0196, cujo objeto era a apuração de crime patrimonial de furto.”\nParte da sentença: fundamentação\nRaciocínio: A menção a porções atende ao critério de droga fracionada ou individualizada. A sentença também menciona mandado de busca anterior à abordagem, embora ligado à apuração de furto, e a orientação inclui mandado de busca prévio nessa categoria.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Sobre os fatos analisados nestes autos, disse que a droga apreendida se destinava ao próprio uso do acusado.”\nParte da sentença: fundamentação\nRaciocínio: O juiz registra a versão do próprio réu de que a droga apreendida se destinava ao seu uso. A autoria, portanto, não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “A prisão em flagrante foi convertida em prisão preventiva em 16 de janeiro de 2025”\nParte da sentença: relatório\nRaciocínio: A conversão da prisão em flagrante em preventiva é menção expressa à ocorrência de flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Ressaltou a habitualidade criminosa do réu e destacou sua reincidência.”\nParte da sentença: relatório\nRaciocínio: A referência à reincidência aparece como alegação do Ministério Público, não como reconhecimento do juiz. A sentença não reconhece reincidência ou maus antecedentes na dosimetria.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “A prisão preventiva foi revogada em 23 de janeiro de 2025”\nParte da sentença: relatório\nRaciocínio: A sentença informa que a prisão preventiva foi revogada e não registra prisão posterior por este processo. Portanto, a informação disponível indica que o réu não estava preso quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “a fim de condenar LUCAS HENRIQUE RODRIGUES ROSA, qualificado nos autos, como incurso nas penas do art. 28 da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O desfecho foi desclassificação para o art. 28, não condenação por tráfico; pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de medida educativa de ADVERTÊNCIA sobre os efeitos das drogas.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não condena por tráfico e impõe medida educativa do art. 28. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Franca, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença, antes da assinatura digital, é 11 de novembro de 2026.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 0.7,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 4.3,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10432,
+  "tokens_saida": 4396,
+  "custo_usd": 0.00350185
+ },
+ "erro": null,
+ "segundos": 29.1
+}

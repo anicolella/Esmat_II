@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CA0000BI40000-99--125240710",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:57:15+00:00",
+ "texto_cortado": false,
+ "caracteres": 31068,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 384.0,
+  "5": 90.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Não informado",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 72.0,
+  "14": "2026-11-17"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: WELLYSON WANDERLEY CARVALHO DUDA  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, e o mais que dos autos consta, JULGO PARCIALMENTE PROCEDENTE a presente ação penal, para o fim de:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “b) CONDENAR WELLYSON WANDERLEY CARVALHO DUDA, qualificado nos autos, como incurso nas sanções do artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, da Lei nº 11.343/2006.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, por sua vez, requereu a absolvição do acusado quanto ao crime de posse de munição (artigo 12 da Lei nº 10.826/2003), com fundamento no artigo 386, inciso III, do Código de Processo Penal, pela atipicidade material decorrente da insignificância da conduta. Em relação ao tráfico de drogas, postulou o afastamento da causa de aumento do artigo 40, inciso III, da Lei nº 11.343/2006.”\nParte da sentença: relatório\nRaciocínio: Os pedidos defensivos descritos são de absolvição quanto à posse de munição e de afastamento da causa de aumento. Não há pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Os laudos de exame químico-toxicológico definitivos (fls. 111/113, 114/116, 117/119, 120/122 e 123/125) descreveram e concluíram que as substâncias analisadas são maconha e haxixe (presença de tetrahidrocannabinol - THC), cocaína e lança-perfume (presença de tricloroetileno)”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica maconha e cocaína, além de haxixe e lança-perfume, que se enquadram na opção “Outra”. Não há menção a crack.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “384 gramas de maconha divididos em porções avulsas e tablete”\nParte da sentença: dosimetria\nRaciocínio: A sentença informa 384 gramas de maconha; não se somam o haxixe nem outras substâncias.\nResposta provisória: 384\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “90 gramas de cocaína acondicionados em 60 pinos”\nParte da sentença: dosimetria\nRaciocínio: A sentença informa 90 gramas de cocaína e não menciona crack. Portanto, a soma das drogas consideradas nesta pergunta é 90 gramas.\nResposta provisória: 90\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A expressiva quantidade e variedade dos entorpecentes recolhidos, a forma de fracionamento em dezenas de porções individuais, a concomitante apreensão de balança de precisão e de cadernos com detalhada contabilidade da mercancia ilícita demonstram, com clareza, a finalidade de difusão a consumo alheio.”; “após prévias investigações que apontavam a prática de tráfico de drogas no imóvel”; “foram apreendidos os entorpecentes fracionados e prontos para distribuição, uma balança de precisão, embalagens plásticas, nove folhas com anotações típicas da mercancia ilícita”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona drogas fracionadas, balança e anotações/embalagens, além de investigação prévia. Não relata dinheiro apreendido nem caracteriza o local como ponto conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O acusado em seu interrogatório admitiu a prática delitiva e se mostrou arrependido.”\nParte da sentença: fundamentação\nRaciocínio: O juiz registra a admissão do réu em interrogatório, que constitui prova de autoria independente dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Réu Preso”\nParte da sentença: relatório\nRaciocínio: A sentença identifica expressamente o réu como preso.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Por outro lado, constata-se a presença da agravante da reincidência (artigo 61, inciso I, do Código Penal), devidamente comprovada pela certidão de distribuição criminal de fls. 162/164, que atesta condenação anterior definitiva transitada em julgado por tráfico de drogas”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência e a utiliza na dosimetria.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério de 40 gramas ou seis plantas fêmeas, nem o julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O sentenciado não poderá apelar em liberdade”; “Recomende-se o réu no estabelecimento prisional em que se encontra recolhido.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que o réu se encontra recolhido e determina sua recomendação no estabelecimento prisional.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Inviável, outrossim, a aplicação do redutor previsto no § 4º do artigo 33 da Lei nº 11.343/2006, tendo em vista que o condenado é comprovadamente reincidente, ausente requisito legal indispensável para a concessão da benesse.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina o redutor do § 4º e nega sua aplicação em razão da reincidência.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Assim, à míngua de outras causas modificadoras, fixo a reprimenda definitiva em 6 (seis) anos de reclusão e 600 (seiscentos) dias-multa.”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico é de seis anos de reclusão; convertendo anos em meses, 6 × 12 = 72.\nResposta provisória: 72\n\n14. Data da sentença\nTrecho: “Bragança Paulista, 17 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença e corresponde ao formato exigido DD/MM/AAAA.\nResposta provisória: 17/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 384,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 90,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 72,\n  \"14. Data da sentença\": \"17/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 16076,
+  "tokens_saida": 3069,
+  "custo_usd": 0.00354385
+ },
+ "erro": null,
+ "segundos": 18.4
+}

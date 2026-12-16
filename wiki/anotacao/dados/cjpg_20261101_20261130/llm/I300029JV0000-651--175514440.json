@@ -1,0 +1,43 @@
+{
+ "cd_doc": "I300029JV0000-651--175514440",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:30:19+00:00",
+ "texto_cortado": false,
+ "caracteres": 10380,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 2.32,
+  "6": [
+   "Droga fracionada ou embalada"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {
+  "14": "data inválida: Não informado"
+ },
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: MARCO ANTONIO ESCALAMBRA DOS SANTOS  \nFrase que abre a fundamentação: “Fundamento e Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE o pedido formulado na denúncia, fazendo-o para condenar MARCO ANTONIO ESCALAMBRA DOS SANTOS, qualificado nos autos, como incurso no artigo 28, caput, da Lei nº 11.343/06, à pena de ADVERTÊNCIA SOBRE OS EFEITOS DAS DROGAS, prevista no artigo 28, inciso I, da Lei nº 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “para condenar MARCO ANTONIO ESCALAMBRA DOS SANTOS [...] como incurso no artigo 28, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 28, mas a denúncia também o imputava pelo art. 28, não pelo art. 33. Portanto, não houve desclassificação de uma imputação por tráfico.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa requereu a absolvição por insuficiência probatória, com aplicação do princípio do in dubio pro reo. Subsidiariamente, postulou a fixação da sanção no mínimo legal e a aplicação das consequências jurídicas mais favoráveis.”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui à defesa pedidos de absolvição e de sanção mais favorável, mas não de desclassificação para o art. 28 ou de reconhecimento de uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Os exames periciais concluíram que o material apreendido correspondia a nove porções de cocaína, acondicionadas em microtubos plásticos, com massa líquida total de 2,32g”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica expressamente cocaína como a substância apreendida.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “nove porções de cocaína, acondicionadas em microtubos plásticos, com massa líquida total de 2,32g”\nParte da sentença: fundamentação\nRaciocínio: A droga indicada na pergunta 3 é cocaína, não maconha; aplica-se a regra de inaplicabilidade.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “massa líquida total de 2,32g”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa massa líquida de 2,32 g de cocaína e não menciona crack. Assim, o total de cocaína e crack é 2.32 gramas.\nResposta provisória: 2.32\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram encontrados 09 (nove) pinos de substância com características de cocaína”\nParte da sentença: fundamentação\nRaciocínio: A menção a nove pinos indica droga fracionada ou embalada, critério expressamente previsto na orientação. A sentença não menciona os demais indícios listados.\nResposta provisória: [\"Droga fracionada ou embalada\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O réu prestou declarações perante a autoridade policial e, na ocasião, voluntariamente, admitiu que trazia consigo a sacola plástica contendo os 09 (nove) microtubos de cocaína”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, o juiz cita a admissão extrajudicial do réu sobre posse e aquisição da droga. A confissão é prova independente para esta pergunta, ainda que tenha ocorrido na delegacia.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença narra a abordagem e a apreensão, mas não afirma que o réu foi preso, autuado ou conduzido em flagrante. Pela orientação, a mera narração da abordagem não basta.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o acusado, que é primário e não ostenta antecedentes criminais desfavoráveis”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente que o réu é primário e não tem antecedentes criminais desfavoráveis.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “A controvérsia constitucional resolvida pelo Supremo Tribunal Federal quanto ao porte de cannabis para consumo pessoal não se aplica à hipótese, pois a substância apreendida neste processo é cocaína.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona o julgamento do STF sobre porte de cannabis para consumo pessoal, mesmo sem indicar o número do Tema ou do recurso.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Como a pena aplicada não importa no cárcere, bem como considerando a insubsistência dos requisitos insculpidos nos artigos 312 e 313, ambos do Código de Processo Penal, concedo ao réu o direito de recorrer em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: A concessão do direito de recorrer em liberdade, sem alvará ou outra indicação sobre a situação prisional antes da sentença, não permite concluir que o réu estivesse preso; a orientação classifica esse caso como não informado.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “para condenar MARCO ANTONIO ESCALAMBRA DOS SANTOS [...] como incurso no artigo 28, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O desfecho da pergunta 1 não é condenação por tráfico; por isso, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à pena de ADVERTÊNCIA SOBRE OS EFEITOS DAS DROGAS, prevista no artigo 28, inciso I, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O réu não foi condenado por tráfico, e a pena indicada é a advertência prevista no art. 28, não uma pena privativa de liberdade por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Valparaíso/SP, data da assinatura digital.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta de prolação ou assinatura, apenas indica que a data é a da assinatura digital.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 2.32,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"Não informado\"\n}",
+ "uso": {
+  "tokens_entrada": 10414,
+  "tokens_saida": 3276,
+  "custo_usd": 0.0029395999999999997
+ },
+ "erro": null,
+ "segundos": 21.5
+}

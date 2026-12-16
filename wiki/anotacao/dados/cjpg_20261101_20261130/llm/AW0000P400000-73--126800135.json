@@ -1,0 +1,44 @@
+{
+ "cd_doc": "AW0000P400000-73--126800135",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:48:18+00:00",
+ "texto_cortado": false,
+ "caracteres": 58086,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Crack"
+  ],
+  "4": 4.01,
+  "5": 0.23,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 93.0,
+  "14": "2026-11-12"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JHONATAN RAFAEL DE OLIVEIRA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante todo o exposto e tudo o mais que dos autos consta, JULGO PROCEDENTE a ação”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “para condenar JHONATAN RAFAEL DE OLIVEIRA, RG: 63.614.643, à pena de 11 anos, 03 meses e 10 dias de reclusão, no regime inicial fechado”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado e, ao final, identifica os artigos 33 e 35 da Lei 11.343/06. Portanto, houve condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Não há que se falar em desclassificação para o crime no artigo 28”\nParte da sentença: fundamentação\nRaciocínio: O juiz responde expressamente à tese de desclassificação para o art. 28. Pela orientação, essa resposta à tese defensiva é suficiente para registrar o pedido.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “foram encontrados com JHONATAN uma porção de crack, pesando 0,23 g, uma porção de maconha, pesando 4,01 g”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui ao réu selecionado maconha e crack. Não atribui a ele cocaína em pó ou outra droga nesse trecho.\nResposta provisória: [\"Maconha\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “uma porção de maconha, pesando 4,01 g”\nParte da sentença: fundamentação\nRaciocínio: A sentença especifica a quantidade de maconha apreendida com Jhonatan. Como a apreensão está separada por réu, aplica-se o peso individual.\nResposta provisória: 4.01\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “uma porção de crack, pesando 0,23 g”\nParte da sentença: fundamentação\nRaciocínio: Para Jhonatan, a sentença informa 0,23 g de crack e não atribui cocaína em pó a ele. Assim, soma-se apenas a quantidade de crack indicada.\nResposta provisória: 0.23\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram encontrados com JHONATAN uma porção de crack [...] uma porção de maconha [...] e R$ 55,00 em espécie”; “uma balança eletrônica de precisão”; “O bairro é conhecido por vários pontos de tráfico”; “a equipe policial vinha recebendo frequentes denúncias acerca da traficância”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona porções individualizadas, dinheiro apreendido, balança, pontos de tráfico conhecidos no bairro e denúncias prévias. Cada elemento corresponde a uma opção de indício de comércio prevista na pergunta.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Na fase policial, o réu JHONATAN RAFAEL DE OLIVEIRA disse que: ‘Eu não tenho nada, senhor, não tinha nada’”; “Em juízo, o réu Jhonatan Rafael de Oliveira disse que só tinha porções de maconha para consumo.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação cita declarações do próprio réu, embora sejam negativas e não constituam confissão. A existência dessa prova independente da palavra policial basta para responder “Não”.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “foram denunciados”; “A materialidade delitiva restou evidenciada através do auto de prisão em flagrante”; “foi dada voz de prisão aos mesmos”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença menciona o auto de prisão em flagrante e relata que foi dada voz de prisão aos envolvidos após a abordagem.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “reputo inaplicável o redutor previsto no artigo 33, § 4º, da Lei nº 11.343/06, devido aos maus antecedentes”\nParte da sentença: dosimetria\nRaciocínio: Na dosimetria de Jhonatan, o juiz afirma expressamente a existência de maus antecedentes ao afastar o redutor.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “nego aos réus o direito de recorrer em liberdade [...] bem como por já se encontrarem presos e, por maior razão agora, assim deverão permanecer.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo declara que os réus já se encontravam presos e determina que permaneçam presos.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “reputo inaplicável o redutor previsto no artigo 33, § 4º, da Lei nº 11.343/06, devido aos maus antecedentes e natureza das drogas, e forma de acondicionamento dos entorpecentes”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente o redutor do § 4º e o considera inaplicável para Jhonatan.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “aumento a pena em 1/6 para resultar em 07 anos, 09 meses e 10 dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: Essa é a pena do art. 33 após a terceira fase, antes da soma com o art. 35. Convertendo anos e meses, 7 × 12 + 9 = 93 meses.\nResposta provisória: 93\n\n14. Data da sentença\nTrecho: “Avare, 12 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de sentença proferida em audiência. Aplica-se, então, a data que consta no fecho da sentença.\nResposta provisória: 12/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 4.01,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 0.23,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 93,\n  \"14. 14. Data da sentença\": \"12/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 22752,
+  "tokens_saida": 3527,
+  "custo_usd": 0.0046073500000000005
+ },
+ "erro": null,
+ "segundos": 23.9
+}

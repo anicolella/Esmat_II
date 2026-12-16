@@ -1,0 +1,39 @@
+{
+ "cd_doc": "CA000091S0000-309--125480601",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:22:51+00:00",
+ "texto_cortado": false,
+ "caracteres": 2582,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": "Sim",
+  "8": "Não informado",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": 30.0,
+  "14": "2026-11-26"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Gabriel Oliveira Araujo.  \nFrase que abre a fundamentação: não consta no texto fornecido.  \nFrase que abre o dispositivo: “Posto isso, JULGO PROCEDENTE a denúncia, para, em consequência:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR Gabriel Oliveira Araujo [...] como incurso nas sanções do artigo 33, 'caput' da Lei nº 11.343/2006 c.c. parágrafo 4º desse dispositivo legal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput. Conforme o critério, condenação pelo art. 33, com ou sem o § 4º, é condenação por tráfico.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: O texto fornecido não registra pedido da defesa de desclassificação para o art. 28, uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Providenciar a destruição das substâncias entorpecentes apreendidas, inclusive aquelas destinadas para contraprova.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo menciona substâncias entorpecentes, mas não identifica quais drogas foram apreendidas. Assim, não é possível atribuir nenhuma das categorias específicas.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Providenciar a destruição das substâncias entorpecentes apreendidas, inclusive aquelas destinadas para contraprova.”\nParte da sentença: dispositivo\nRaciocínio: O texto não identifica maconha entre as drogas apreendidas; a pergunta só se aplica quando maconha consta na pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Providenciar a destruição das substâncias entorpecentes apreendidas, inclusive aquelas destinadas para contraprova.”\nParte da sentença: dispositivo\nRaciocínio: O texto não identifica cocaína ou crack entre as drogas apreendidas; a pergunta só se aplica quando uma dessas drogas consta na pergunta 3.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: No texto fornecido, não há fundamentação nem dosimetria com menção a indícios de comércio. Por isso, nenhum dos indícios previstos está mencionado nas partes que a orientação considera.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A fundamentação sobre autoria não consta no texto fornecido, e nenhum elemento independente da palavra policial é citado. Pelo critério da pergunta, considera-se “Sim” quando não se cita prova independente.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Expedir, in continenti, alvará de soltura clausulado em favor de Gabriel Oliveira Araujo (revogação de sua prisão preventiva).”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa a revogação da prisão preventiva, mas não afirma que houve prisão em flagrante, autuação ou conversão do flagrante em preventiva. A prisão preventiva, isoladamente, não confirma flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “como incurso nas sanções do artigo 33, 'caput' da Lei nº 11.343/2006 c.c. parágrafo 4º desse dispositivo legal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, com o § 4º. Conforme a orientação, o reconhecimento do § 4º indica resposta “Não” para reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há no texto fornecido menção ao Tema 506, ao RE 635.659, aos critérios de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expedir, in continenti, alvará de soltura clausulado em favor de Gabriel Oliveira Araujo (revogação de sua prisão preventiva).”\nParte da sentença: dispositivo\nRaciocínio: A determinação de expedição de alvará de soltura e a revogação da prisão preventiva são sinais expressos de que o réu estava preso antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “CONDENAR Gabriel Oliveira Araujo [...] como incurso nas sanções do artigo 33, 'caput' da Lei nº 11.343/2006 c.c. parágrafo 4º desse dispositivo legal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena expressamente o réu pelo art. 33, caput, combinado com o § 4º. Isso caracteriza o reconhecimento do tráfico privilegiado.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “pena privativa de liberdade de 2 (dois) anos e 6 (seis) meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena indicada no dispositivo é de 2 anos e 6 meses. Convertendo para meses, 2 × 12 + 6 = 30.\nResposta provisória: 30\n\n14. Data da sentença\nTrecho: “Jundiaí, 26 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença; convertida para o formato solicitado, é 26/11/2026.\nResposta provisória: 26/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 30,\n  \"14. 14. Data da sentença\": \"26/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8342,
+  "tokens_saida": 3011,
+  "custo_usd": 0.0025481
+ },
+ "erro": null,
+ "segundos": 18.6
+}

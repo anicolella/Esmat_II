@@ -1,0 +1,40 @@
+{
+ "cd_doc": "CE00008930000-318--124803095",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:00:41+00:00",
+ "texto_cortado": false,
+ "caracteres": 17848,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 77.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JOHNNY SANDI AMORIN  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva estatal para condenar JOHNNY SANDI AMORIN, qualificado nos autos, às penas de 05 (cinco) anos de reclusão, em regime inicial FECHADO, e pagamento de 500 (quinhentos) dias-multa, no valor mínimo unitário, sem substituição ou suspensão, por incurso no art. 33, \"caput\", da Lei nº 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva estatal para condenar JOHNNY SANDI AMORIN, qualificado nos autos, às penas de 05 (cinco) anos de reclusão, em regime inicial FECHADO, e pagamento de 500 (quinhentos) dias-multa, no valor mínimo unitário, sem substituição ou suspensão, por incurso no art. 33, \"caput\", da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu expressamente pelo art. 33, caput, da Lei nº 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, por sua vez, postulou pela absolvição do acusado ou desclassificação para a conduta prevista no art. 28 da Lei Federal nº 11.343/06.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa o pedido de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Ao todo, foram apreendidos 68 eppendorfs de cocaína, distribuídos em dois conjuntos de 34 unidades cada” e “o laudo pericial toxicológico (fls. 106/108), que resultou positivo para as drogas encontradas”.\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica a substância apreendida como cocaína, inclusive ao descrever os eppendorfs e a prova pericial.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não informa apreensão de maconha; como a maconha não está entre as drogas da pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Ao todo, foram apreendidos dois conjuntos de 34 cápsulas cada, totalizando 68 porções de cocaína, com peso aproximado de 77 gramas.”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa aproximadamente 77 gramas de cocaína e não menciona crack. Considerando o peso informado para a cocaína, a resposta é 77 gramas.\nResposta provisória: 77\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Ao todo, foram apreendidos dois conjuntos de 34 cápsulas cada, totalizando 68 porções de cocaína” e “afirmou que o local já era conhecido pela prática de tráfico de drogas”.\nParte da sentença: fundamentação\nRaciocínio: As 68 cápsulas individualizadas correspondem a droga fracionada; o depoimento transcrito também menciona que o local era conhecido pela prática de tráfico.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “E, para além da prova testemunhal, há a admissão judicial de que o réu aceitou transportar os dois conjuntos de drogas mediante pagamento, dispensando-os ao avistar a viatura por receio da abordagem.”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita uma admissão judicial do réu, independente dos depoimentos policiais, como prova de autoria.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Ouvidos em Juízo, os policiais militares que realizaram a prisão em flagrante de Johnny confirmaram que, durante patrulhamento, avistaram o acusado transitando de bicicleta”.\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que os policiais realizaram a prisão em flagrante do réu.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “No mais, verifico da folha de antecedentes a existência de condenação definitiva apta a caracterizar maus antecedentes” e “mantenho sua valoração negativa”.\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente maus antecedentes e os considera negativamente na dosimetria.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: Não informado\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Assim, presentes os requisitos do artigo 312 do Código de Processo Penal, MANTENHO a prisão preventiva de JOHNNY SANDI AMORIM, negando-lhe o direito de recorrer em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo mantém a prisão preventiva e nega ao réu o direito de recorrer em liberdade.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Inviável a aplicação da causa especial de diminuição prevista no artigo 33, § 4º, da Lei nº 11.343/06, pois, embora não seja reincidente, o acusado ostenta maus antecedentes, não preenchendo os requisitos legais.”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente o § 4º e nega a aplicação da causa de diminuição por causa dos maus antecedentes.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Assim, ausentes outras causas modificadoras, torno definitiva a pena de 5 anos de reclusão e pagamento de 500 dias-multa”.\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico é de 5 anos; convertendo anos em meses (5 × 12), são 60 meses.\nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “Leme, 03 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 03 de novembro de 2026.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 77,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12097,
+  "tokens_saida": 2763,
+  "custo_usd": 0.0028934750000000004
+ },
+ "erro": null,
+ "segundos": 16.1
+}

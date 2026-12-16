@@ -1,0 +1,42 @@
+{
+ "cd_doc": "BT0000M780000-47--112123055",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:55:00+00:00",
+ "texto_cortado": false,
+ "caracteres": 44523,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Outra"
+  ],
+  "4": 10385.0,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 80.0,
+  "14": "2026-11-05"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Guilherme Rufino Tizato.  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Diante do exposto, com amparo no art. 387, do Código de Processo Penal, JULGO PROCEDENTE a pretensão veiculada nesta ação penal para:”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)  \nTrecho: “CONDENAR o réu Guilherme Rufino Tizato, qualificado nos autos, às penas de 11 (onze) anos e 4 (quatro) meses de reclusão, no regime inicial fechado, e ao pagamento de 1.754 (um mil e setecentos e cinquenta e quatro) dias-multa, cada qual no mínimo legal, como incurso nos artigos 33, caput, e art. 35, caput, ambos da Lei nº 11.343/06”  \nParte da sentença: dispositivo  \nRaciocínio: O dispositivo condena o réu selecionado expressamente pelo art. 33, caput.  \nResposta provisória: Condenação por tráfico\n\n2. Pedido da defesa de desclassificação para o art. 28  \nTrecho: nenhum trecho encontrado  \nParte da sentença: relatório  \nRaciocínio: A sentença registra os pedidos das defesas, mas não menciona pedido de desclassificação para o art. 28 ou para uso pessoal.  \nResposta provisória: Não\n\n3. Drogas apreendidas  \nTrecho: “foram periciados porção de fragmentos vegetais ressequidos, constituídos de folhas, folíolos, inflorescências, caules e frutos, porção de substância de aspecto resinoso de coloração amarronzada e de morfologia irregular, foi detectada a presença de tetrahidrocanabinol”; “nove tijolos de maconha [...] e [...] porções já fracionadas de maconha prensada, de dry, de flor e de derivado resinoso”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença identifica maconha e também dry e derivado resinoso, que são extratos de maconha classificados como “Outra” pelas opções.  \nResposta provisória: [\"Maconha\", \"Outra\"]\n\n4. Quantos gramas de maconha?  \nTrecho: “a apreensão de 8.085 g de maconha em 9 tijolos, 2.300 g em 82 porções e 1.065,65 g de maconha (dry e resina) em 88 porções”  \nParte da sentença: dosimetria  \nRaciocínio: Somo os 8.085 g e os 2.300 g de maconha; excluo os 1.065,65 g identificados como dry e resina, por serem extratos.  \nResposta provisória: 10385\n\n5. Quantos gramas de cocaína e crack, somados?  \nTrecho: “foi detectada a presença de tetrahidrocanabinol”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença identifica maconha e derivados, sem indicar cocaína ou crack entre as drogas apreendidas. Como essas drogas não estão entre as opções da pergunta 3, esta pergunta não se aplica.  \nResposta provisória: não se aplica\n\n6. Indícios de comércio mencionados  \nTrecho: “Na busca, os policiais localizaram nove tijolos de maconha no guarda-roupa do quarto e, sob o sofá da sala, uma bolsa com porções já fracionadas de maconha prensada, de dry, de flor e de derivado resinoso, além de duas balanças de precisão e de pedaços plásticos.”; “A atuação policial partiu de denúncias sobre o comércio de drogas na modalidade delivery”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença menciona drogas fracionadas, balanças e pedaços plásticos, além de denúncias anteriores à abordagem. Não menciona dinheiro apreendido nem local conhecido de venda.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?  \nTrecho: “Em juízo, os dois réus confessaram o crime.”; “O relatório de análise do aparelho de Thiago [...] revela que, entre 23 e 28 de abril de 2026, ele recebeu de forma reiterada ordens de entrega”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença cita confissões dos réus e prova documental extraída do celular, independentes dos depoimentos policiais.  \nResposta provisória: Não\n\n8. Houve prisão em flagrante?  \nTrecho: “à apreensão das drogas, à prisão em flagrante de Guilherme”  \nParte da sentença: relatório  \nRaciocínio: A sentença declara expressamente que Guilherme foi preso em flagrante.  \nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?  \nTrecho: “O réu tem duas reincidências, uma por lesão corporal e ameaça (fls.63) e outra por tráfico (fl.64). Isso justifica usar uma delas a título de maus antecedentes.”  \nParte da sentença: dosimetria  \nRaciocínio: O juiz reconhece reincidência e utiliza uma condenação anterior como maus antecedentes.  \nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?  \nTrecho: nenhum trecho encontrado  \nParte da sentença: fundamentação  \nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?  \nTrecho: “Uma vez que os réus viram o desenrolar do processo sob custódia cautelar”  \nParte da sentença: dispositivo  \nRaciocínio: A sentença informa que o réu permaneceu sob custódia cautelar durante o processo e nega o direito de recorrer em liberdade.  \nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?  \nTrecho: “Não é possível a aplicação do tráfico privilegiado. Primeiro por ser reincidente. Segundo porque o conjunto probatório demonstra, de forma categórica, que Guilherme se dedicava a atividades criminosas.”  \nParte da sentença: dosimetria  \nRaciocínio: O juiz examina expressamente o tráfico privilegiado e afasta sua aplicação ao réu selecionado.  \nResposta provisória: Afastado\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses  \nTrecho: “fixo as penas em: a) 6 (seis) anos e 8 (oito) meses de reclusão e pagamento de 666 (seiscentos e sessenta e seis) dias-multa pelo tráfico de drogas”; “Na terceira fase não há causas de aumento ou diminuição de pena.”  \nParte da sentença: dosimetria  \nRaciocínio: A pena do tráfico permanece em 6 anos e 8 meses ao fim da terceira fase; convertida em meses, corresponde a 80.  \nResposta provisória: 80\n\n14. Data da sentença  \nTrecho: “Assis, 05 de novembro de 2026.”  \nParte da sentença: dispositivo  \nRaciocínio: Uso a data indicada no fecho da sentença.  \nResposta provisória: 05/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 10385,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 80,\n  \"14. 14. Data da sentença\": \"05/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 19577,
+  "tokens_saida": 3602,
+  "custo_usd": 0.004247975
+ },
+ "erro": null,
+ "segundos": 22.1
+}

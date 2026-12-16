@@ -1,0 +1,41 @@
+{
+ "cd_doc": "CM0000FT30000-50--79897638",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:04:28+00:00",
+ "texto_cortado": false,
+ "caracteres": 4969,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-12"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: RODNEY DA SILVA BATALHA  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “ASSIM SENDO, JULGO IMPROCEDENTE a pretensão acusatória”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “O MINISTÉRIO PÚBLICO DO ESTADO DE SÃO PAULO denunciou RODNEY DA SILVA BATALHA, qualificado nos autos, como incurso nas penas do artigo 37, da lei n. 11.343/06.” / “JULGO IMPROCEDENTE a pretensão acusatória para o fim de ABSOLVER RODNEY DA SILVA BATALHA das imputações contidas na denúncia”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido da imputação da denúncia, que era pelo art. 37, não pelo art. 33. Como não houve decisão sobre imputação do art. 33, o desfecho é Outro.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “o Ministério Público requereu a absolvição do acusado ao argumento de insuficiência probatória, com subsequente manifestação da defesa.”\nParte da sentença: relatório\nRaciocínio: A sentença não registra pedido de desclassificação para o art. 28, uso próprio ou consumo pessoal pela defesa. A referência genérica à manifestação da defesa não registra esse pedido.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não informa quais drogas teriam sido apreendidas; portanto, aplica-se a opção Não informado.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: não se aplica\nRaciocínio: A pergunta só se aplica se maconha estiver entre as drogas da pergunta 3, e isso não foi informado.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: não se aplica\nRaciocínio: A pergunta só se aplica se cocaína ou crack estiverem entre as drogas da pergunta 3, e isso não foi informado.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Na hipótese dos autos, observo que o Ministério Público requereu a absolvição do acusado ao argumento de fragilidade da prova.”\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação, não são mencionados fracionamento, dinheiro, petrechos, local conhecido de venda ou denúncia/investigação prévia. Assim, aplica-se Nenhum mencionado.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “JULGO IMPROCEDENTE a pretensão acusatória para o fim de ABSOLVER RODNEY DA SILVA BATALHA das imputações contidas na denúncia”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica se o desfecho for condenação por tráfico ou desclassificação para o art. 28; o réu foi absolvido da imputação do art. 37.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença registra comunicações de prisão em flagrante nos documentos de origem, o que atende ao critério para Sim.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não discute reincidência nem maus antecedentes. Ausente afirmação sobre esses temas, a resposta é Não informado.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O acusado não foi interrogado, porque revel.”\nParte da sentença: relatório\nRaciocínio: A revelia e a ausência do acusado não informam se ele estava preso ou respondia em liberdade. A sentença não traz outro sinal sobre sua situação prisional.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO IMPROCEDENTE a pretensão acusatória para o fim de ABSOLVER RODNEY DA SILVA BATALHA das imputações contidas na denúncia”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico, e o réu foi absolvido da imputação da denúncia, pelo art. 37.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO IMPROCEDENTE a pretensão acusatória para o fim de ABSOLVER RODNEY DA SILVA BATALHA das imputações contidas na denúncia”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico, que não ocorreu.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “A audiência de instrução, interrogatório, debates e julgamento foi realizada em 12 de novembro de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida e publicada em audiência; portanto, usa-se a data da audiência, no formato DD/MM/AAAA.\nResposta provisória: 12/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"12/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8940,
+  "tokens_saida": 3845,
+  "custo_usd": 0.00303985
+ },
+ "erro": null,
+ "segundos": 26.3
+}

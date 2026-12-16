@@ -1,0 +1,42 @@
+{
+ "cd_doc": "EX0003HKJ0000-564--176070644",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:13:44+00:00",
+ "texto_cortado": false,
+ "caracteres": 12311,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Outra"
+  ],
+  "4": 455.3,
+  "5": null,
+  "6": [
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: WILLIAM ALVES GONÇALVES  \nFrase que abre a fundamentação: “Ausentes questões preliminares aventadas pela defesa, verifico que inexistem questões pendentes de apreciação.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal para ABSOLVER o réu WILLIAM ALVES GONÇALVES, qualificado nos autos (fls. 9/11 e 20), da imputação prevista no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal para ABSOLVER o réu WILLIAM ALVES GONÇALVES, qualificado nos autos (fls. 9/11 e 20), da imputação prevista no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em alegações finais orais, a Defensoria Pública pugnou pela improcedência da pretensão punitiva e consequente absolvição do réu.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa pedido de improcedência e absolvição, sem registrar pedido de desclassificação para o art. 28.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “trazia consigo, guardava e mantinha em depósito, para fins de mercancia ilícita e entrega a consumo de terceiros, 171 porções de maconha, com peso líquido de 455,3 gramas, e 03 porções de substância derivada de cannabis, com peso líquido de 0,65 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha e, separadamente, uma substância derivada de cannabis. Como essa substância derivada não é nomeada como maconha, enquadro-a em Outra.\nResposta provisória: [\"Maconha\",\"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “171 porções de maconha, com peso líquido de 455,3 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa 455,3 gramas de maconha. Não somo os 0,65 gramas da substância derivada de cannabis, pois ela é indicada separadamente.\nResposta provisória: 455.3\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “171 porções de maconha, com peso líquido de 455,3 gramas, e 03 porções de substância derivada de cannabis, com peso líquido de 0,65 gramas”\nParte da sentença: relatório\nRaciocínio: As drogas identificadas são cannabis e substância derivada de cannabis; cocaína e crack não estão entre as drogas da pergunta 3.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “sua equipe recebeu denúncia via COPOM noticiando três indivíduos em prática de tráfico no Bairro dos Casa, local de difícil acesso em razão de rua sem saída cujo ponto de tráfico se situa ao final”; “o réu trazia consigo apenas quantia irrisória de quatorze reais”; “seu parceiro realizou a varredura e localizou as drogas no ponto indicado na denúncia, dentro de sacolas plásticas.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona denúncia prévia, um local descrito como ponto de tráfico e R$ 14 apreendidos com o réu. As sacolas são mencionadas, mas não há indicação, na fundamentação, de fracionamento ou embalagem individualizada.\nResposta provisória: [\"Dinheiro apreendido\",\"Local conhecido de venda\",\"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal para ABSOLVER o réu WILLIAM ALVES GONÇALVES”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico ou desclassificação para o art. 28; o desfecho foi absolvição.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “O réu foi preso em flagrante delito (fls. 5 e 17) e apresentado em audiência de custódia (fls. 38/40), oportunidade em que a prisão em flagrante foi convertida em preventiva.”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante e que a prisão foi convertida em preventiva.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não trata de reincidência nem de maus antecedentes. A ausência de discussão não permite concluir que ele seja primário ou tenha bons antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Revogo todas as medidas cautelares diversas da prisão anteriormente fixadas ao réu (fls. 74/77).”\nParte da sentença: dispositivo\nRaciocínio: A sentença registra que o réu estava submetido a medidas cautelares diversas da prisão, revogadas no dispositivo. Esse sinal indica que não estava preso por este processo quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal para ABSOLVER o réu WILLIAM ALVES GONÇALVES”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica a condenação por tráfico; o réu foi absolvido.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva estatal para ABSOLVER o réu WILLIAM ALVES GONÇALVES”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu e não fixa pena pelo tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “São Bernardo do Campo, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 16 de novembro de 2026.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": 455.3,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11073,
+  "tokens_saida": 4371,
+  "custo_usd": 0.003569475
+ },
+ "erro": null,
+ "segundos": 25.8
+}

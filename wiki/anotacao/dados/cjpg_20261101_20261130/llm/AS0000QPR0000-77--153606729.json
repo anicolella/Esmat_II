@@ -1,0 +1,40 @@
+{
+ "cd_doc": "AS0000QPR0000-77--153606729",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:20:26+00:00",
+ "texto_cortado": false,
+ "caracteres": 28172,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha"
+  ],
+  "4": 12.07,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: BEATRIZ MELGES DE SOUZA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo IMPROCEDENTE a pretensão punitiva estatal deduzida na denúncia para o fim de ABSOLVER a acusada, qualificada nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, incisos III e V, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER a acusada, qualificada nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve a ré da imputação do art. 33; portanto, o desfecho é absolvição.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa ratificou integralmente a manifestação ministerial.” / “o Ministério Público [...] requereu a desclassificação para o artigo 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença registra que a Defesa ratificou integralmente a manifestação do Ministério Público, que pediu a desclassificação para o art. 28. Isso configura pedido da Defesa por ratificação expressa.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “Quanto à maconha, a acusada admitiu, na fase policial e em juízo, a propriedade das duas porções localizadas em sua residência” / “No tocante à cocaína, a prova judicial não permite afirmar, com exatidão, que a substância pertencesse à acusada”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui à ré as porções de maconha, mas afirma que não é possível estabelecer que a cocaína lhe pertencesse. Assim, marco apenas a droga atribuída à ré.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “Estes detectaram a presença de tetrahidrocanabinol (THC) nas duas porções vegetais, com massa líquida de 12,07 g”\nParte da sentença: fundamentação\nRaciocínio: Aplico o critério da massa líquida do laudo definitivo; 12,07 g corresponde a 12.07 gramas.\nResposta provisória: 12.07\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “No tocante à cocaína, a prova judicial não permite afirmar, com exatidão, que a substância pertencesse à acusada”\nParte da sentença: fundamentação\nRaciocínio: A cocaína não foi atribuída à ré e não está entre as drogas marcadas na pergunta 3. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Afirmou que as drogas estavam em forma de comercialização, com a cocaína posicionada em porções em eppendorfs.” / “informação obtida apontava que tanto Daniele quanto Beatriz realizavam o tráfico” / “fizeram campana”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona cocaína fracionada em eppendorfs e depoimento sobre denúncia/informação prévia e campana. A orientação permite marcar esses indícios mesmo que o juiz não os considere suficientes para condenar.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “ABSOLVER a acusada, qualificada nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não é condenação por tráfico nem desclassificação para o art. 28, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “A acusada foi presa em flagrante em 11 de junho de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que a ré foi presa em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “A acusada é primária e sem antecedentes”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que a ré é primária e não tem antecedentes; pelo critério indicado, a resposta é Não.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “O Supremo Tribunal Federal, no julgamento do Recurso Extraordinário nº 635.659/SP (Tema 506), declarou a inconstitucionalidade, sem redução de texto, do artigo 28 da Lei nº 11.343/2006.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o RE 635.659 e o Tema 506 do STF.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Em seguida, foi deferida a liberdade à acusada, sem imposição de medidas cautelares, com expedição de alvará de soltura clausulado”\nParte da sentença: relatório\nRaciocínio: A sentença registra que a liberdade foi deferida antes de proferida a decisão final. Portanto, a ré não estava presa quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER a acusada, qualificada nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico; pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER a acusada, qualificada nos autos, da imputação da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico e, pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Birigui, data da assinatura eletrônica.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta, e a sentença não apresenta outra data de prolação ou assinatura que permita aplicar os critérios indicados.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 12.07,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 14716,
+  "tokens_saida": 3331,
+  "custo_usd": 0.00350485
+ },
+ "erro": null,
+ "segundos": 22.7
+}

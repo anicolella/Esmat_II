@@ -1,0 +1,46 @@
+{
+ "cd_doc": "BT0000PLK0000-415--112299592",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:56:01+00:00",
+ "texto_cortado": false,
+ "caracteres": 19384,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 0.97,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-12"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: João Emanoel da Silva  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo IMPROCEDENTE a pretensão acusatória quanto ao crime de tráfico de drogas (artigo 33, caput, da Lei nº 11.343/06) com fulcro no artigo 386, inciso VII do Código de Processo Penal.”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)\nTrecho: “Com fundamento no artigo 383 do Código de Processo Penal, DESCLASSIFICO a conduta para o crime de porte de drogas para consumo pessoal (artigo 28, caput, da Lei nº 11.343/06).”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica expressamente a conduta do réu para o art. 28, que é o critério previsto para esta resposta.\nResposta provisória: Desclassificação para o art. 28\n\n2. Pedido da defesa de desclassificação para o art. 28\nTrecho: “Pugnou pela absolvição por insuficiência de provas e pela desclassificação da conduta para o crime de porte de drogas para consumo pessoal.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa o pedido de desclassificação para porte de drogas para consumo pessoal.\nResposta provisória: Sim\n\n3. Drogas apreendidas\nTrecho: “Este último detectou, em ambos os itens, a presença de cocaína, substância constante da Lista F1 da Portaria SVS/MS nº 344/98, nas massas líquidas de 0,71 grama, na forma de pó, e de 0,26 grama, na forma de crack.”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo identifica cocaína em pó e na forma de crack; pela orientação, prevalece o laudo toxicológico.\nResposta provisória: [\"Cocaína\",\"Crack\"]\n\n4. Gramas de maconha\nTrecho: “Ele trazia consigo, para consumo pessoal, droga sem autorização e em desacordo com determinação legal ou regulamentar, consistente em cocaína, nas formas de pó e de crack, substância de uso proscrito no Brasil.”\nParte da sentença: fundamentação\nRaciocínio: A sentença identifica cocaína e crack, mas não maconha. Como maconha não está entre as drogas da pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Gramas de cocaína e crack, somados\nTrecho: “Este último detectou, em ambos os itens, a presença de cocaína, substância constante da Lista F1 da Portaria SVS/MS nº 344/98, nas massas líquidas de 0,71 grama, na forma de pó, e de 0,26 grama, na forma de crack.”\nParte da sentença: fundamentação\nRaciocínio: O laudo definitivo informa 0,71 g de cocaína em pó e 0,26 g na forma de crack; somando as massas, são 0,97 g.\nResposta provisória: 0.97\n\n6. Indícios de comércio mencionados\nTrecho: “Na busca, foram encontrados os entorpecentes e os valores.” “Além das drogas, foram apreendidos saquinhos de \"geladinho\", usualmente empregados para fracionar e acomodar a droga destinada à venda.” “O POLICIAL MILITAR ELCIO GUSTAVO DE LIMA disse que o Réu é conhecido das equipes policiais da região e que havia denúncias de que ele faria o recolhimento dos valores do tráfico e o abastecimento das \"biqueiras\".”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona porções, dinheiro, saquinhos empregados para fracionar drogas, denúncias anteriores e abastecimento de biqueiras. Esses trechos correspondem às opções indicadas, ainda que o juiz tenha concluído pelo consumo pessoal.\nResposta provisória: [\"Droga fracionada ou embalada\",\"Dinheiro apreendido\",\"Balança ou outros petrechos\",\"Local conhecido de venda\",\"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A posse da droga é, portanto, incontroversa. O próprio Réu a admitiu em juízo, e sua palavra encontra amparo no auto de exibição e apreensão e nos laudos periciais.”\nParte da sentença: fundamentação\nRaciocínio: O juiz registra que o réu admitiu em juízo a posse da droga. A confissão do réu conta como prova independente da palavra policial para esta pergunta.\nResposta provisória: Não\n\n8. Prisão em flagrante\nTrecho: “O Réu foi preso em flagrante em 21 de julho de 2026 (fls. 4/16).”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. Reconhecimento de reincidência ou maus antecedentes\nTrecho: “verifico que ele não ostenta condenação definitiva anterior, sendo primário e de bons antecedentes.”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que o réu é primário e de bons antecedentes, o que determina a resposta “Não”.\nResposta provisória: Não\n\n10. Menção ao Tema 506 do STF ou ao RE 635.659\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório, fundamentação, dosimetria e dispositivo\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “REVOGO A PRISÃO PREVENTIVA do Réu. Expeça-se ALVARÁ DE SOLTURA clausulado em favor de JOÃO EMANOEL DA SILVA, que deverá ser posto imediatamente em liberdade, se por outro motivo não estiver preso.”\nParte da sentença: dispositivo\nRaciocínio: A revogação da preventiva e a expedição de alvará de soltura indicam que o réu estava preso por este processo antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)\nTrecho: “Com fundamento no artigo 383 do Código de Processo Penal, DESCLASSIFICO a conduta para o crime de porte de drogas para consumo pessoal (artigo 28, caput, da Lei nº 11.343/06).”\nParte da sentença: dispositivo\nRaciocínio: O desfecho foi a desclassificação para o art. 28, e não condenação por tráfico. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses\nTrecho: “Com fundamento no artigo 383 do Código de Processo Penal, DESCLASSIFICO a conduta para o crime de porte de drogas para consumo pessoal (artigo 28, caput, da Lei nº 11.343/06).”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não foi condenação por tráfico; portanto, não há pena privativa de liberdade definitiva pelo tráfico a registrar.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Palmital, 12 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não indica que foi proferida em audiência; aplica-se, então, a data constante do fecho.\nResposta provisória: 12/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 0.97,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"12/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13113,
+  "tokens_saida": 4196,
+  "custo_usd": 0.003736975
+ },
+ "erro": null,
+ "segundos": 24.6
+}

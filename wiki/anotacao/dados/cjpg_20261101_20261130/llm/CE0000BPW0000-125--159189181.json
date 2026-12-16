@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CE0000BPW0000-125--159189181",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:01:50+00:00",
+ "texto_cortado": false,
+ "caracteres": 12345,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Crack"
+  ],
+  "4": 5.5,
+  "5": 4.5,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: DANIEL MATEUS BARATA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER o réu DANIEL MATEUS BARATA, qualificado nos autos, das imputações do artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, inciso VII, do Código de Processo Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a pretensão punitiva deduzida na denúncia para ABSOLVER o réu DANIEL MATEUS BARATA [...] das imputações do artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por sua vez, sustentou a insuficiência de provas quanto à autoria e destinação mercantil, pugnando pela absolvição com base no artigo 386, inciso VII, do Código de Processo Penal e, subsidiariamente, pela desclassificação para o artigo 28 da Lei nº 11.343/2006”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à Defesa pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “17 porções de crack, com peso aproximado de 4,5 gramas, e 03 porções de maconha, com peso aproximado de 5,5 gramas.”\nParte da sentença: relatório\nRaciocínio: A sentença identifica crack e maconha entre as drogas apreendidas; não menciona cocaína em pó ou outra droga.\nResposta provisória: [\"Maconha\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “03 porções de maconha, com peso aproximado de 5,5 gramas.”\nParte da sentença: relatório\nRaciocínio: A sentença informa peso aproximado de 5,5 gramas de maconha; não há peso de laudo indicado para aplicar outra prioridade.\nResposta provisória: 5.5\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “17 porções de crack, com peso aproximado de 4,5 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa 4,5 gramas de crack e não informa cocaína em pó; portanto, o total solicitado é 4,5 gramas.\nResposta provisória: 4.5\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “o réu entregando algo não identificado a um terceiro, ou recebendo dinheiro, em local reputado como ponto de tráfico”; “foram localizados 05 porções de substância entorpecente no bolso do réu”; “A quantia em dinheiro encontrada em poder do acusado, por sua vez, no valor de R$ 49,00”; “Não foram apreendidos balança de precisão, cadernos de anotações, materiais de embalagem ou qualquer outro apetrecho característico da mercância ilícita.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona porções individualizadas, dinheiro apreendido e local apontado como ponto conhecido de tráfico. Não menciona denúncia anônima ou investigação prévia anterior à abordagem; a ausência de petrechos não é indício presente.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: não se aplica porque o desfecho da pergunta 1 foi absolvição, e não condenação por tráfico ou desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença registra comunicação de prisão em flagrante relativa ao processo, o que atende ao critério de menção expressa a prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes; a absolvição não permite inferir qualquer resposta sobre esses aspectos.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios quantitativos ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Em razão da absolvição ora pronunciada, REVOGO A PRISÃO PREVENTIVA do acusado. Expeça-se, imediatamente, o competente alvará de soltura”\nParte da sentença: dispositivo\nRaciocínio: A revogação da prisão preventiva e a expedição de alvará de soltura indicam que o réu estava preso antes da decisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: não se aplica porque o desfecho da pergunta 1 foi absolvição, e não condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: não se aplica porque o desfecho da pergunta 1 foi absolvição, e não condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Capivari, data da assinatura.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data específica; não há data de audiência nem data de assinatura legível na sentença.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 5.5,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 4.5,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 10849,
+  "tokens_saida": 2727,
+  "custo_usd": 0.002719475
+ },
+ "erro": null,
+ "segundos": 19.7
+}

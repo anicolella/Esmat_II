@@ -1,0 +1,41 @@
+{
+ "cd_doc": "AP0003C130000-495--112568575",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:20:03+00:00",
+ "texto_cortado": false,
+ "caracteres": 17694,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Crack"
+  ],
+  "4": null,
+  "5": 77.29,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 81.0,
+  "14": "2026-11-25"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: AIRTON MORAIS GUEDES  \nFrase que abre a fundamentação: “II. FUNDAMENTAÇÃO: A prova obtida não é ilícita, respeitado o entendimento da Defesa.”  \nFrase que abre o dispositivo: “III. DISPOSITIVO: Diante de todo o exposto, julgo procedente a pretensão punitiva estatal para condenar o réu AIRTON MORAIS GUEDES, às penas do artigo 33, caput, da Lei 11.343/06.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “julgo procedente a pretensão punitiva estatal para condenar o réu AIRTON MORAIS GUEDES, às penas do artigo 33, caput, da Lei 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena expressamente o réu pelo art. 33, caput, da Lei 11.343/06.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa do acusado postulou absolvição dada à fragilidade das provas. Subsidiariamente, requereu a desclassificação da conduta e a menor das penas”; “Impossível, respeitado o entendimento da Defesa, a desclassificação ao crime de porte de droga para uso próprio”\nParte da sentença: relatório e fundamentação\nRaciocínio: A defesa pediu subsidiariamente a desclassificação, e o juiz enfrentou a tese de desclassificação para porte para uso próprio, correspondente ao art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “20 (vinte) invólucros de crack, com peso aproximado de 10,69g, e 46 (quarenta e seis) porções de cocaína”; “7 (sete) porções de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença identifica crack e cocaína entre as drogas apreendidas; não menciona outras drogas.\nResposta provisória: [\"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “20 (vinte) invólucros de crack, com peso aproximado de 10,69g, e 46 (quarenta e seis) porções de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença menciona crack e cocaína, mas não maconha; pela regra de aplicabilidade, a pergunta só se aplica quando maconha consta na pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “20 (vinte) invólucros de crack, com peso aproximado de 10,69g”; “7 (sete) porções de cocaína, com peso total desta espécie aproximado de 66,60g”\nParte da sentença: relatório\nRaciocínio: A sentença informa 10,69 g de crack e 66,60 g de cocaína no total. Somando os pesos, o resultado é 77.29 g.\nResposta provisória: 77.29\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “A prova produzida nos autos demonstrou que o acusado mantinha sob sua posse e guarda significativa quantidade de entorpecentes, distribuídos em porções individualizadas e prontas para comercialização”; “em especial porque o local era conhecido como ponto de venda”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas em porções individualizadas e local conhecido como ponto de venda. Não incluo dinheiro nem denúncia anônima, que aparecem apenas no trecho que reproduz a denúncia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O acusado AIRTON MORAIS GUEDES declarou que somente tinha sete porções de cocaína no quarto. Disse que comprou o material e estava dentro de casa usando a droga.”\nParte da sentença: fundamentação\nRaciocínio: O juiz registra declaração do próprio réu admitindo que tinha cocaína no quarto. A orientação considera essa admissão, ainda que alegado uso próprio, prova independente dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “auto de prisão em flagrante de fls. 01/03”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “sendo ainda reincidente o requerido”; “presente a agravante da reincidência”\nParte da sentença: fundamentação e dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência do réu.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório, fundamentação, dosimetria e dispositivo\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “AIRTON MORAIS GUEDES (preso)”; “preservo a prisão cautelar determinada para o acusado.”\nParte da sentença: dispositivo\nRaciocínio: A sentença identifica o réu como preso e mantém a prisão cautelar.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “não se deve aplicar o art. 33, §4º da Lei 11.343/2006, vez que não preenchidos os pressupostos subjetivos para tanto”\nParte da sentença: fundamentação\nRaciocínio: O juiz examina expressamente o § 4º e afasta sua aplicação.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “fixo a pena definitiva em 06 (seis) anos e 09 (nove) meses e 20 (vinte) dias de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva corresponde a 6 anos e 9 meses; convertendo anos e meses, são 81 meses, sem contar os dias.\nResposta provisória: 81\n\n14. Data da sentença\nTrecho: “Aos 25 (vinte e cinco) dias do mês de novembro de 2026”; “A seguir, pelo MM. Juiz de Direito foi proferida a seguinte sentença”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência; aplica-se a data da audiência, conforme a primeira regra de prioridade.\nResposta provisória: 25/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 77.29,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 81,\n  \"14. 14. Data da sentença\": \"25/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12380,
+  "tokens_saida": 3555,
+  "custo_usd": 0.0033248500000000003
+ },
+ "erro": null,
+ "segundos": 23.3
+}

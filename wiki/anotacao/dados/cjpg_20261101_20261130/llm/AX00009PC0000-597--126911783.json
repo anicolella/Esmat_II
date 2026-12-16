@@ -1,0 +1,44 @@
+{
+ "cd_doc": "AX00009PC0000-597--126911783",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:48:57+00:00",
+ "texto_cortado": false,
+ "caracteres": 140978,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Outra"
+  ],
+  "4": 2235.0,
+  "5": 2265.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JAQUELINE SOUZA DA SILVA  \nFrase que abre a fundamentação: “Os acusados foram denunciados como incursos no artigo 35 (associação para tráfico), cumulado com o artigo 40, inciso VI (envolvimento de criança/adolescente), ambos da Lei n° 11.343/2006.”  \nFrase que abre o dispositivo: “Posto isso, JULGO PROCEDENTE a ação penal e CONDENO os acusados:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JAQUELINE SOUZA DA SILVA, qualificada nos autos, como incursa no artigo 35 cumulado com o artigo 40, inciso IV, ambos da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Jaqueline pelo art. 35, mas não pelo art. 33 nem desclassifica a imputação para o art. 28. A condenação apenas pelo art. 35 corresponde à opção “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “No mérito, protestou pela absolvição das acusadas por ausência de prova do fato imputado (associação para o tráfico descrita na denúncia), inexistência de prova de terem concorrido para a infração penal e insuficiência probatória (artigo 386, incisos II, V e VII, do CPP)”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, mas não atribui à defesa pedido de desclassificação para o art. 28 ou para uso pessoal. A versão da ré no interrogatório não substitui um pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “JAQUELINE foi surpreendida em flagrante delito em sua casa guardando exatamente 2.235g de maconha (em trouxinhas e tijolos prensados), 2.265g de cocaína (fracionada em 1.277 pinos e três sacos a granel), 55 micropontos de LSD”\nParte da sentença: fundamentação\nRaciocínio: A apreensão é atribuída a Jaqueline e inclui maconha, cocaína e LSD. LSD se enquadra na opção “Outra”.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “2.235g de maconha”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a quantidade de maconha apreendida como 2.235 gramas. Convertendo para o formato solicitado, sem separador de milhar, são 2235 gramas.\nResposta provisória: 2235\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “2.265g de cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 2.265 gramas de cocaína e não menciona crack apreendido. Sem separador de milhar, a quantidade é 2265 gramas.\nResposta provisória: 2265\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “2.235g de maconha (em trouxinhas e tijolos prensados), 2.265g de cocaína (fracionada em 1.277 pinos e três sacos a granel), 55 micropontos de LSD, balanças, três rolos de plástico filme e mais de 1.000 microtubos vazios”\nParte da sentença: fundamentação\nRaciocínio: As trouxinhas e os pinos indicam droga fracionada ou embalada; balanças, plástico-filme e microtubos são petrechos. A sentença também menciona a atuação em “biqueira” e registra que “A diligência na residência de JAQUELINE teve origem em denúncia anônima”; não relata dinheiro apreendido com ela.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: O desfecho para Jaqueline é condenação apenas pelo art. 35, e não condenação por tráfico nem desclassificação para o art. 28. Assim, esta pergunta não se aplica conforme a regra de aplicabilidade.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “JAQUELINE foi presa em flagrante”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que Jaqueline foi presa em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Trata-se de acusada reincidente e que ostenta maus antecedentes.”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente tanto a reincidência quanto os maus antecedentes de Jaqueline.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não encontrei menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Os acusados permaneceram em liberdade durante o curso do processo, não se afigurando necessária sua custódia cautelar no momento, pelo que poderão recorrer em liberdade.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que os acusados permaneceram em liberdade e poderiam recorrer em liberdade. Portanto, Jaqueline não estava presa por este processo quando a sentença foi proferida.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Jaqueline apenas pelo art. 35 combinado com causa de aumento, sem condenação por tráfico. A pergunta só se aplica quando há condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “não se aplica”\nParte da sentença: dispositivo\nRaciocínio: Jaqueline foi condenada pelo art. 35, não pelo art. 33. Assim, não há pena definitiva por tráfico a converter em meses.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Sertaozinho, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença e não há indicação de que tenha sido proferida em audiência.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 2235,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 2265,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 42526,
+  "tokens_saida": 3381,
+  "custo_usd": 0.0070060999999999995
+ },
+ "erro": null,
+ "segundos": 19.9
+}

@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CG0000COW0000-224--135386148",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:03:32+00:00",
+ "texto_cortado": false,
+ "caracteres": 13934,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 1500.0,
+  "5": 173.4,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": "Afastado",
+  "13": 70.0,
+  "14": "2026-11-04"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: Caio Luiz Medeiros de Freitas  \nFrase que abre a fundamentação: “A materialidade delitiva está comprovada pelo auto de exibição e apreensão (fls. 7/8), e pelo laudo toxicológico (fls. 93/95).”  \nFrase que abre o dispositivo: “Isto posto, julgo procedente esta ação penal e, em consequência:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “a) condeno o acusado Caio Luiz Medeiros de Freitas à pena de 5 anos e 10 meses de reclusão, no regime inicial fechado, e pagamento de 583 dias-multa, no valor unitário mínimo vigente ao tempo do fato, a ser corrigido desde então, por infração ao art. 33, caput, c.c. art. 40, VI, ambos da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Caio expressamente pelo art. 33, caput, com a causa de aumento do art. 40, VI.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa postulou a absolvição e apresentou teses subsidiárias.”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição e teses subsidiárias, mas não identifica pedido de desclassificação para o art. 28. A versão de Felipe sobre compra para consumo é relato do réu, não pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “1.570 porções de maconha, com peso líquido de 1.500g (massa bruta de 7.100g), e 700 porções de cocaína, com peso líquido de 173,4g (massa bruta de 493,4g).”\nParte da sentença: relatório\nRaciocínio: A sentença atribui ao caso apreensão de maconha e cocaína, sem separar as drogas por réu; conforme a orientação, considera-se a apreensão total.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “1.570 porções de maconha, com peso líquido de 1.500g (massa bruta de 7.100g)”\nParte da sentença: relatório\nRaciocínio: A sentença informa 1.500 g de peso líquido de maconha. Aplico a prioridade da massa líquida sobre a massa bruta.\nResposta provisória: 1500\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “700 porções de cocaína, com peso líquido de 173,4g (massa bruta de 493,4g).”\nParte da sentença: relatório\nRaciocínio: A sentença informa 173,4 g de peso líquido de cocaína e não menciona crack. Aplico a prioridade da massa líquida.\nResposta provisória: 173.4\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “junto à escada de acesso ao piso superior, encontraram sacolas plásticas contendo expressiva quantidade de entorpecentes já embalados individualmente, quatro aparelhos celulares e a quantia de R$2.227,00 em espécie.” Também: “Narrou que foi na casa para perguntar quando a biqueira seria aberta.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas embaladas individualmente, dinheiro apreendido e referência à “biqueira”. Não menciona balança ou outros petrechos nem denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Em audiência, Caio confessou, dizendo que era o segundo dia em que realizava o tráfico.”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita a confissão judicial do próprio Caio, que constitui prova independente dos depoimentos policiais. Portanto, a autoria não se resume a esses depoimentos.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Assim que os agentes desceram do telhado, foram presos.”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que os indivíduos que fugiram, entre eles Caio, foram presos durante a ocorrência da apreensão. Isso indica prisão no momento dos fatos, conforme o critério adotado.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Não incidem agravantes.”\nParte da sentença: dosimetria\nRaciocínio: A sentença não afirma que Caio é reincidente ou possui maus antecedentes, nem declara que é primário ou tem bons antecedentes. A ausência de agravantes, por si só, não resolve essa questão.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério das 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Caio respondeu ao processo em liberdade, motivo pelo qual deixa-se neste momento de decretar a preventiva.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que Caio respondeu ao processo em liberdade e não decreta sua prisão preventiva.\nResposta provisória: Não\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “É por isso que, respeitado entendimento diverso, não se pode aplicar o redutor do art. 33, § 4º, da Lei 11.343/06.”\nParte da sentença: fundamentação\nRaciocínio: O juiz examina expressamente o redutor do § 4º e afirma que não pode ser aplicado.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “condeno o acusado Caio Luiz Medeiros de Freitas à pena de 5 anos e 10 meses de reclusão”\nParte da sentença: dispositivo\nRaciocínio: A pena final de Caio é de 5 anos e 10 meses. Convertendo para meses: 5 × 12 + 10 = 70.\nResposta provisória: 70\n\n14. Data da sentença\nTrecho: “Guarulhos, 04 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 4 de novembro de 2026.\nResposta provisória: 04/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": 1500,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 173.4,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 70,\n  \"14. Data da sentença\": \"04/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11257,
+  "tokens_saida": 3905,
+  "custo_usd": 0.0033594750000000002
+ },
+ "erro": null,
+ "segundos": 25.2
+}

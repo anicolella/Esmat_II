@@ -1,0 +1,39 @@
+{
+ "cd_doc": "HI0001MIA0000-19--159354104",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:29:06+00:00",
+ "texto_cortado": false,
+ "caracteres": 2182,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-05"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: ALEXSANDRO DA SILVA FERNANDES DOS SANTOS  \nFrase que abre a fundamentação: “Cuida-se de pedido formulado pelo Ministério Público do Estado de São Paulo, visando à extinção da pena de multa imposta ao(à) sentenciado(a), com fundamento no Tema 931 do Superior Tribunal de Justiça.”  \nFrase que abre o dispositivo: “Ante o exposto, com fundamento no Tema 931 do STJ, DECLARO EXTINTA a pena de multa imposta ao(à) sentenciado(a) ALEXSANDRO DA SILVA FERNANDES DOS SANTOS.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DECLARO EXTINTA a pena de multa imposta ao(à) sentenciado(a) ALEXSANDRO DA SILVA FERNANDES DOS SANTOS.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo extingue a pena de multa, sem decidir o mérito da imputação de tráfico. Conforme a orientação, extinção da punibilidade sem mérito é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido do Ministério Público sobre a pena de multa, mas não atribui à defesa pedido de desclassificação para o art. 28 nem resposta judicial a essa tese.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não informa quais drogas teriam sido apreendidas; a referência a uma condenação anterior à pena de multa não identifica a substância.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: “visando à extinção da pena de multa imposta ao(à) sentenciado(a)”\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica se maconha estiver entre as drogas informadas na pergunta 3. A sentença não informa apreensão de maconha.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “visando à extinção da pena de multa imposta ao(à) sentenciado(a)”\nParte da sentença: fundamentação\nRaciocínio: A pergunta só se aplica se cocaína ou crack estiverem entre as drogas informadas na pergunta 3. A sentença não informa apreensão dessas substâncias.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação e na dosimetria, não há menção a indícios de comércio de drogas. Como nenhum indício é mencionado, aplica-se a opção exclusiva “Nenhum mencionado”.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “DECLARO EXTINTA a pena de multa imposta ao(à) sentenciado(a) ALEXSANDRO DA SILVA FERNANDES DOS SANTOS.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico ou desclassificação para o art. 28. O dispositivo não decide o mérito da imputação de tráfico.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não menciona prisão em flagrante, autuação ou condução preso no momento de uma apreensão.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência nem de maus antecedentes; a decisão se limita à extinção da pena de multa.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “A jurisprudência consolidada no Tema 931 do STJ estabelece que:”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona o Tema 931 do STJ, mas não o Tema 506 do STF, o RE 635.659, o critério dos 40 gramas ou das seis plantas fêmeas.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa a situação prisional do réu antes da decisão nem registra qualquer sinal previsto na orientação sobre prisão ou liberdade.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DECLARO EXTINTA a pena de multa imposta ao(à) sentenciado(a) ALEXSANDRO DA SILVA FERNANDES DOS SANTOS.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. O dispositivo não condena o réu por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “DECLARO EXTINTA a pena de multa imposta ao(à) sentenciado(a) ALEXSANDRO DA SILVA FERNANDES DOS SANTOS.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico. A sentença não fixa pena privativa de liberdade por esse crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Americana, 05 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de sentença proferida em audiência; aplica-se a data do fecho da sentença, convertida para DD/MM/AAAA.\nResposta provisória: 05/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. Data da sentença\": \"05/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8169,
+  "tokens_saida": 2785,
+  "custo_usd": 0.002413475
+ },
+ "erro": null,
+ "segundos": 17.4
+}

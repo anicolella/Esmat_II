@@ -1,0 +1,39 @@
+{
+ "cd_doc": "360019VQ90000-114--159628493",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:32:47+00:00",
+ "texto_cortado": false,
+ "caracteres": 1686,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-13"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: BRUNO FAGIONATO LIMA  \nFrase que abre a fundamentação: “1.- Da extinção do feito.”  \nFrase que abre o dispositivo: “Acolho a r. manifestação do Ministério Público e DECLARO EXTINTA A PUNIBILIDADE de BRUNO FAGIONATO LIMA, com fundamento no artigo 107, I, do Código Penal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DECLARO EXTINTA A PUNIBILIDADE de BRUNO FAGIONATO LIMA, com fundamento no artigo 107, I, do Código Penal.”\nParte da sentença: dispositivo\nRaciocínio: A sentença declara extinta a punibilidade sem decidir o mérito da imputação de tráfico. Esse desfecho se enquadra em “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não registra pedido da defesa nem resposta judicial a uma tese de desclassificação para o art. 28. Pela orientação, a ausência de pedido corresponde a “Não”.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “procedam à incineração da(s) substância(s) entorpecente(s) apreendida(s)”\nParte da sentença: dispositivo\nRaciocínio: A sentença menciona substâncias entorpecentes de forma genérica, sem identificar quais drogas foram apreendidas. Assim, a única opção aplicável é “Não informado”.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: “substância(s) entorpecente(s) apreendida(s)”\nParte da sentença: dispositivo\nRaciocínio: A sentença não identifica maconha entre as drogas apreendidas; pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “substância(s) entorpecente(s) apreendida(s)”\nParte da sentença: dispositivo\nRaciocínio: A sentença não identifica cocaína ou crack entre as drogas apreendidas; pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há fundamentação ou dosimetria com menção a indícios de comércio. Embora o dispositivo mencione “dinheiro apreendido”, esse trecho não pode ser considerado porque a orientação limita esta pergunta à fundamentação e à dosimetria.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “DECLARO EXTINTA A PUNIBILIDADE de BRUNO FAGIONATO LIMA”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não foi condenação por tráfico nem desclassificação para o art. 28. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não informa prisão em flagrante, autuação ou condução presa, nem afirma que não houve prisão. Portanto, o dado não foi informado.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não contém discussão de dosimetria nem trata de reincidência ou maus antecedentes. Portanto, o dado não foi informado.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa a situação prisional do réu antes da decisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DECLARO EXTINTA A PUNIBILIDADE de BRUNO FAGIONATO LIMA”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não foi condenação por tráfico. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “DECLARO EXTINTA A PUNIBILIDADE de BRUNO FAGIONATO LIMA”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não foi condenação por tráfico, e a sentença não fixa pena privativa de liberdade por esse crime. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Campinas, 13 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença não indica data de audiência; aplica-se a data do fecho.\nResposta provisória: 13/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"13/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 7950,
+  "tokens_saida": 2865,
+  "custo_usd": 0.0024261
+ },
+ "erro": null,
+ "segundos": 19.3
+}

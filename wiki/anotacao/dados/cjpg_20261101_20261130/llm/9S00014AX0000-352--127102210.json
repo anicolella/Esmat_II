@@ -1,0 +1,40 @@
+{
+ "cd_doc": "9S00014AX0000-352--127102210",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:39:31+00:00",
+ "texto_cortado": false,
+ "caracteres": 4095,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 0.38,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-24"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: JEAN CAMILO FLORENTINO XAVIER  \nFrase que abre a fundamentação: “A pretensão punitiva estatal é procedente.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva vertida na denúncia para CONDENAR o réu JEAN CAMILO FLORENTINO XAVIER, qualificado nos autos, como incurso na pena do artigo 28, caput, inciso I, da Lei nº 11.343/06, à sanção de Advertência sobre os efeitos das drogas, considerada integralmente aplicada e cumprida com a intimação desta sentença.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Classe – Assunto: Termo Circunstanciado - Posse de Drogas para Consumo Pessoal” e “CONDENAR o réu JEAN CAMILO FLORENTINO XAVIER [...] como incurso na pena do artigo 28, caput, inciso I, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: A sentença condena pelo art. 28 e identifica o processo como posse para consumo pessoal, mas não informa que a imputação original era pelo art. 33 nem declara desclassificação. Sem essa informação, não se pode registrar desclassificação para o art. 28.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença dispensa o relatório e não atribui à defesa pedido de desclassificação ou tese de consumo pessoal. A declaração atribuída ao acusado sobre a destinação da droga não é pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “Laudo químico-toxicológico definitivo (fls. 12/14), o qual atestou resultado positivo para cocaína” e “1 porção contendo 0.38g de cocaína”\nParte da sentença: fundamentação\nRaciocínio: O laudo e a fundamentação identificam a substância como cocaína. Embora o policial tenha descrito uma pedra de crack, prevalece o laudo toxicológico.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “resultado positivo para cocaína”\nParte da sentença: fundamentação\nRaciocínio: Maconha não está entre as drogas identificadas na pergunta 3, portanto esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “1 porção contendo 0.38g de cocaína”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa 0.38 g de cocaína. Não se soma crack, pois o laudo identificou a substância como cocaína.\nResposta provisória: 0.38\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “avistou JEAN próximo a um local de vendas de drogas”; “já fez diversas abordagens policiais com o autor em locais conhecidos como ponto de tráfico de drogas”; “durante revista pessoal foi localizada no bolso de trás da calça, uma pedra de crack”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona local de venda ou ponto de tráfico e uma pedra individualizada, que se enquadra como droga fracionada. Não menciona dinheiro, petrechos ou investigação prévia anterior à abordagem.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “CONDENAR o réu JEAN CAMILO FLORENTINO XAVIER [...] como incurso na pena do artigo 28, caput, inciso I”\nParte da sentença: dispositivo\nRaciocínio: Pela regra de aplicabilidade, esta pergunta só se aplica se o desfecho for condenação por tráfico ou desclassificação para o art. 28. A sentença não informa imputação original pelo art. 33 nem declara desclassificação, então não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “JEAN foi ouvido e liberado no local”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que ele foi liberado no local após a abordagem, sem dizer que foi preso ou autuado em flagrante. Isso indica que não houve prisão na apreensão.\nResposta provisória: Não\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “especialmente, a pequena quantidade de droga apreendida e a primariedade técnica”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma a primariedade técnica e não reconhece reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “O Tema 506 do STF trata especificamente da descriminalização do porte de maconha para uso pessoal”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o Tema 506 do STF, ainda que conclua que ele não se aplica ao caso.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa que o réu estava preso, respondeu em liberdade ou teve a prisão mantida ou revogada. Não há sinal suficiente para determinar a situação prisional quando a sentença foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “CONDENAR o réu JEAN CAMILO FLORENTINO XAVIER [...] como incurso na pena do artigo 28, caput, inciso I”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica a condenação por tráfico. A sentença não condena pelo art. 33, e não há informação de imputação original pelo tráfico ou de desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “à sanção de Advertência sobre os efeitos das drogas”\nParte da sentença: dispositivo\nRaciocínio: Esta pergunta só se aplica a condenação por tráfico. A sentença aplica advertência pelo art. 28 e não fixa pena privativa de liberdade por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Miguelópolis, 24 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 24 de novembro de 2026; convertida para o formato DD/MM/AAAA.\nResposta provisória: 24/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 0.38,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"24/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 8832,
+  "tokens_saida": 3748,
+  "custo_usd": 0.00297785
+ },
+ "erro": null,
+ "segundos": 24.6
+}

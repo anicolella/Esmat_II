@@ -1,0 +1,44 @@
+{
+ "cd_doc": "AX0001TXU0000-196--126562583",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:50:12+00:00",
+ "texto_cortado": false,
+ "caracteres": 26124,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 8.2,
+  "5": 66.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": 20.0,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: IGOR GUILHERME MENDES DOS SANTOS e ERYK HENRIQUE SILVA HARTMAN são nomeados nessa ordem no dispositivo; o primeiro réu é ERYK HENRIQUE SILVA HARTMAN.\nFrase que abre a fundamentação: “Decido.”\nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva, a fim de condenar ERYK HENRIQUE SILVA HARTMAN e IGOR GUILHERME MENDES DOS SANTOS, qualificados nos autos, como incursos no art. 33, caput, §4º da Lei 11.343/06, ao cumprimento de 1(um) ano e 8 (oito) meses de reclusão e pagamento de 166 (cento e sessenta e seis) dias multa.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “a fim de condenar ERYK HENRIQUE SILVA HARTMAN e IGOR GUILHERME MENDES DOS SANTOS, qualificados nos autos, como incursos no art. 33, caput, §4º da Lei 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput, com aplicação do § 4º.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “No mérito, pugnou pela absolvição quanto aos delitos de tráfico de drogas, associação para o tráfico e resistência, em razão da insuficiência probatória e da ausência de elementos seguros aptos a amparar um decreto condenatório.”\nParte da sentença: relatório\nRaciocínio: A defesa do réu selecionado pediu absolvição, sem pedido de desclassificação para o art. 28 ou uso próprio. A declaração do réu de que estava com maconha para consumo não é pedido da defesa.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “drogas ilícitas consistentes em 8,2 gramas (oito gramas e vinte centigramas) de Cannabis Sativa L, ou seja, maconha” e “66 gramas (sessenta e seis gramas) de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença identifica maconha e cocaína entre as drogas apreendidas; a fundamentação também confirma a presença de THC e cocaína nos laudos.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “8,2 gramas (oito gramas e vinte centigramas) de Cannabis Sativa L, ou seja, maconha”\nParte da sentença: relatório\nRaciocínio: A sentença informa 8,2 gramas de maconha, sem indicar outro peso de maconha na ordem de preferência prevista.\nResposta provisória: 8.2\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “66 gramas (sessenta e seis gramas) de cocaína”\nParte da sentença: relatório\nRaciocínio: A sentença informa 66 gramas de cocaína e não menciona crack; portanto, o total aplicável é 66 gramas.\nResposta provisória: 66\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O policial militar Danilo Lopes de Sousa disse que o local já era conhecido como ponto de venda de drogas.”; “após o recebimento da denúncia anônima sobre a prática de tráfico de drogas no local”; “Eryk e Igor traziam porções de drogas consigo”; “havia balança de precisão e outros utensílios utilizados na prática da traficância”; “Igor estar portando dinheiro”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona porções, dinheiro, balança e utensílios, local conhecido como ponto de venda e denúncia anônima anterior à abordagem. Esses trechos correspondem a todas as opções indicadas, exceto “Nenhum mencionado”.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “O policial militar Danilo Lopes de Sousa disse que [...] Eryk e Igor traziam porções de drogas consigo.”; “Eles confessaram, informalmente, a prática do tráfico de drogas.”\nParte da sentença: fundamentação\nRaciocínio: A autoria é atribuída pelos depoimentos policiais. A confissão informal mencionada pelos policiais não conta segundo a orientação, e a sentença não cita confissão judicial, testemunha não policial que incrimine o réu nem prova técnica ou documental de autoria.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “A prisão em flagrante dos réus foi convertida em preventiva em 22 de maio de 2026”\nParte da sentença: relatório\nRaciocínio: A sentença informa expressamente a prisão em flagrante do réu selecionado.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Em relação aos antecedentes, nada consta em desfavor do acusado.”; “cabível a aplicação do privilégio previsto no § 4º do art. 33 da Lei 11.343/06 pela primariedade dos acusados”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que nada consta em relação aos antecedentes e reconhece a primariedade do réu, sem reconhecer reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não menciona o Tema 506, o RE 635.659, o critério de 40 gramas ou seis plantas fêmeas, nem o julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Réu Preso”; “EXPEÇAM-SE ALVARÁS DE SOLTURA”\nParte da sentença: dispositivo\nRaciocínio: A sentença identifica o réu como preso e determina a expedição de alvarás de soltura, sinais de que estava preso antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Na terceira fase, cabível a aplicação do privilégio previsto no § 4º do art. 33 da Lei 11.343/06 pela primariedade dos acusados e pelo fato de não restar comprovado que integrem organização criminosa. Atenuo as penas em 2/3”\nParte da sentença: dosimetria\nRaciocínio: A sentença aplica expressamente o privilégio do § 4º e reduz a pena em 2/3.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “resultando as penas em: 1(um) ano e 8 (oito) meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva pelo tráfico é de um ano e oito meses; convertendo em meses, são 20.\nResposta provisória: 20\n\n14. Data da sentença\nTrecho: “Franca, 03 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 3 de novembro de 2026.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. Quantos gramas de maconha?\": 8.2,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 66,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 20,\n  \"14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14638,
+  "tokens_saida": 2957,
+  "custo_usd": 0.0033081
+ },
+ "erro": null,
+ "segundos": 20.6
+}

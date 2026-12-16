@@ -1,0 +1,41 @@
+{
+ "cd_doc": "GZ00003KZ0000-572--126729473",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:25:37+00:00",
+ "texto_cortado": false,
+ "caracteres": 6933,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-10"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: CRISTIANO VIEIRA LOPES  \nFrase que abre a fundamentação: Não informada; a sentença registra que “o relatório e a fundamentação do dispositivo sentencial que segue foram feitos de forma oral”, sem transcrever seu início.  \nFrase que abre o dispositivo: “Ante o exposto e considerando tudo mais que dos autos consta, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DESCLASSIFICAR a conduta imputada a CRISTIANO VIEIRA LOPES, qualificado nos autos, do crime tipificado no artigo 33, caput, da Lei nº 11.343/2006 para a infração do artigo 28, *caput*, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica expressamente a imputação do art. 33 para o art. 28.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Encerrada a instrução, foi dada a palavra ao Promotor de Justiça e à defesa para oferecimento de suas alegações finais orais, que foram gravadas em mídia digital e disponibilizadas nos autos.”\nParte da sentença: relatório\nRaciocínio: A sentença informa que houve alegações finais orais, mas não registra que a defesa pediu desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “AUTORIZAR A DESTRUIÇÃO/INCINERAÇÃO DEFINITIVA do entorpecente apreendido nos autos”\nParte da sentença: dispositivo\nRaciocínio: A sentença menciona entorpecente, mas não identifica qual droga; aplica-se “Não informado” quando a substância não é especificada.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: “AUTORIZAR A DESTRUIÇÃO/INCINERAÇÃO DEFINITIVA do entorpecente apreendido nos autos”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica se maconha estiver identificada entre as drogas da pergunta 3, o que não ocorre.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “AUTORIZAR A DESTRUIÇÃO/INCINERAÇÃO DEFINITIVA do entorpecente apreendido nos autos”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica se cocaína ou crack estiverem identificados entre as drogas da pergunta 3, o que não ocorre.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “o relatório e a fundamentação do dispositivo sentencial que segue foram feitos de forma oral, publicados e lidos em audiência, na presença das partes, por meio de registro audiovisual.”\nParte da sentença: fundamentação\nRaciocínio: No texto fornecido, não há menção a porções individualizadas, dinheiro, petrechos, local conhecido de venda ou denúncia/investigação prévia; os conteúdos orais não foram transcritos.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Abertos os trabalhos, foram inquiridas as testemunhas PM Conrado Dini de Paula e PM Fernando Roberto Vieira e, em seguida, interrogado o acusado, sendo os depoimentos colhidos em meio digital.”\nParte da sentença: relatório\nRaciocínio: A fundamentação sobre autoria não foi transcrita e a sentença não cita confissão, testemunha não policial ou prova técnica/documental de autoria. Pelo critério de não haver prova independente citada, a resposta é Sim.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante - 2535803/2026”\nParte da sentença: relatório\nRaciocínio: A origem do documento é expressamente identificada como comunicação de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “observando-se que a condenação pelo artigo 28 da Lei nº 11.343/2006 não gera reincidência nem maus antecedentes criminais.”\nParte da sentença: dispositivo\nRaciocínio: O trecho enuncia o efeito jurídico da condenação pelo art. 28, mas não informa se o réu tinha reincidência ou maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: não informado\nRaciocínio: A sentença não informa se o réu estava preso ou respondia em liberdade no momento da decisão.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DESCLASSIFICAR a conduta imputada a CRISTIANO VIEIRA LOPES [...] do crime tipificado no artigo 33, caput, da Lei nº 11.343/2006 para a infração do artigo 28, *caput*”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico, e o dispositivo desclassifica a conduta para o art. 28.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “CONDENAR o réu CRISTIANO VIEIRA LOPES à pena de advertência sobre os efeitos das drogas”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico; aqui houve desclassificação para o art. 28 e aplicação de advertência.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Em 10 de novembro de 2026, às 15 horas, sob a presidência do MM. Juiz de Direito”\nParte da sentença: relatório\nRaciocínio: Como a sentença foi proferida oralmente em audiência, usa-se a data da audiência.\nResposta provisória: 10/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"10/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9593,
+  "tokens_saida": 3465,
+  "custo_usd": 0.002931475
+ },
+ "erro": null,
+ "segundos": 23.3
+}

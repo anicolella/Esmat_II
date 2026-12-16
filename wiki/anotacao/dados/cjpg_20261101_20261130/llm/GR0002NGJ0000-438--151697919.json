@@ -1,0 +1,44 @@
+{
+ "cd_doc": "GR0002NGJ0000-438--151697919",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:24:30+00:00",
+ "texto_cortado": false,
+ "caracteres": 25455,
+ "respostas": {
+  "1": "Outro",
+  "2": "Sim",
+  "3": [
+   "Outra"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: PATRIK DOS SANTOS KAWAMOTO  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva veiculada na denúncia, para o fim de:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “DESCLASSIFICAR a imputação formulada contra PATRIK DOS SANTOS KAWAMOTO do artigo 33, caput, da Lei nº 11.343/2006 para o tipo do artigo 33, § 3º, da Lei Federal nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica a imputação para o art. 33, § 3º, não para o art. 28. A orientação classifica esse desfecho como “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, requereu a desclassificação da conduta para o delito previsto no artigo 28 da Lei nº 11.343/2006 ou para a figura descrita no artigo 33, § 3º, do mesmo diploma legal”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa de Patrik pedido subsidiário de desclassificação para o art. 28. Isso satisfaz o critério da pergunta.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “o laudo pericial de fls. 163/165, que atestou positivo para a substância entorpecente MDA (TENANFETAMINA)”\nParte da sentença: fundamentação\nRaciocínio: O laudo toxicológico identifica MDA (tenanfetamina), uma droga sintética, enquadrada como “Outra”. Não há identificação toxicológica de maconha, cocaína ou crack para o réu selecionado.\nResposta provisória: [\"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “MDA (TENANFETAMINA)”\nParte da sentença: fundamentação\nRaciocínio: A droga identificada não inclui maconha. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “MDA (TENANFETAMINA)”\nParte da sentença: fundamentação\nRaciocínio: A droga identificada no laudo não é cocaína nem crack. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “recebeu informações de um transeunte de que um indivíduo estaria embarcando em um ônibus fretado com destino a Ilha Solteira para participação em uma festa rave, transportando drogas sintéticas”; “foram encontrados comprimidos de drogas sintéticas”; “foi encontrada apenas uma quantia em dinheiro com Patrick”\nParte da sentença: fundamentação\nRaciocínio: A informação do transeunte foi recebida antes da abordagem; a sentença menciona comprimidos em unidades e dinheiro com Patrik. Esses trechos correspondem a informação prévia, droga fracionada ou embalada e dinheiro apreendido.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Confirmou que os entorpecentes encontrados lhe pertenciam”; “Posteriormente, foi interrogado o acusado Patrick dos Santos Kawamoto”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação registra a confissão do próprio réu sobre a propriedade dos entorpecentes, além dos depoimentos policiais. Como cita prova independente da palavra policial, a autoria não se resume a esses depoimentos.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “foi dada voz de prisão aos envolvidos e que ambos foram conduzidos ao plantão policial”\nParte da sentença: fundamentação\nRaciocínio: A sentença registra voz de prisão no contexto da abordagem e condução ao plantão policial. Isso atende ao critério de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “o réu não registra antecedentes criminais”; “compatível com a primariedade”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma que Patrik não registra antecedentes criminais e o considera primário. Conforme a orientação, a resposta é “Não”.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Concedo ao sentenciado Patrik dos Santos Kawamoto o direito de recorrer em liberdade, ausentes os requisitos autorizadores da custódia cautelar preventiva”\nParte da sentença: dispositivo\nRaciocínio: A sentença concede o direito de recorrer em liberdade, mas não declara expressamente se ele estava preso ou respondia ao processo em liberdade no momento da decisão. Pela orientação, essa menção isolada não basta para afirmar que estava solto.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “DESCLASSIFICAR a imputação formulada contra PATRIK DOS SANTOS KAWAMOTO do artigo 33, caput, da Lei nº 11.343/2006 para o tipo do artigo 33, § 3º, da Lei Federal nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O desfecho não é condenação por tráfico, mas desclassificação para o art. 33, § 3º. Pela regra de aplicabilidade, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “DESCLASSIFICAR a imputação formulada contra PATRIK DOS SANTOS KAWAMOTO do artigo 33, caput, da Lei nº 11.343/2006 para o tipo do artigo 33, § 3º”\nParte da sentença: dispositivo\nRaciocínio: A condenação foi pelo art. 33, § 3º, e não por tráfico. Pela regra de aplicabilidade, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Penápolis, data da assinatura.”\nParte da sentença: dispositivo\nRaciocínio: O fecho não informa uma data concreta, apenas indica que corresponde à data da assinatura. Assim, não é possível determinar a data da sentença pelo texto fornecido.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 13629,
+  "tokens_saida": 4418,
+  "custo_usd": 0.003912475
+ },
+ "erro": null,
+ "segundos": 31.1
+}

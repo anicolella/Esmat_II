@@ -1,0 +1,46 @@
+{
+ "cd_doc": "6C0008EDI0000-50--79674551",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:36:28+00:00",
+ "texto_cortado": false,
+ "caracteres": 28663,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 293.99,
+  "5": 3533.13,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-03"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: DAVID OLIVEIRA DA SILVA  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Diante do exposto, JULGO IMPROCEDENTE a presente ação penal, para ABSOLVER o réu DAVID OLIVEIRA DA SILVA”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO IMPROCEDENTE a presente ação penal, para ABSOLVER o réu DAVID OLIVEIRA DA SILVA, qualificado nos autos, das imputações que o deram como incurso nas sanções do artigo 33, caput, da Lei nº 11.343/2006, com fundamento no artigo 386, VII, do Código de Processo Penal.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa reiterou o pleito.”\nParte da sentença: relatório\nRaciocínio: O pleito reiterado pela defesa era de absolvição, conforme o relato dos debates; a sentença não atribui à defesa pedido de desclassificação para o art. 28 ou de reconhecimento de uso pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “6 porções de cocaína, com massa líquida de 3.336,52g; 387 porções de cocaína, com peso líquido de 164,79g; 122 porções de cocaína na forma crack, com peso líquido de 31,82g; 7 unidades de ICE (Tetrahidrocannabinol - THC), com peso líquido de 1,4g; 41 porções de haxixe (Tetrahidrocannabinol - THC), com peso líquido de 7,53g; 114 porções de maconha (Tetrahidrocannabinol - THC), com peso líquido total de 293,99g”\nParte da sentença: relatório\nRaciocínio: A sentença lista cocaína, crack e maconha, além de ICE e haxixe, que se enquadram na opção “Outra”.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “114 porções de maconha (Tetrahidrocannabinol - THC), com peso líquido total de 293,99g”\nParte da sentença: relatório\nRaciocínio: A sentença informa o peso líquido total da maconha em gramas; não se somam haxixe nem extratos.\nResposta provisória: 293.99\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “6 porções de cocaína, com massa líquida de 3.336,52g; 387 porções de cocaína, com peso líquido de 164,79g; 122 porções de cocaína na forma crack, com peso líquido de 31,82g”\nParte da sentença: relatório\nRaciocínio: Somam-se os pesos líquidos de cocaína e crack: 3336.52 + 164.79 + 31.82 = 3533.13 gramas.\nResposta provisória: 3533.13\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O guarda Gabriel já tinha recolhido a bolsinha de mão e a sacola dispensadas no início da fuga e nela havia crack, cocaína e maconha, cerca de cem porções.” / “Dentro do barraco, havia materiais de construção e, sobre uma mesa, um saco transparente com porção grande cocaína. Havia também embalagens, balança.” / “estavam em patrulhamento em local conhecido como de venda de drogas”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona porções individualizadas, balança e embalagens, além de local conhecido como ponto de venda. Não menciona dinheiro apreendido nem denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “JULGO IMPROCEDENTE a presente ação penal, para ABSOLVER o réu DAVID OLIVEIRA DA SILVA”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho foi absolvição, e não condenação por tráfico ou desclassificação para o art. 28, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “O réu foi preso em flagrante delito e, por ocasião da comunicação ao juízo, teve a sua prisão convertida em preventiva.”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolve o réu e não apresenta dosimetria nem reconhece reincidência ou maus antecedentes. A referência à condenação anterior aparece no relato da acusação, não como reconhecimento judicial.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Estando o réu detido pela imputação, expeça-se o competente alvará de soltura em seu favor.”\nParte da sentença: dispositivo\nRaciocínio: A ordem de expedição de alvará de soltura por estar detido pela imputação indica que o réu estava preso quando a sentença foi proferida.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO IMPROCEDENTE a presente ação penal, para ABSOLVER o réu DAVID OLIVEIRA DA SILVA”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho não foi condenação por tráfico, a pergunta sobre aplicação ou afastamento do § 4º não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO IMPROCEDENTE a presente ação penal, para ABSOLVER o réu DAVID OLIVEIRA DA SILVA”\nParte da sentença: dispositivo\nRaciocínio: O réu foi absolvido da imputação de tráfico e a sentença não fixa pena pelo art. 33; portanto, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 03 de novembro de 2026” / “Publicada a sentença em audiência”\nParte da sentença: relatório\nRaciocínio: A sentença foi proferida em audiência, então aplica-se a data da audiência, no formato DD/MM/AAAA.\nResposta provisória: 03/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 293.99,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 3533.13,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"03/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15223,
+  "tokens_saida": 4028,
+  "custo_usd": 0.003916724999999999
+ },
+ "erro": null,
+ "segundos": 25.3
+}

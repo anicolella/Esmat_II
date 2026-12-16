@@ -1,0 +1,43 @@
+{
+ "cd_doc": "GJ0002A4N0000-595--125066518",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:23:03+00:00",
+ "texto_cortado": false,
+ "caracteres": 9554,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": 3.0,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não",
+  "10": "Sim",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-18"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: GUSTAVO LOPES DE ALMEIDA PORTO.\nAbertura da fundamentação: “FUNDAMENTO E DECIDO. Trata-se de ação penal pública incondicionada proposta com a finalidade de apurar a responsabilidade criminal do réu G.L.A.P., pela prática da conduta descrita no artigo 28, caput, da Lei Federal nº 11.343/2006.”\nAbertura do dispositivo: “Ante o exposto, e atenta a tudo mais que dos autos consta, JULGO PROCEDENTE a pretensão punitiva estatal para condenar G.L.A.P. por incurso no artigo 28, inciso I, da Lei 11.343/2006, ao cumprimento da pena de prestação de advertência sobre os efeitos da droga.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva estatal para condenar G.L.A.P. por incurso no artigo 28, inciso I, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena pelo art. 28, e a sentença informa que a imputação era originalmente pelo art. 28, não pelo art. 33. Assim, não se trata de desclassificação de tráfico para uso próprio; o desfecho quanto ao tráfico é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa técnica alegou atipicidade material da conduta pela quantidade ínfima de droga apreendida e pugnou pela extensão analógica dos fundamentos do julgamento do Recurso Extraordinário 635.659 do Supremo Tribunal Federal (Tema 506).”\nParte da sentença: relatório\nRaciocínio: A defesa alegou atipicidade material e invocou o Tema 506, mas a sentença não atribui a ela pedido de desclassificação para o art. 28. A condenação por esse artigo não substitui um pedido que não foi registrado.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “revelando a presença do alcaloide cocaína”\nParte da sentença: fundamentação\nRaciocínio: O laudo pericial definitivo identificou cocaína. A regra determina prevalecer o laudo toxicológico.\nResposta provisória: [\"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “revelando a presença do alcaloide cocaína”\nParte da sentença: fundamentação\nRaciocínio: A droga identificada foi cocaína, não maconha. Como a maconha não está entre as drogas da pergunta 3, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “a substância sólida particulada acondicionada nos sete microtubos plásticos do tipo Eppendorf (lacre nº 007907) apreendidos em poder do réu perfez a massa líquida de 3,0 gramas, revelando a presença do alcaloide cocaína”\nParte da sentença: fundamentação\nRaciocínio: O laudo informa massa líquida de 3,0 gramas de cocaína. Não há crack mencionado a somar.\nResposta provisória: 3.0\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “a guarnição detinha conhecimento prévio e específico de informes da corporação dando conta de que o automóvel abordado era costumeiramente utilizado para o transporte e entrega de substâncias entorpecentes no município de Serra Negra/SP”; “localizando no bolso de sua bermuda sete microtubos contendo pó branco com características de cocaína”; “quantia pecuniária de R$ 26,00 (vinte e seis reais) arrecadada no interior do veículo por ocasião do flagrante”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona a droga acondicionada em porções individualizadas, dinheiro apreendido no veículo e informes prévios sobre o uso do automóvel para transporte e entrega de entorpecentes. Aplico as categorias de droga fracionada ou embalada, dinheiro apreendido e denúncia anônima ou investigação prévia.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Interrogado formalmente perante este juízo, o réu G.L.A.P. confirmou a posse da droga, reiterando sua condição de usuário”\nParte da sentença: fundamentação\nRaciocínio: O juiz cita a confirmação da posse pelo réu em interrogatório judicial, que é prova independente dos depoimentos policiais para atribuir a droga a ele. Portanto, a autoria não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “quantia pecuniária de R$ 26,00 (vinte e seis reais) arrecadada no interior do veículo por ocasião do flagrante”\nParte da sentença: dispositivo\nRaciocínio: A sentença menciona o flagrante, mas não afirma expressamente que o réu foi preso, autuado ou conduzido preso. A referência ao flagrante, por si só, não confirma a prisão conforme o critério indicado.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Aplico ao réu a pena de advertência, em razão de sua primariedade”\nParte da sentença: dosimetria\nRaciocínio: A sentença afirma expressamente a primariedade do réu e não reconhece reincidência ou maus antecedentes.\nResposta provisória: Não\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “Do mesmo modo, não acolho a tese de atipicidade material formulada sob a alegação de incidência dos fundamentos do Tema 506 do Supremo Tribunal Federal ao porte de cocaína.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o Tema 506 do STF.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O réu G.L.A.P. foi regularmente citado e intimado por videoconferência no estabelecimento prisional em 23 de setembro de 2026.”\nParte da sentença: relatório\nRaciocínio: A sentença registra que o réu estava em estabelecimento prisional em setembro, mas não informa se permanecia preso na data da sentença, em novembro. Não cabe presumir que a situação se manteve.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva estatal para condenar G.L.A.P. por incurso no artigo 28, inciso I, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo não condena por tráfico; esta pergunta só se aplica quando o desfecho é condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva estatal para condenar G.L.A.P. por incurso no artigo 28, inciso I, da Lei 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico, condição necessária para aplicação desta pergunta.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Serra Negra, 18 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: Não consta data de sentença proferida em audiência; aplica-se a data indicada no fecho da sentença.\nResposta provisória: 18/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 3.0,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"18/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 10420,
+  "tokens_saida": 3465,
+  "custo_usd": 0.00303485
+ },
+ "erro": null,
+ "segundos": 22.9
+}

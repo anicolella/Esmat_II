@@ -1,0 +1,43 @@
+{
+ "cd_doc": "AI0000WRX0000-602--140580409",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:42:42+00:00",
+ "texto_cortado": false,
+ "caracteres": 27542,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": 64.71,
+  "5": 4.84,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": "Sim",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 84.0,
+  "14": "2026-11-05"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MAURICIO ALVES DE LIMA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO.”  \nFrase que abre o dispositivo: “Posto isso, JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR o réu MAURICIO ALVES DE LIMA, qualificado nos autos, como incurso nas sanções do artigo 33, caput, da Lei nº 11.343/2006, à pena de 7 (sete) anos de reclusão, no regime inicial FECHADO e pagamento de 700 (setecentos) dias-multa, no mínimo legal.”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)  \nTrecho: “JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR o réu MAURICIO ALVES DE LIMA, qualificado nos autos, como incurso nas sanções do artigo 33, caput, da Lei nº 11.343/2006”  \nParte da sentença: dispositivo  \nRaciocínio: O dispositivo condena expressamente o réu pelo art. 33, caput, da Lei nº 11.343/2006.  \nResposta provisória: Condenação por tráfico\n\n2. Pedido da defesa de desclassificação para o art. 28  \nTrecho: “No mérito, pugnou pela absolvição por insuficiência probatória [...] Subsidiariamente, requereu a fixação da pena-base no patamar mínimo legal”  \nParte da sentença: relatório  \nRaciocínio: A defesa pediu absolvição e apresentou pedidos subsidiários sobre a pena e o regime, sem pedido de desclassificação para o art. 28 ou para uso próprio.  \nResposta provisória: Não\n\n3. Drogas apreendidas  \nTrecho: “o réu trazia consigo expressiva diversidade de entorpecentes, totalizando mais de 170 porções individualizadas para o comércio, incluindo drogas de altíssimo poder destrutivo e lesivo à saúde individual e pública, como o ‘crack’ e o ‘ice’”; “distribuídos em 100 porções de skunk (46,97g de THC), 33 porções de crack (4,26g de cocaína), 33 porções de ice (4,34g de THC), 5 porções de maconha (17,74g) e 3 tubos de cocaína em pó (0,58g)”  \nParte da sentença: fundamentação  \nRaciocínio: A sentença identifica maconha e skunk, cocaína em pó, crack e ice. Conforme as categorias fornecidas, skunk conta como maconha e ice como outra droga.  \nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha  \nTrecho: “100 porções de skunk (46,97g de THC) [...] 5 porções de maconha (17,74g)”  \nParte da sentença: fundamentação  \nRaciocínio: A orientação inclui skunk como maconha e determina somar suas formas, mas não somar extratos como ice. Assim, somo 46.97 g de skunk e 17.74 g de maconha: 64.71 g.  \nResposta provisória: 64.71\n\n5. Quantos gramas de cocaína e crack, somados  \nTrecho: “33 porções de crack (4,26g de cocaína) [...] e 3 tubos de cocaína em pó (0,58g)”  \nParte da sentença: fundamentação  \nRaciocínio: Somo o peso do crack e o da cocaína em pó, sem incluir as outras drogas: 4.26 + 0.58 = 4.84 g.  \nResposta provisória: 4.84\n\n6. Indícios de comércio mencionados  \nTrecho: “estavam em patrulhamento em local recorrente na mercancia de drogas e depararam com o indivíduo que, assustado com a viatura, fugiu para dentro do imóvel situado na Rua Pedro Del Santoro. Ingressando no encalço do fugitivo, conseguiram realizar a abordagem do acusado, encontrando a sacola contendo as diversas porções de drogas descritas nos autos, todas individualizadas e embaladas para difusão ilícita.”  \nParte da sentença: fundamentação  \nRaciocínio: O trecho registra porções individualizadas e embaladas e um local recorrente na mercancia de drogas. Não menciona dinheiro apreendido, petrechos ou denúncia/investigação prévia anterior à abordagem.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais  \nTrecho: “o réu declarou informalmente que estava comercializando entorpecentes”; “Ao ser interrogado em Juízo [...] o acusado MAURICIO ALVES DE LIMA negou a imputação delitiva”  \nParte da sentença: fundamentação  \nRaciocínio: Na discussão da autoria, a sentença não cita confissão do réu, testemunha não policial ou prova técnica/documental de autoria. A admissão informal é relatada pelos policiais e, pelo critério da pergunta, não é prova independente da palavra policial.  \nResposta provisória: Sim\n\n8. Prisão em flagrante  \nTrecho: “O acusado foi preso em flagrante delito em 29 de julho de 2026”  \nParte da sentença: relatório  \nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.  \nResposta provisória: Sim\n\n9. Reincidência ou maus antecedentes  \nTrecho: “O réu ostenta maus antecedentes”; “Presente, contudo, a circunstância agravante genérica da reincidência”  \nParte da sentença: dosimetria  \nRaciocínio: A dosimetria reconhece expressamente tanto maus antecedentes quanto reincidência.  \nResposta provisória: Sim\n\n10. Menção ao Tema 506 do STF ou ao RE 635.659  \nTrecho: nenhum trecho encontrado  \nParte da sentença: fundamentação  \nRaciocínio: Não encontrei menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida  \nTrecho: “Nego ao sentenciado o direito de recorrer em liberdade, mantendo a sua prisão preventiva”  \nParte da sentença: dispositivo  \nRaciocínio: A sentença determina a manutenção da prisão preventiva do réu.  \nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)  \nTrecho: “o acusado não preenche os requisitos do artigo 33, § 4º, da Lei nº 11.343/2006 em virtude de sua reincidência e maus antecedentes”  \nParte da sentença: dosimetria  \nRaciocínio: A sentença examina o § 4º e nega sua aplicação por reincidência e maus antecedentes.  \nResposta provisória: Afastado\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses  \nTrecho: “torno a reprimenda definitiva em 7 (sete) anos de reclusão”  \nParte da sentença: dosimetria  \nRaciocínio: A pena definitiva é de 7 anos; convertendo para meses, 7 × 12 = 84.  \nResposta provisória: 84\n\n14. Data da sentença  \nTrecho: “Sorocaba, 05 de novembro de 2026.”  \nParte da sentença: dispositivo  \nRaciocínio: Não há indicação de que a sentença tenha sido proferida em audiência; uso a data expressa no fecho.  \nResposta provisória: 05/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": 64.71,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 4.84,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 84,\n  \"14. 14. Data da sentença\": \"05/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 15308,
+  "tokens_saida": 3605,
+  "custo_usd": 0.0037158499999999997
+ },
+ "erro": null,
+ "segundos": 23.2
+}

@@ -1,0 +1,42 @@
+{
+ "cd_doc": "CE00008A00000-318--125066689",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:00:42+00:00",
+ "texto_cortado": false,
+ "caracteres": 26120,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Sim",
+  "3": [
+   "Maconha"
+  ],
+  "4": 7.76,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Sim",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: RAFAEL HENRIQUE DA SILVA BUENO  \nFrase que abre a fundamentação: “DECIDO.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PARCIALMENTE PROCEDENTE a pretensão punitiva deduzida em juízo e o faço para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER o réu RAFAEL HENRIQUE DA SILVA BUENO, qualificado nos autos, da imputação que lhe foi dirigida pelo artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu selecionado da imputação do art. 33. Pelo critério da pergunta, esse desfecho é absolvição.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “subsidiariamente, pela desclassificação para o artigo 28 da Lei de Drogas”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa de Rafael pedido subsidiário de desclassificação para o art. 28. O pedido da defesa conta mesmo que não tenha sido acolhido.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “as circunstâncias objetivas da apreensão confirmam que Rafael portava estritamente quatro porções de maconha, cuja massa líquida constatada pericialmente foi de 7,76 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença atribui a Rafael porções de maconha. Também esclarece que as substâncias encontradas na árvore eram de natureza diversa e não estavam sob a guarda dele.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “quatro porções de maconha, cuja massa líquida constatada pericialmente foi de 7,76 gramas”\nParte da sentença: fundamentação\nRaciocínio: A sentença informa a massa líquida pericial da maconha atribuída a Rafael. Convertida para o formato solicitado, a quantidade é 7.76 gramas.\nResposta provisória: 7.76\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “O acusado não guardava substâncias idênticas às ocultadas na árvore, onde havia apenas cocaína e crack, entorpecentes de natureza diversa daquele encontrado em sua posse.”\nParte da sentença: fundamentação\nRaciocínio: A sentença distingue as drogas da árvore das porções de maconha que Rafael portava. Como cocaína ou crack não estão entre as drogas atribuídas a ele na pergunta 3, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Em revista pessoal em Rafael, foram localizadas quatro porções de maconha e R$ 140,00 em dinheiro.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona droga em porções individualizadas e dinheiro apreendido com Rafael. Não menciona, na fundamentação, local conhecido de venda ou denúncia/investigação prévia; e registra a ausência de balança e outros elementos desse tipo.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Por sua vez, o acusado Rafael retratou em juízo a suposta admissão informal colhida no calor dos fatos e esclareceu que trabalha em depósito de bebidas e que se dirigiu àquele ponto conhecido com a exclusiva finalidade de adquirir entorpecente para consumo próprio. Afirmou que comprou da corré Amanda as quatro porções de maconha que trazia no bolso”\nParte da sentença: fundamentação\nRaciocínio: O juiz também registra a versão do próprio réu em juízo, na qual admite que portava a maconha, embora sustente que era para consumo próprio. Essa prova independente da palavra policial torna a resposta “Não”.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “A prisão em flagrante foi convertida em preventiva em audiência de custódia”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que houve prisão em flagrante e conversão em prisão preventiva.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A discussão sobre primariedade e antecedentes na dosimetria refere-se a Amanda. A sentença não trata de reincidência ou maus antecedentes de Rafael, e a absolvição não permite presumir resposta negativa.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: “incide na espécie a orientação vinculante fixada pelo Supremo Tribunal Federal no julgamento do Recurso Extraordinário nº 635.659 (Tema 506 da Repercussão Geral)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente tanto o RE 635.659 quanto o Tema 506 do STF.\nResposta provisória: Sim\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeçam-se imediatamente os competentes ALVARÁS DE SOLTURA em favor dos réus RAFAEL HENRIQUE DA SILVA BUENO e AMANDA DE SOUZA OLIVEIRA MOÇO, colocando-os em liberdade incontinenti”\nParte da sentença: dispositivo\nRaciocínio: A ordem de expedição de alvará de soltura em favor de Rafael indica que ele estava preso por este processo antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o réu RAFAEL HENRIQUE DA SILVA BUENO, qualificado nos autos, da imputação que lhe foi dirigida pelo artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O réu selecionado foi absolvido da imputação de tráfico. Como a pergunta 12 só se aplica a condenação por tráfico, não cabe avaliar o § 4º para ele.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o réu RAFAEL HENRIQUE DA SILVA BUENO, qualificado nos autos, da imputação que lhe foi dirigida pelo artigo 33, caput, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O réu selecionado foi absolvido da imputação de tráfico e não recebeu pena por esse crime. A pergunta só se aplica a condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Leme, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data indicada no fecho da sentença é 11 de novembro de 2026. No formato solicitado, corresponde a 11/11/2026.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 7.76,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Sim\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14601,
+  "tokens_saida": 3516,
+  "custo_usd": 0.0035829750000000004
+ },
+ "erro": null,
+ "segundos": 26.5
+}

@@ -1,0 +1,39 @@
+{
+ "cd_doc": "CG00003PI0000-191--65447286",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:02:17+00:00",
+ "texto_cortado": false,
+ "caracteres": 6340,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha"
+  ],
+  "4": 20.6,
+  "5": null,
+  "6": [
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-11"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: FERNANDO DOS SANTOS  \nFrase que abre a fundamentação: “Decido.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo improcedente o pedido para absolver FERNANDO e ROGÉRIO na forma do artigo 386, VII, do CPP.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “Ante o exposto, julgo improcedente o pedido para absolver FERNANDO e ROGÉRIO na forma do artigo 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente FERNANDO, réu selecionado, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em debates orais o Ministério Público e a Defesa apresentaram suas manifestações.”\nParte da sentença: relatório\nRaciocínio: A sentença apenas registra que houve manifestações em debates, sem informar pedido da defesa de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “100 porções de maconha, com massa líquida total de 20,6 gramas”; “Rogério tinha pino com cocaína”\nParte da sentença: relatório; fundamentação\nRaciocínio: A apreensão de maconha não é individualizada entre os réus, então considero a quantidade total. A cocaína é atribuída especificamente a Rogério, não a Fernando.\nResposta provisória: [\"Maconha\"]\n\n4. Quantos gramas de maconha?\nTrecho: “100 porções de maconha, com massa líquida total de 20,6 gramas”\nParte da sentença: relatório\nRaciocínio: A sentença informa a massa líquida total da maconha como 20,6 gramas e não apresenta outro peso de laudo definitivo ou de constatação.\nResposta provisória: 20.6\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “Rogério tinha pino com cocaína”\nParte da sentença: fundamentação\nRaciocínio: A cocaína não está entre as drogas atribuídas ao réu selecionado na pergunta 3; por isso, a pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Em depoimento o policial Souto afirma que estavam em patrulhamento em ponto de venda de entorpecentes.”\nParte da sentença: fundamentação\nRaciocínio: A referência a “ponto de venda de entorpecentes” corresponde ao critério de local conhecido de venda. Não há indicação de dinheiro apreendido com Fernando, e os demais indícios descritos são atribuídos a outros réus ou aparecem apenas no relatório.\nResposta provisória: [\"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ante o exposto, julgo improcedente o pedido para absolver FERNANDO e ROGÉRIO na forma do artigo 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica quando há condenação por tráfico ou desclassificação para o art. 28; o desfecho foi absolvição.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: “Com a aproximação dos agentes, FERNANDO teria tentado fugir, mas foi detido.”\nParte da sentença: relatório\nRaciocínio: A sentença relata que Fernando foi detido, mas não afirma que houve prisão em flagrante, autuação ou condução preso nos termos do critério.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Não é possível fundamentar condenação nos antecedentes dos acusado”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma que não se pode fundamentar a condenação nos antecedentes, mas não reconhece reincidência nem maus antecedentes de Fernando.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: sentença inteira\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Expeça-se alvará de soltura em favor dos acusados.”\nParte da sentença: dispositivo\nRaciocínio: A ordem de expedição de alvará de soltura indica que Fernando estava preso antes da decisão sobre sua liberdade.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Ante o exposto, julgo improcedente o pedido para absolver FERNANDO e ROGÉRIO na forma do artigo 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico; Fernando foi absolvido.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “Ante o exposto, julgo improcedente o pedido para absolver FERNANDO e ROGÉRIO na forma do artigo 386, VII, do CPP.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta só se aplica em caso de condenação por tráfico; Fernando foi absolvido e não recebeu pena por esse crime.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Ferraz de Vasconcelos, 11 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: O fecho da sentença informa a data de 11 de novembro de 2026.\nResposta provisória: 11/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\"],\n  \"4. 4. Quantos gramas de maconha?\": 20.6,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"11/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 9212,
+  "tokens_saida": 3776,
+  "custo_usd": 0.0030393499999999997
+ },
+ "erro": null,
+ "segundos": 28.1
+}

@@ -1,0 +1,43 @@
+{
+ "cd_doc": "GM000063V0000-302--126654800",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:23:19+00:00",
+ "texto_cortado": false,
+ "caracteres": 28656,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Cocaína",
+   "Outra"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 75.0,
+  "14": "2026-11-06"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MARCUS VINICIUS MEDINA DE FRANÇA  \nFrase que abre a fundamentação: “Não prosperam as preliminares de ilicitude da prova digital e de violação à cadeia de custódia.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para o fim de CONDENAR, como incursos nos artigos 33, ‘caput’ e 35, ambos da Lei nº 11.343/06, em concurso material, o réu MARCUS VINICIUS MEDINA DE FRANÇA à pena de 10 anos de reclusão, em regime inicial fechado, e ao pagamento de 1.500 dias-multa, no mínimo legal, e o réu GABRIEL DE MELO MATOS à pena de 8 anos de reclusão, em regime inicial semiaberto, e ao pagamento de 1.200 dias-multa, no mínimo legal.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “CONDENAR, como incursos nos artigos 33, ‘caput’ e 35, ambos da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena Marcus Vinicius expressamente pelo art. 33, caput.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Subsidiariamente, requereu a desclassificação da conduta para a prevista no art. 28, Lei nº 11.343/06”\nParte da sentença: relatório\nRaciocínio: A sentença atribui à defesa de Marcus Vinicius pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “na residência de Marcus Vinícius foram apreendidas porções de haxixe”; “foram apreendidas sete porções de haxixe”; “uma balança com sujidades de cocaína”\nParte da sentença: fundamentação\nRaciocínio: Haxixe se enquadra em “Outra”. A sentença também menciona sujidades de cocaína na balança apreendida, então incluo “Cocaína”.\nResposta provisória: [\"Cocaína\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “foram apreendidas porções de haxixe”\nParte da sentença: fundamentação\nRaciocínio: A droga descrita é haxixe, que não se soma como maconha segundo a orientação; maconha não está entre as drogas da pergunta 3.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “uma balança com sujidades de cocaína (fls. 210/212)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona cocaína, mas não informa seu peso. A resposta fica em branco conforme a orientação.\nResposta provisória:\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “foram apreendidas sete porções de haxixe, uma balança de precisão e a quantia aproximada de R$ 1.100,00 em espécie”; “investigações por conta de denúncias de associação entre os réus”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona droga em porções, dinheiro apreendido, balança de precisão e investigação prévia motivada por denúncias. Não menciona local conhecido de venda.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “a prova extraída do aparelho celular apreendido evidencia que os acusados atuavam de forma coordenada e estável na comercialização de entorpecentes”\nParte da sentença: fundamentação\nRaciocínio: A sentença aponta mensagens do celular como prova documental independente dos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “auto de prisão em flagrante delito (fls. 11/16)”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona expressamente o auto de prisão em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “presente a agravante da reincidência, que é por duas condenações específicas”\nParte da sentença: dosimetria\nRaciocínio: O juiz reconhece expressamente a reincidência de Marcus Vinicius.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério das 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “O acusado Marcus Vinicius respondeu ao processo preso”; “Recomende-se, pois, na prisão em que se encontra.”\nParte da sentença: dispositivo\nRaciocínio: A sentença afirma que Marcus respondeu preso e determina que seja recomendado na prisão em que se encontra.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Inaplicável o disposto no § 4º do artigo 33 da Lei nº 11.343/06”\nParte da sentença: dosimetria\nRaciocínio: O juiz examina expressamente o § 4º e afasta sua aplicação a Marcus Vinicius.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “aumento as penas de 1/4 para 6 anos e 3 meses de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena do tráfico de Marcus Vinicius é fixada em 6 anos e 3 meses, antes da soma com a pena da associação. Isso corresponde a 75 meses.\nResposta provisória: 75\n\n14. Data da sentença\nTrecho: “Jaú, 06 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 6 de novembro de 2026.\nResposta provisória: 06/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Outra\"],\n  \"4. Quantos gramas de maconha?\": null,\n  \"5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 75,\n  \"14. Data da sentença\": \"06/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 14662,
+  "tokens_saida": 3110,
+  "custo_usd": 0.0033876
+ },
+ "erro": null,
+ "segundos": 22.1
+}

@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CM000139Y0000-50--79751518",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:06:16+00:00",
+ "texto_cortado": false,
+ "caracteres": 18493,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 272.4,
+  "5": 50.2,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": null,
+  "13": null,
+  "14": "2026-11-05"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7
+ ],
+ "analise": "Réu selecionado: JOÃO GABRIEL DE SOUZA MOREIRA  \nFrase que abre a fundamentação: “A pretensão punitiva deduzida na denúncia é improcedente.”  \nFrase que abre o dispositivo: “Ante o exposto e considerando tudo o mais que dos autos consta, JULGO IMPROCEDENTE a pretensão punitiva estatal deduzida na denúncia para:”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “ABSOLVER o réu JOÃO GABRIEL DE SOUZA MOREIRA, qualificado nos autos, das imputações referentes aos artigos 33, caput, e 35, caput, ambos combinados com o artigo 40, inciso VI, da Lei nº 11.343/2006, e ao artigo 333, caput, do Código Penal”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve o réu selecionado da imputação do art. 33.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Em alegações finais por memoriais, ambas as partes pugnaram pela improcedência da ação penal, requerendo tanto o Ministério Público quanto a d. Defesa a absolvição dos réus em relação a todas as imputações”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição, mas não atribui à defesa pedido de desclassificação para o art. 28 ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “86 porções de maconha (massa líquida de 271,3 g), 1 porção de maconha em resina (1,1 g), 97 pedras de crack (28,8 g) e 70 microtubos com cocaína (21,4 g).”\nParte da sentença: relatório\nRaciocínio: A sentença relaciona maconha, crack e cocaína entre as substâncias apreendidas e não apresenta informação contraditória sobre as drogas.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “86 porções de maconha (massa líquida de 271,3 g), 1 porção de maconha em resina (1,1 g)”\nParte da sentença: relatório\nRaciocínio: Somam-se as massas líquidas informadas para as duas formas de maconha: 271.3 g + 1.1 g.\nResposta provisória: 272.4\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “97 pedras de crack (28,8 g) e 70 microtubos com cocaína (21,4 g).”\nParte da sentença: relatório\nRaciocínio: Somam-se as massas informadas de crack e cocaína: 28.8 g + 21.4 g.\nResposta provisória: 50.2\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Na fundamentação não são mencionados, como indícios relativos ao caso, droga fracionada, dinheiro apreendido, petrechos, local conhecido de venda ou denúncia/investigação prévia. As quantidades e formas de apresentação aparecem apenas no relatório.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “A imputação em relação a JOÃO GABRIEL DE SOUZA MOREIRA apoia-se substancialmente na narrativa dos agentes da Força Tática”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação aponta como base da imputação os relatos policiais sobre a suposta confissão informal, que não é prova independente. Não cita confissão judicial ou policial do réu, testemunha não policial ou prova técnica ou documental independente que o vincule às drogas.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença registra comunicações de prisão em flagrante e identifica o réu como preso.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria (não há trecho)\nRaciocínio: A sentença não discute reincidência nem maus antecedentes; a absolvição não permite inferir essas circunstâncias.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “REVOGO A PRISÃO PREVENTIVA dos acusados e determino a imediata expedição de ALVARÁS DE SOLTURA CLAUSULADOS em favor de JOÃO GABRIEL DE SOUZA MOREIRA e JOÃO FRANCISCO DE MELO”\nParte da sentença: dispositivo\nRaciocínio: A revogação da prisão preventiva e a expedição de alvará de soltura indicam que o réu estava preso antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “ABSOLVER o réu JOÃO GABRIEL DE SOUZA MOREIRA, qualificado nos autos, das imputações referentes aos artigos 33, caput, e 35, caput”\nParte da sentença: dispositivo\nRaciocínio: O desfecho quanto ao tráfico foi absolvição, e as perguntas 12 e 13 só se aplicam em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “ABSOLVER o réu JOÃO GABRIEL DE SOUZA MOREIRA, qualificado nos autos, das imputações referentes aos artigos 33, caput, e 35, caput”\nParte da sentença: dispositivo\nRaciocínio: Não houve condenação por tráfico, portanto não há pena definitiva pelo art. 33; a pergunta só se aplica em caso de condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Publicada em audiência. [...] São Paulo, 05 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa que foi publicada em audiência e registra no fecho a data de 5 de novembro de 2026.\nResposta provisória: 05/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. 4. Quantos gramas de maconha?\": 272.4,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 50.2,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"05/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12646,
+  "tokens_saida": 3618,
+  "custo_usd": 0.0033896
+ },
+ "erro": null,
+ "segundos": 27.7
+}

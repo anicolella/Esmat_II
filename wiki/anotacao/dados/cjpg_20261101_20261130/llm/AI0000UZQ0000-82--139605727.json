@@ -1,0 +1,44 @@
+{
+ "cd_doc": "AI0000UZQ0000-82--139605727",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:42:04+00:00",
+ "texto_cortado": false,
+ "caracteres": 20295,
+ "respostas": {
+  "1": "Absolvição",
+  "2": "Não",
+  "3": [
+   "Maconha",
+   "Cocaína"
+  ],
+  "4": 141.93,
+  "5": 133.52,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": "2026-11-18"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  7,
+  12
+ ],
+ "analise": "Réu selecionado: NALBER RIACHO DE ALMEIDA  \nFrase que abre a fundamentação: “FUNDAMENTO E DECIDO. A pretensão punitiva estatal há de ser julgada improcedente...”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO IMPROCEDENTE a presente ação penal...”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “para absolver o réu NALBER RIACHO DE ALMEIDA da imputação da prática do crime tipificado no artigo 33, caput, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo absolve expressamente o réu da imputação do art. 33, com fundamento no art. 386, VII, do CPP.\nResposta provisória: Absolvição\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A Defesa, por sua vez, pugnou pela absolvição, ou, subsidiariamente, pela imposição de pena e regime de cumprimento brandos.”\nParte da sentença: relatório\nRaciocínio: A defesa pediu absolvição ou pena e regime mais brandos, sem pedido de desclassificação para o art. 28, uso próprio ou consumo pessoal.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: “03 porções de ‘MACONHA’ com massa líquida de 5g, 1.425 porções ‘COCAÍNA’ com massa líquida de 109,08g, 147 porções ‘COCAÍNA’ com massa líquida de 24,44g e 277 porções ‘MACONHA’ com massa líquida de 136,93g”\nParte da sentença: relatório\nRaciocínio: A descrição da apreensão identifica maconha e cocaína. A sentença não identifica como crack as porções descritas como cocaína.\nResposta provisória: [\"Maconha\", \"Cocaína\"]\n\n4. Quantos gramas de maconha?\nTrecho: “03 porções de ‘MACONHA’ com massa líquida de 5g” e “277 porções ‘MACONHA’ com massa líquida de 136,93g”\nParte da sentença: relatório\nRaciocínio: Somam-se as duas massas líquidas de maconha informadas: 5 + 136.93 = 141.93 gramas.\nResposta provisória: 141.93\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “1.425 porções ‘COCAÍNA’ com massa líquida de 109,08g” e “147 porções ‘COCAÍNA’ com massa líquida de 24,44g”\nParte da sentença: relatório\nRaciocínio: Somam-se as massas líquidas identificadas como cocaína: 109.08 + 24.44 = 133.52 gramas. Não se acrescenta crack, pois a sentença identifica ambas as porções como cocaína.\nResposta provisória: 133.52\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “O outro indivíduo que recebeu a mochila saiu pulando muros das residências e não foi abordado. Ele abandonou aquela mochila em uma residência, e conseguimos recuperá-la. Nela estavam as porções de entorpecentes.” / “Alegou que a droga teria sido apreendida em uma ‘biqueira’ existente no bairro onde mora”\nParte da sentença: fundamentação\nRaciocínio: A referência a porções indica droga fracionada. A menção a uma “biqueira” existente no bairro também corresponde a local conhecido de venda; não há menção, nessa parte, a dinheiro ou petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Eu não posso afirmar que o réu pilotava a motocicleta ou foi a pessoa que correu na primeira ocorrência.” / “em juízo não houve a confirmação de que o réu era o condutor da motocicleta como a ele foi imputado na peça inicial acusatória.”\nParte da sentença: fundamentação\nRaciocínio: A sentença não cita confissão do crime, testemunha não policial ou prova técnica/documental que atribua ao réu a autoria deste fato. A propriedade da motocicleta e os fatos de outro processo não são apresentados como prova independente de que ele praticou este tráfico.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: “Dias depois, fizemos a abordagem do condutor dessa mesma motocicleta. Era o acusado e ele tinha droga consigo.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona uma abordagem posterior, mas não afirma que o réu foi preso em flagrante ou autuado. Para o fato julgado, não há indicação expressa de prisão em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença absolutória não faz dosimetria nem reconhece reincidência ou maus antecedentes. A referência a condenação em primeira instância em outro processo não equivale ao reconhecimento de reincidência ou maus antecedentes neste julgamento.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: Não há indicação de que o réu estivesse preso, respondesse em liberdade ou tivesse prisão preventiva mantida ou revogada.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “para absolver o réu NALBER RIACHO DE ALMEIDA da imputação da prática do crime tipificado no artigo 33, caput, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: Como o desfecho foi absolvição, a pergunta sobre o tráfico privilegiado não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “para absolver o réu NALBER RIACHO DE ALMEIDA da imputação da prática do crime tipificado no artigo 33, caput, da Lei nº 11.343/06.”\nParte da sentença: dispositivo\nRaciocínio: Como não houve condenação por tráfico, não há pena privativa de liberdade definitiva pelo art. 33.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 18/11/2026 às 13:00h, na 3ª Vara do Foro de Boituva” / “Data da Audiência: 07/04/2025”\nParte da sentença: relatório\nRaciocínio: Como a sentença foi proferida em audiência, uso a data indicada na abertura do termo como data em que a audiência ocorreu; o cabeçalho traz uma data conflitante.\nResposta provisória: 18/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Absolvição\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": 141.93,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 133.52,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"18/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13261,
+  "tokens_saida": 6286,
+  "custo_usd": 0.004800475
+ },
+ "erro": null,
+ "segundos": 42.8
+}

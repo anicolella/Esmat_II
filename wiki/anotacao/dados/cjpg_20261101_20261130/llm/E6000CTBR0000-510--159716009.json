@@ -1,0 +1,39 @@
+{
+ "cd_doc": "E6000CTBR0000-510--159716009",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:11:37+00:00",
+ "texto_cortado": false,
+ "caracteres": 1863,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": "Sim",
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Reconhecido",
+  "13": null,
+  "14": "2026-11-16"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: EMERSON EDUARDO DA SILVA NASCIMENTO  \nFrase que abre a fundamentação: Não informada no trecho fornecido.  \nFrase que abre o dispositivo: “Ante o exposto e o mais que dos autos consta, JULGO PROCEDENTE a pretensão acusatória”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão acusatória e, com fundamento no artigo 33, ‘caput’, c.c. o seu §4º, da Lei nº 11.343/06, CONDENO o acusado EMERSON EDUARDO DA SILVA NASCIMENTO”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena expressamente o réu pelo art. 33, caput, com o § 4º.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: O trecho fornecido não registra pedido da defesa de desclassificação para o art. 28. Conforme a orientação, quando não há pedido registrado, a resposta é “Não”.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: O trecho fornecido não informa quais drogas foram apreendidas. Não é possível identificar uma substância específica.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A maconha não está identificada entre as drogas da pergunta 3; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: Cocaína e crack não estão identificados entre as drogas da pergunta 3; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: O trecho fornecido não menciona indícios de comércio na fundamentação ou na dosimetria. Assim, entre as opções disponíveis, não há indício mencionado.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: No trecho fornecido não é citada confissão, testemunha não policial ou prova técnica ou documental de autoria. Pelo critério indicado, a resposta é “Sim”.\nResposta provisória: Sim\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: O trecho não informa prisão em flagrante, autuação ou outra circunstância que permita confirmar ou afastar essa hipótese.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: O trecho fornecido não contém dosimetria nem trata de reincidência ou maus antecedentes.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: Não há menção, no trecho fornecido, ao Tema 506, ao RE 635.659, aos critérios de quantidade ou ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “fica restabelecida a liberdade provisória inicialmente concedida [...] Expeça-se a alvará de soltura clausulado.”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo restabelece a liberdade provisória e determina a expedição de alvará de soltura, sinalizando que o réu estava preso antes da decisão sobre a prisão.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “com fundamento no artigo 33, ‘caput’, c.c. o seu §4º, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena expressamente o réu pelo art. 33, caput, combinado com o § 4º.\nResposta provisória: Reconhecido\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: O dispositivo informa a pena restritiva de direitos, mas o trecho fornecido não informa a pena privativa de liberdade definitiva fixada na terceira fase.\nResposta provisória: Não informado\n\n14. Data da sentença\nTrecho: “Rio Claro, 16 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: O fecho da sentença informa a data de 16 de novembro de 2026.\nResposta provisória: 16/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Sim\",\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Reconhecido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"16/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 7916,
+  "tokens_saida": 2845,
+  "custo_usd": 0.00241185
+ },
+ "erro": null,
+ "segundos": 18.4
+}

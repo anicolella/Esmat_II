@@ -1,0 +1,42 @@
+{
+ "cd_doc": "AI0000XA60000-238--141131034",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T09:42:47+00:00",
+ "texto_cortado": false,
+ "caracteres": 16146,
+ "respostas": {
+  "1": "Desclassificação para o art. 28",
+  "2": "Sim",
+  "3": [
+   "Cocaína"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Local conhecido de venda"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não",
+  "12": null,
+  "13": null,
+  "14": "2026-11-24"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [
+  12
+ ],
+ "analise": "Réu selecionado: RENAN CASSEMIRO DA SILVA  \nFrase que abre a fundamentação: “Trata-se de ação penal pública incondicionada em razão da prática do crime previsto no artigo 33, caput, da Lei nº 11.343/06.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE EM PARTE a pretensão punitiva estatal, nos termos do requerimento do Ministério Público, para, desclassificada a conduta descrita na denúncia, CONDENAR o réu RENAN CASSEMIRO DA SILVA pela prática do crime previsto no artigo 28, caput, da Lei nº 11.343/06, sem, contudo, fixar pena, pelas razões acima expostas, valendo esta sentença condenatória como advertência apenas jurídica.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “para, desclassificada a conduta descrita na denúncia, CONDENAR o réu RENAN CASSEMIRO DA SILVA pela prática do crime previsto no artigo 28, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo desclassifica a conduta imputada para o art. 28 e condena o réu por esse artigo.\nResposta provisória: Desclassificação para o art. 28\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “Por sua vez, a Defesa pleiteou a desclassificação para o crime do artigo 28 da Lei de Drogas.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à Defesa o pedido de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “32 potes de maconha, pesando aproximadamente 121,4g, 28 tabletes de maconha, pesando aproximadamente 111,8g, 24 saquinhos de maconha, pesando aproximadamente 54,5g, 50 potes de maconha do tipo ‘ice’, pesando aproximadamente 115,8g, 56 papelotes de cocaína, pesando aproximadamente 45g, 43 pinos de cocaína, pesando aproximadamente 59,9g, 11 tubos de ‘crack’, pesando aproximadamente 62,2g, e 121 saquinhos de ‘crack’, pesando aproximadamente 43,7g”\nParte da sentença: relatório\nRaciocínio: A sentença lista maconha, cocaína e crack entre as substâncias apreendidas; também menciona “ice”, classificado nas opções como Outra. A apreensão não é individualizada por réu.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\", \"Outra\"]\n\n4. Quantos gramas de maconha?\nTrecho: “32 potes de maconha, pesando aproximadamente 121,4g, 28 tabletes de maconha, pesando aproximadamente 111,8g, 24 saquinhos de maconha, pesando aproximadamente 54,5g”\nParte da sentença: relatório\nRaciocínio: Somam-se os pesos informados das porções identificadas como maconha: 121.4 + 111.8 + 54.5 = 287.7 g. O “ice” não é somado, pois a orientação o exclui.\nResposta provisória: 287.7\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “56 papelotes de cocaína, pesando aproximadamente 45g, 43 pinos de cocaína, pesando aproximadamente 59,9g, 11 tubos de ‘crack’, pesando aproximadamente 62,2g, e 121 saquinhos de ‘crack’, pesando aproximadamente 43,7g”\nParte da sentença: relatório\nRaciocínio: Somam-se os pesos de cocaína e crack: 45 + 59.9 + 62.2 + 43.7 = 210.8 g.\nResposta provisória: 210.8\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Com RENAN havia apenas um pino de cocaína”; “realizava patrulhamento preventivo em região de tráfico”; “Indicou o local da boca de fumo na CDHU”\nParte da sentença: fundamentação\nRaciocínio: O pino indica droga fracionada ou embalada, e os relatos situam a abordagem em região de tráfico e identificam uma boca de fumo. O dinheiro é descrito como encontrado com ROBSON, não com RENAN.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Não negou que estava com o pino, mas explicou que era para uso próprio”\nParte da sentença: fundamentação\nRaciocínio: O réu admitiu em juízo que estava com o pino de cocaína, embora afirmasse que era para consumo próprio. Essa declaração é prova independente dos depoimentos policiais para a posse da droga.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Considero, ainda, que o réu foi preso em flagrante em 10 de agosto de 2026”\nParte da sentença: fundamentação\nRaciocínio: A sentença afirma expressamente que o réu foi preso em flagrante.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “Embora o réu tenha reconhecido condenação anterior por tráfico”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona uma condenação anterior, mas não a reconhece como reincidência nem como maus antecedentes, tampouco informa o trânsito em julgado.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório, fundamentação, dosimetria e dispositivo\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou seis plantas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “permaneceu preso até a revogação da medida em audiência, em 19 de novembro de 2026”\nParte da sentença: fundamentação\nRaciocínio: A sentença registra que o réu permaneceu preso preventivamente até a revogação da medida, com expedição de alvará de soltura antes da sentença.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “CONDENAR o réu RENAN CASSEMIRO DA SILVA pela prática do crime previsto no artigo 28, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O desfecho é a desclassificação para o art. 28, não uma condenação por tráfico; portanto, esta pergunta não se aplica.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “sem, contudo, fixar pena”\nParte da sentença: dispositivo\nRaciocínio: O réu foi condenado pelo art. 28 após desclassificação, e não por tráfico; além disso, a sentença não fixou pena privativa de liberdade.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Ibiuna, 24 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data consta no fecho da sentença e está no formato DD/MM/AAAA.\nResposta provisória: 24/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Desclassificação para o art. 28\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Local conhecido de venda\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Não discutido\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": \"24/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 12156,
+  "tokens_saida": 4811,
+  "custo_usd": 0.0039248500000000006
+ },
+ "erro": null,
+ "segundos": 33.0
+}

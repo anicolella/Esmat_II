@@ -1,0 +1,44 @@
+{
+ "cd_doc": "CM0001AFL0000-50--80031660",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:07:59+00:00",
+ "texto_cortado": false,
+ "caracteres": 20373,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Sim",
+  "3": [
+   "Maconha",
+   "Cocaína",
+   "Crack"
+  ],
+  "4": 51.27,
+  "5": 34.5,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Dinheiro apreendido",
+   "Local conhecido de venda",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 84.0,
+  "14": "2026-11-18"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: MARCOS ANTONIO FRANCISCO DE MELO  \nFrase que abre a fundamentação: “A relação processual instaurou-se e desenvolveu-se com estrita observância das garantias constitucionais do devido processo legal, do contraditório e da ampla defesa.”  \nFrase que abre o dispositivo: “Ante o exposto, JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR o réu MARCOS ANTONIO FRANCISCO DE MELO, qualificado nos autos, como incurso nas sanções do artigo 33, ‘caput’, da Lei nº 11.343/2006, à pena de 07 (sete) anos de reclusão, em regime inicial fechado, e ao pagamento de 700 (setecentos) dias-multa, fixada a unidade no valor mínimo de 1/30 (um trigésimo) do salário-mínimo nacional vigente ao tempo do crime, devidamente corrigido.”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO PROCEDENTE a pretensão punitiva deduzida na denúncia para CONDENAR o réu MARCOS ANTONIO FRANCISCO DE MELO [...] como incurso nas sanções do artigo 33, ‘caput’, da Lei nº 11.343/2006”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu pelo art. 33, caput, da Lei nº 11.343/2006.\nResposta provisória: Condenação por tráfico\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: “A defesa, por seu turno, reiterou os pedidos formulados em sua manifestação inicial, pugnando pela absolvição por falta de provas e, subsidiariamente, pela desclassificação para o delito do artigo 28 da Lei nº 11.343/2006.”\nParte da sentença: relatório\nRaciocínio: A sentença atribui expressamente à defesa pedido subsidiário de desclassificação para o art. 28.\nResposta provisória: Sim\n\n3. Quais drogas foram apreendidas?\nTrecho: “MARCOS ANTONIO FRANCISCO DE MELO trazia consigo [...] 44 porções de cocaína (18,1 g), 47 porções de crack (16,4 g), 18 porções de maconha (44,17 g) e 19 porções de skunk (7,1 g)”; “O referido laudo pericial definitivo atestou categoricamente resultado positivo para tetrahidrocannabinol (THC) e positivo para cocaína.”\nParte da sentença: relatório e fundamentação\nRaciocínio: A sentença identifica cocaína, crack e maconha. O skunk é incluído na opção Maconha conforme a orientação; não há outra droga distinta mencionada.\nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “18 porções de maconha (44,17 g) e 19 porções de skunk (7,1 g)”\nParte da sentença: relatório\nRaciocínio: Somo as quantidades informadas de maconha e skunk, tratado como maconha pela orientação: 44.17 + 7.1 = 51.27 g.\nResposta provisória: 51.27\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “44 porções de cocaína (18,1 g), 47 porções de crack (16,4 g)”\nParte da sentença: relatório\nRaciocínio: Somo as quantidades informadas de cocaína e crack: 18.1 + 16.4 = 34.5 g.\nResposta provisória: 34.5\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: “Abordado logo após um desses atos de entrega, o acusado foi flagrado trazendo consigo diversas porções de drogas individualmente embaladas e prontas para entrega, além da quantia de R$ 130,00 em cédulas fracionadas”; “realizaram prévia campana velada por cerca de vinte minutos”; “em conhecido ponto de comercialização ilícita.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas individualmente embaladas, dinheiro apreendido, campana prévia e local conhecido de comercialização. Não menciona balança ou outros petrechos.\nResposta provisória: [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “que fizeram uma campana de uns 20 minutos e gravaram o tráfico ocorrendo; que gravaram o Marcos vendendo para dois ou três usuários”\nParte da sentença: fundamentação\nRaciocínio: Além dos depoimentos policiais, a fundamentação registra gravações em vídeo da venda, que constituem prova independente indicada pela orientação. Portanto, a prova da autoria não se resume aos depoimentos policiais.\nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Documento de Origem: Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante, Comunicação de Prisão em Flagrante”\nParte da sentença: relatório\nRaciocínio: A sentença identifica expressamente comunicação de prisão em flagrante relativa ao réu.\nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O réu ostenta maus antecedentes”; “identifica-se a presença da circunstância agravante da reincidência específica”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece tanto maus antecedentes quanto reincidência específica.\nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério dos 40 gramas ou das seis plantas fêmeas, nem ao julgamento do STF sobre porte de maconha para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “nego ao sentenciado o direito de recorrer em liberdade, mantendo a sua prisão preventiva”; “Recomende-se o réu no estabelecimento prisional em que se encontra recolhido.”\nParte da sentença: dispositivo\nRaciocínio: A sentença mantém a prisão preventiva e afirma que o réu está recolhido em estabelecimento prisional.\nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Tampouco incide a causa especial de diminuição prevista no artigo 33, § 4º, da Lei nº 11.343/2006 (tráfico privilegiado), pleiteada pela defesa.”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina expressamente a causa de diminuição do § 4º e nega sua incidência.\nResposta provisória: Afastado\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “consolida-se a sanção penal definitiva do réu MARCOS ANTONIO FRANCISCO DE MELO no patamar de 07 (sete) anos de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de 7 anos; convertendo para meses, 7 × 12 = 84.\nResposta provisória: 84\n\n14. Data da sentença\nTrecho: “São Paulo, 18 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A data no fecho da sentença é 18 de novembro de 2026.\nResposta provisória: 18/11/2026",
+ "estruturada": "{\n  \"1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Sim\",\n  \"3. Quais drogas foram apreendidas?\": [\"Maconha\", \"Cocaína\", \"Crack\"],\n  \"4. Quantos gramas de maconha?\": 51.27,\n  \"5. Quantos gramas de cocaína e crack, somados?\": 34.5,\n  \"6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Dinheiro apreendido\", \"Local conhecido de venda\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 84,\n  \"14. Data da sentença\": \"18/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 13177,
+  "tokens_saida": 3841,
+  "custo_usd": 0.003567475
+ },
+ "erro": null,
+ "segundos": 26.1
+}

@@ -1,0 +1,39 @@
+{
+ "cd_doc": "GY00001EM0000-42--126983696",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:25:21+00:00",
+ "texto_cortado": false,
+ "caracteres": 5486,
+ "respostas": {
+  "1": "Outro",
+  "2": "Não",
+  "3": [
+   "Não informado"
+  ],
+  "4": null,
+  "5": null,
+  "6": [
+   "Nenhum mencionado"
+  ],
+  "7": null,
+  "8": "Não informado",
+  "9": "Não informado",
+  "10": "Não",
+  "11": "Não informado",
+  "12": null,
+  "13": null,
+  "14": null
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: L.M.N. (primeiro nomeado no dispositivo)  \nFrase que abre a fundamentação: “Fundamento e decido.”  \nFrase que abre o dispositivo: “Assim, considerando o parecer retro do Dr. Promotor de Justiça (fls. 4045/4049), desde logo, JULGO EXTINTA a pena de multa imposta aos sentenciados L.M.N. e R.F.B. [...]”\n\n1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\nTrecho: “JULGO EXTINTA a pena de multa imposta aos sentenciados L.M.N. e R.F.B.”\nParte da sentença: dispositivo\nRaciocínio: Para L.M.N., o dispositivo extingue a pena de multa, mas não decide sobre condenação, desclassificação ou absolvição pelo art. 33. Assim, o desfecho quanto ao tráfico é “Outro”.\nResposta provisória: Outro\n\n2. A sentença registra pedido da defesa de desclassificação para o art. 28?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não registra pedido da defesa de desclassificação para o art. 28, consumo pessoal ou uso próprio.\nResposta provisória: Não\n\n3. Quais drogas foram apreendidas?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A sentença não identifica drogas apreendidas atribuídas a L.M.N.; por isso, aplica-se apenas “Não informado”.\nResposta provisória: [\"Não informado\"]\n\n4. Quantos gramas de maconha?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A pergunta não se aplica, pois a pergunta 3 não identificou maconha entre as drogas apreendidas.\nResposta provisória: não se aplica\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A pergunta não se aplica, pois a pergunta 3 não identificou cocaína nem crack entre as drogas apreendidas.\nResposta provisória: não se aplica\n\n6. Que indícios de comércio a sentença menciona?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A fundamentação não menciona os indícios de comércio listados. As referências posteriores a objetos apreendidos estão no dispositivo, que não é a parte considerada para esta pergunta.\nResposta provisória: [\"Nenhum mencionado\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: A pergunta não se aplica porque o desfecho da pergunta 1 não foi condenação por tráfico nem desclassificação para o art. 28.\nResposta provisória: não se aplica\n\n8. Houve prisão em flagrante?\nTrecho: nenhum trecho encontrado\nParte da sentença: relatório\nRaciocínio: A sentença não informa se L.M.N. foi preso em flagrante.\nResposta provisória: Não informado\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: nenhum trecho encontrado\nParte da sentença: dosimetria\nRaciocínio: A sentença não trata de reincidência ou maus antecedentes de L.M.N.\nResposta provisória: Não informado\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, aos critérios de quantidade de maconha ou ao julgamento do STF sobre porte para consumo.\nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: nenhum trecho encontrado\nParte da sentença: dispositivo\nRaciocínio: A sentença não informa se L.M.N. estava preso ou respondia em liberdade quando foi proferida.\nResposta provisória: Não informado\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “JULGO EXTINTA a pena de multa imposta aos sentenciados L.M.N. e R.F.B.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta não se aplica porque o desfecho da pergunta 1 não foi condenação por tráfico.\nResposta provisória: não se aplica\n\n13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\nTrecho: “JULGO EXTINTA a pena de multa imposta aos sentenciados L.M.N. e R.F.B.”\nParte da sentença: dispositivo\nRaciocínio: A pergunta não se aplica porque o desfecho da pergunta 1 não foi condenação por tráfico.\nResposta provisória: não se aplica\n\n14. Data da sentença\nTrecho: “Aos 11 de Setembro de 2026, faço estes autos conclusos ao EXMO. SR. DR. BRAYHER ABRÃO BARRETO, MM. Juiz de Direito.”\nParte da sentença: relatório\nRaciocínio: A data indicada é a da conclusão dos autos, não a data da sentença; não há data de prolação ou assinatura informada.\nResposta provisória: Não informado",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Outro\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Não informado\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": null,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Nenhum mencionado\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": null,\n  \"8. 8. Houve prisão em flagrante?\": \"Não informado\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Não informado\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Não informado\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": null,\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": null,\n  \"14. 14. Data da sentença\": null\n}",
+ "uso": {
+  "tokens_entrada": 8927,
+  "tokens_saida": 3260,
+  "custo_usd": 0.002745725
+ },
+ "erro": null,
+ "segundos": 22.2
+}

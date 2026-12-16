@@ -1,0 +1,43 @@
+{
+ "cd_doc": "CM0001B7X0000-50--79768621",
+ "modelo": "gpt-6-luna",
+ "prompt": "v2.1",
+ "data": "2026-12-16T10:08:19+00:00",
+ "texto_cortado": false,
+ "caracteres": 13246,
+ "respostas": {
+  "1": "Condenação por tráfico",
+  "2": "Não",
+  "3": [
+   "Cocaína",
+   "Crack",
+   "Outra"
+  ],
+  "4": null,
+  "5": 5235.1,
+  "6": [
+   "Droga fracionada ou embalada",
+   "Balança ou outros petrechos",
+   "Denúncia anônima ou investigação prévia"
+  ],
+  "7": "Não",
+  "8": "Sim",
+  "9": "Sim",
+  "10": "Não",
+  "11": "Sim",
+  "12": "Afastado",
+  "13": 60.0,
+  "14": "2026-11-09"
+ },
+ "problemas": {},
+ "anuladas_por_condicao": [],
+ "analise": "Réu selecionado: KAUAN AMARO BRITO  \nFrase que abre a fundamentação: “A ação penal é procedente.”  \nFrase que abre o dispositivo: “Ante o exposto, julgo PROCEDENTE a pretensão punitiva do Estado, e o faço para declarar o réu KAUAN AMARO BRITO como incurso no artigo 33, caput, da Lei nº 11.343/06”\n\n1. Desfecho quanto ao crime de tráfico (art. 33)\nTrecho: “declarar o réu KAUAN AMARO BRITO como incurso no artigo 33, caput, da Lei nº 11.343/06”\nParte da sentença: dispositivo\nRaciocínio: O dispositivo condena o réu selecionado pelo art. 33, caput.  \nResposta provisória: Condenação por tráfico\n\n2. Pedido da defesa de desclassificação para o art. 28\nTrecho: “a defesa dos réus requer a absolvição, ante a insuficiência do conjunto probatório. Em tese subsidiária, requereu o reconhecimento da circunstância atenuante da confissão, a aplicação do redutor”\nParte da sentença: relatório\nRaciocínio: A sentença registra pedido de absolvição e pedidos subsidiários de dosimetria, mas não pedido de desclassificação para o art. 28.  \nResposta provisória: Não\n\n3. Drogas apreendidas\nTrecho: “59600g de Tetrahidrocannabinol (THC), 680g de Tetrahidrocannabinol (THC), 3359.5g de cocaína; e 1875.6g de crack.”\nParte da sentença: dosimetria\nRaciocínio: A sentença identifica maconha pelo THC, além de cocaína e crack. Como a apreensão não é separada por réu, considero a apreensão total.  \nResposta provisória: [\"Maconha\", \"Cocaína\", \"Crack\"]\n\n4. Quantos gramas de maconha?\nTrecho: “59600g de Tetrahidrocannabinol (THC), 680g de Tetrahidrocannabinol (THC)”\nParte da sentença: dosimetria\nRaciocínio: A sentença identifica essas quantidades de THC como maconha; somadas, totalizam 60280 gramas.  \nResposta provisória: 60280\n\n5. Quantos gramas de cocaína e crack, somados?\nTrecho: “3359.5g de cocaína; e 1875.6g de crack.”\nParte da sentença: dosimetria\nRaciocínio: Somo as quantidades informadas de cocaína e crack: 3359.5 + 1875.6 = 5235.1 gramas.  \nResposta provisória: 5235.1\n\n6. Indícios de comércio mencionados\nTrecho: “tinha drogas embalada para venda”; “além de quatro balanças digitais, um compressor de ar e dois cilindros cromados”; “Havia também denúncias sobre a prática de tráfico no local.”\nParte da sentença: fundamentação\nRaciocínio: A fundamentação menciona drogas embaladas, balanças e outros equipamentos, além de denúncias existentes antes da abordagem.  \nResposta provisória: [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"]\n\n7. A prova da autoria se resume aos depoimentos de policiais?\nTrecho: “Ao ser interrogado judicialmente, o réu Kauan Amaro Brito confessou a prática do crime.”\nParte da sentença: fundamentação\nRaciocínio: A sentença menciona confissão judicial do réu, que é prova independente dos depoimentos policiais para atribuir-lhe a autoria.  \nResposta provisória: Não\n\n8. Houve prisão em flagrante?\nTrecho: “Os réus foram presos em flagrante e, em 10 de setembro de 2026, tiveram suas prisões convertidas em preventivas”\nParte da sentença: relatório\nRaciocínio: A sentença afirma expressamente que os réus foram presos em flagrante.  \nResposta provisória: Sim\n\n9. A sentença reconhece reincidência ou maus antecedentes?\nTrecho: “O réu Kauan é reincidente”\nParte da sentença: dosimetria\nRaciocínio: A sentença reconhece expressamente a reincidência do réu selecionado.  \nResposta provisória: Sim\n\n10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\nTrecho: nenhum trecho encontrado\nParte da sentença: fundamentação\nRaciocínio: Não há menção ao Tema 506, ao RE 635.659, ao critério de 40 gramas ou ao julgamento do STF sobre porte de maconha para consumo.  \nResposta provisória: Não\n\n11. O réu estava preso quando a sentença foi proferida?\nTrecho: “Os réus não poderão recorrer em liberdade, pois estão mantidos os pressupostos de sua custódia cautelar, reforçados agora por esta condenação. Recomendem-nos à prisão no cárcere em que se encontram.”\nParte da sentença: dispositivo\nRaciocínio: A sentença mantém a custódia cautelar e determina que os réus permaneçam no cárcere em que se encontram.  \nResposta provisória: Sim\n\n12. Tráfico privilegiado (art. 33, § 4º)?\nTrecho: “Incabível a aplicação do redutor, pois o réu é reincidente.”\nParte da sentença: dosimetria\nRaciocínio: A sentença examina e nega o redutor do § 4º ao réu selecionado por ser reincidente.  \nResposta provisória: Afastado\n\n13. Pena privativa de liberdade definitiva pelo tráfico, em meses\nTrecho: “fixo a pena do réu Kauan Amaro Brito, em definitivo, em cinco anos de reclusão”\nParte da sentença: dosimetria\nRaciocínio: A pena definitiva é de cinco anos; convertida em meses, corresponde a 60.  \nResposta provisória: 60\n\n14. Data da sentença\nTrecho: “São Paulo, 9 de novembro de 2026.”\nParte da sentença: dispositivo\nRaciocínio: A sentença informa a data no fecho; não há outra data específica de audiência indicada.  \nResposta provisória: 09/11/2026",
+ "estruturada": "{\n  \"1. 1. Qual foi o desfecho quanto ao crime de tráfico (art. 33)?\": \"Condenação por tráfico\",\n  \"2. 2. A sentença registra pedido da defesa de desclassificação para o art. 28?\": \"Não\",\n  \"3. 3. Quais drogas foram apreendidas?\": [\"Cocaína\", \"Crack\", \"Outra\"],\n  \"4. 4. Quantos gramas de maconha?\": null,\n  \"5. 5. Quantos gramas de cocaína e crack, somados?\": 5235.1,\n  \"6. 6. Que indícios de comércio a sentença menciona?\": [\"Droga fracionada ou embalada\", \"Balança ou outros petrechos\", \"Denúncia anônima ou investigação prévia\"],\n  \"7. 7. A prova da autoria se resume aos depoimentos de policiais?\": \"Não\",\n  \"8. 8. Houve prisão em flagrante?\": \"Sim\",\n  \"9. 9. A sentença reconhece reincidência ou maus antecedentes?\": \"Sim\",\n  \"10. 10. A sentença menciona o Tema 506 do STF ou o RE 635.659?\": \"Não\",\n  \"11. 11. O réu estava preso quando a sentença foi proferida?\": \"Sim\",\n  \"12. 12. Tráfico privilegiado (art. 33, § 4º)?\": \"Afastado\",\n  \"13. 13. Qual a pena privativa de liberdade definitiva pelo tráfico, em meses?\": 60,\n  \"14. 14. Data da sentença\": \"09/11/2026\"\n}",
+ "uso": {
+  "tokens_entrada": 11107,
+  "tokens_saida": 3298,
+  "custo_usd": 0.0030372249999999997
+ },
+ "erro": null,
+ "segundos": 23.8
+}
