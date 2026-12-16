@@ -28,6 +28,7 @@ A pergunta se inspira na apresentação "Árvore de decisão aplicada ao direito
 - [Livro de códigos](livro-de-codigos.md): 15 perguntas em 5 seções. A versão 0.1 foi usada na oficina; a versão 2.1, de 15/12/2026, é a definitiva, com critérios reescritos a partir das divergências observadas e testados com a LLM.
 - [questionario.json](questionario.json): o mesmo questionário (versão 2.1), para importar no validador.
 - [Prompt da LLM](prompt/README.md): prompt v2.1, versão definitiva para aplicar às demais sentenças.
+- [Base completa](base-completa.md): coleta de todos os julgados de novembro de 2026 na CJPG, anotação pela LLM e base para análise (scripts `baixar_base_cjpg.R`, `anotar_llm.py` e `estruturar_base.R`).
 - [Guia da plataforma](guia-plataforma.md): uma página para os participantes.
 - [anotacao.qmd](anotacao.qmd): slides complementares (o caso, o livro de códigos e as regras da anotação).
 - [scripts/coletar_cjpg_tjsp.R](scripts/coletar_cjpg_tjsp.R): coleta as sentenças e sorteia a amostra.
